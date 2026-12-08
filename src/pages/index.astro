@@ -1,0 +1,136 @@
+---
+import { Image } from 'astro:assets';
+import Base from '../layouts/Base.astro';
+import GuideCard from '../components/GuideCard.astro';
+import Icon from '../components/Icon.astro';
+import { CATEGORIES, SITE } from '../config';
+import { allGuides } from '../lib/guides';
+import workspace from '../assets/images/workspace.jpg';
+
+const guides = await allGuides();
+const featured = guides.filter((g) => g.data.featured).slice(0, 3);
+const rest = guides.filter((g) => !featured.includes(g)).slice(0, 6);
+const counts = Object.fromEntries(CATEGORIES.map((c) => [c.slug, guides.filter((g) => g.data.category === c.slug).length]));
+
+const jsonld = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'WebSite',
+    name: SITE.name,
+    url: SITE.url,
+    description: SITE.description,
+    inLanguage: 'en',
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'Organization',
+    name: SITE.name,
+    url: SITE.url,
+    logo: `${SITE.url}/logo-512.png`,
+  },
+];
+---
+
+<Base
+  title="Home office gear, thoughtfully chosen"
+  description={SITE.description}
+  path="/"
+  jsonld={jsonld}
+>
+  <section class="hero">
+    <div class="wrap hero__grid">
+      <div>
+        <p class="eyebrow">Independent buying guides</p>
+        <h1>Home office gear, thoughtfully chosen.</h1>
+        <p class="hero__lead">
+          Clear, researched guides to monitors, chairs, desks, keyboards and the little things that make remote
+          work better. Less guesswork. Fewer gadgets you don't need.
+        </p>
+        <div class="hero__cta">
+          <a class="btn" href="/guides">Explore the guides <Icon name="arrow" size={18} /></a>
+          <a class="btn btn--ghost" href="/how-we-choose">How we choose</a>
+        </div>
+        <ul class="trust">
+          <li><Icon name="shield" size={20} /> Independent opinions</li>
+          <li><Icon name="book" size={20} /> Specs and owner feedback, compared</li>
+          <li><Icon name="clock" size={20} /> Updated when things change</li>
+        </ul>
+      </div>
+      <div class="hero__media">
+        <Image src={workspace} alt="Sunlit home office with an oak desk, monitor, laptop stand and ergonomic chair" widths={[480, 720, 960]} sizes="(min-width: 900px) 540px, 100vw" loading="eager" fetchpriority="high" />
+        <div class="hero__badge">Illustrative image. Guides are researched, not lab-tested.</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="section__head">
+        <div>
+          <p class="eyebrow">The shortlist</p>
+          <h2>A good place to start</h2>
+          <p>Practical guides to your next everyday upgrade.</p>
+        </div>
+        <a class="link-arrow" href="/guides">All guides <Icon name="arrow" size={18} /></a>
+      </div>
+      <div class="grid grid--3">
+        {featured.map((g) => (<GuideCard guide={g} eager />))}
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--soft">
+    <div class="wrap">
+      <div class="section__head">
+        <div>
+          <p class="eyebrow">One upgrade at a time</p>
+          <h2>What's on your desk?</h2>
+          <p>Find the advice you need, right where you need it.</p>
+        </div>
+      </div>
+      <div class="grid grid--cats">
+        {CATEGORIES.map((c) => (
+          <a class="cat" href={`/category/${c.slug}`}>
+            <span class="cat__icon"><Icon name={c.icon} size={24} /></span>
+            <strong>{c.name}</strong>
+            <span>{c.blurb}</span>
+            <span class="muted" style="font-size:.85rem">{counts[c.slug]} {counts[c.slug] === 1 ? 'guide' : 'guides'}</span>
+          </a>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="band">
+        <div>
+          <p class="eyebrow">Less hype. More help.</p>
+          <h2>Your workday deserves a little thought.</h2>
+          <p>We're here to make choosing home office gear simpler, not to fill your desk with things you don't need.</p>
+          <a class="btn" href="/how-we-choose">See how we research</a>
+        </div>
+        <ul>
+          <li><Icon name="check" size={22} /><span><strong>Say what a product is not good at</strong>Every guide lists real trade-offs, not just highlights.</span></li>
+          <li><Icon name="check" size={22} /><span><strong>Honest about our method</strong>We tell you when a guide is research-based and not hands-on testing.</span></li>
+          <li><Icon name="check" size={22} /><span><strong>Fit before features</strong>The right size, height and connections beat a longer spec list.</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top:0">
+    <div class="wrap">
+      <div class="section__head">
+        <div>
+          <p class="eyebrow">Fresh from the desk</p>
+          <h2>The latest reads</h2>
+          <p>Small changes. A noticeable difference.</p>
+        </div>
+      </div>
+      <div class="grid grid--3">
+        {rest.map((g) => (<GuideCard guide={g} />))}
+      </div>
+    </div>
+  </section>
+</Base>

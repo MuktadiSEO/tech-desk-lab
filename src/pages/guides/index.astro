@@ -1,0 +1,30 @@
+---
+import Base from '../../layouts/Base.astro';
+import GuideCard from '../../components/GuideCard.astro';
+import Breadcrumbs from '../../components/Breadcrumbs.astro';
+import { CATEGORIES } from '../../config';
+import { allGuides } from '../../lib/guides';
+
+const guides = await allGuides();
+---
+
+<Base
+  title="All home office buying guides"
+  description="Every TechDeskLab guide in one place: monitors, chairs, desks, keyboards, accessories and complete setup guides."
+  path="/guides"
+>
+  <div class="wrap">
+    <Breadcrumbs items={[{ name: 'Home', href: '/' }, { name: 'All guides' }]} />
+    <header class="page-head">
+      <p class="eyebrow">The library</p>
+      <h1>All buying guides</h1>
+      <p>Researched, practical guides for a more comfortable home office. Pick a topic or browse everything below.</p>
+    </header>
+    <p style="display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 32px">
+      {CATEGORIES.map((c) => (<a class="chip" href={`/category/${c.slug}`} style="text-decoration:none;padding:8px 14px;font-size:.8rem">{c.name}</a>))}
+    </p>
+    <div class="grid grid--3" style="padding-bottom:72px">
+      {guides.map((g) => (<GuideCard guide={g} />))}
+    </div>
+  </div>
+</Base>

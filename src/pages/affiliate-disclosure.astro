@@ -1,0 +1,64 @@
+---
+import Base from '../layouts/Base.astro';
+import Breadcrumbs from '../components/Breadcrumbs.astro';
+import { SITE } from '../config';
+---
+
+<Base
+  title="Affiliate Disclosure"
+  description="How TechDeskLab is funded, how affiliate links work, and why they never change what we recommend."
+  path="/affiliate-disclosure"
+>
+  <div class="wrap">
+    <Breadcrumbs items={[{ name: 'Home', href: '/' }, { name: 'Affiliate disclosure' }]} />
+    <header class="page-head">
+      <p class="eyebrow">Transparency</p>
+      <h1>Affiliate disclosure</h1>
+      <p>How TechDeskLab is funded, and why it does not affect our advice.</p>
+    </header>
+
+    <div class="info">
+      {SITE.affiliateLive ? (
+        <>
+          <p class="notice"><strong>As an Amazon Associate I earn from qualifying purchases.</strong></p>
+          <h2>How affiliate links work</h2>
+          <p>
+            Some links on TechDeskLab are affiliate links, including links to Amazon. If you click one and make a
+            qualifying purchase, we may earn a small commission from the retailer. It costs you nothing extra and the
+            price you pay is the same.
+          </p>
+        </>
+      ) : (
+        <>
+          <p>
+            TechDeskLab plans to take part in affiliate programmes, including the Amazon Associates programme. At the
+            moment our guides do not contain affiliate links.
+          </p>
+          <h2>What will change</h2>
+          <p>
+            When we add affiliate links, we will mark them with a clear statement on the page and on this one. If you
+            click such a link and make a qualifying purchase, we may earn a small commission from the retailer. It
+            costs you nothing extra.
+          </p>
+        </>
+      )}
+
+      <h2>What it does not change</h2>
+      <ul>
+        <li>We do not accept payment from brands for placement, reviews or rankings.</li>
+        <li>We do not choose products because they pay a higher commission.</li>
+        <li>We list trade-offs for every pick, whether or not it earns us anything.</li>
+        <li>Our guides say plainly whether they are research-based or based on our own testing. See <a href="/how-we-choose">How we choose</a>.</li>
+      </ul>
+
+      <h2>Why we use affiliate links</h2>
+      <p>
+        Researching and writing careful guides takes time. Commissions help us keep TechDeskLab free to read, without
+        intrusive advertising or sponsored content.
+      </p>
+
+      <h2>Questions</h2>
+      <p>If anything here is unclear, please <a href="/contact">contact us</a>.</p>
+    </div>
+  </div>
+</Base>

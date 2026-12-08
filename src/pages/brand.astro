@@ -1,0 +1,28 @@
+---
+import Base from '../layouts/Base.astro';
+import Logo from '../components/Logo.astro';
+---
+
+<Base title="Brand" description="TechDeskLab logo variants and brand colours." path="/brand" noindex>
+  <div class="wrap">
+    <header class="page-head">
+      <p class="eyebrow">Brand</p>
+      <h1>TechDeskLab brand</h1>
+      <p>Logo variants and colours.</p>
+    </header>
+    <div class="info" style="max-width:none">
+      <div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(260px,1fr))">
+        <div style="padding:32px;border:1px solid var(--border);border-radius:14px;display:grid;place-items:center"><Logo variant="full" /></div>
+        <div style="padding:32px;border-radius:14px;display:grid;place-items:center;background:#0f1f2e"><Logo variant="full" appearance="dark" /></div>
+        <div style="padding:32px;border:1px solid var(--border);border-radius:14px;display:grid;place-items:center"><Logo variant="stacked" /></div>
+        <div style="padding:32px;border:1px solid var(--border);border-radius:14px;display:grid;place-items:center"><Logo variant="icon" /></div>
+      </div>
+      <h2>Colours</h2>
+      <p style="display:flex;gap:12px;flex-wrap:wrap">
+        <span style="background:#0f1f2e;color:#fff;padding:12px 18px;border-radius:10px">#0F1F2E Ink</span>
+        <span style="background:#1f7a5a;color:#fff;padding:12px 18px;border-radius:10px">#1F7A5A Green</span>
+        <span style="background:#eaf4ef;color:#0f1f2e;padding:12px 18px;border-radius:10px">#EAF4EF Tint</span>
+      </p>
+    </div>
+  </div>
+</Base>

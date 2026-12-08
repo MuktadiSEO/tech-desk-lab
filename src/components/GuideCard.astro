@@ -1,0 +1,29 @@
+---
+import { Image } from 'astro:assets';
+import type { CollectionEntry } from 'astro:content';
+import { categoryBySlug } from '../config';
+import { readingMinutes, formatDate } from '../lib/guides';
+
+interface Props { guide: CollectionEntry<'guides'>; eager?: boolean }
+const { guide, eager = false } = Astro.props;
+const d = guide.data;
+const cat = categoryBySlug(d.category);
+const mins = readingMinutes(guide);
+---
+
+<article class="card">
+  <div class="card__media">
+    <Image src={d.cover} alt={d.coverAlt} widths={[400, 640, 800]} sizes="(min-width: 1000px) 380px, 100vw" loading={eager ? 'eager' : 'lazy'} />
+  </div>
+  <div class="card__body">
+    <div class="card__meta">
+      <span class="chip">{cat?.name}</span>
+      <span>{mins} min read</span>
+    </div>
+    <h3><a href={`/guides/${guide.id}`}>{d.title}</a></h3>
+    <p>{d.description}</p>
+    <div class="card__meta" style="margin-top:auto;padding-top:6px">
+      <span>Updated {formatDate(d.updated)}</span>
+    </div>
+  </div>
+</article>

@@ -1,0 +1,66 @@
+---
+import Base from '../layouts/Base.astro';
+import Breadcrumbs from '../components/Breadcrumbs.astro';
+import { AUTHOR, SITE } from '../config';
+
+const jsonld = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'AboutPage',
+    name: 'About TechDeskLab',
+    url: `${SITE.url}/about`,
+    mainEntity: { '@type': 'Organization', name: SITE.name, url: SITE.url, founder: { '@type': 'Person', name: AUTHOR.name } },
+  },
+];
+---
+
+<Base
+  title="About"
+  description="TechDeskLab is an independent home office and remote-work buying-guide site. We cover monitors, chairs, desks, keyboards, mice, webcams, laptop stands and more."
+  path="/about"
+  jsonld={jsonld}
+>
+  <div class="wrap">
+    <Breadcrumbs items={[{ name: 'Home', href: '/' }, { name: 'About' }]} />
+    <header class="page-head">
+      <p class="eyebrow">About us</p>
+      <h1>A little research. A better workday.</h1>
+      <p>TechDeskLab is an independent home office and remote-work buying-guide site.</p>
+    </header>
+
+    <div class="info">
+      <p>
+        We cover monitors, chairs, desks, keyboards, mice, webcams, laptop stands and the other things that quietly
+        decide whether a workday feels comfortable or tiring. Our aim is simple: help you choose gear that fits your
+        space, your body and your work, without wading through hype.
+      </p>
+
+      <h2>What we do</h2>
+      <p>
+        Each guide starts with the problem you are trying to solve, then explains the specifications and trade-offs
+        that matter in plain language. We compare manufacturer documentation with long-term owner feedback, and we
+        tell you what a product type is not good at as clearly as what it does well.
+      </p>
+
+      <h2>What we are honest about</h2>
+      <p>
+        Our guides are research-based. Unless a page says otherwise, we have not tested the products in a lab, and we
+        do not claim to have. You can read exactly how we work on our <a href="/how-we-choose">How we choose</a> page.
+      </p>
+
+      <h2>How the site is funded</h2>
+      <p>
+        TechDeskLab is independent. Brands cannot pay for placement or influence what we write. As the site grows we
+        plan to earn a commission when readers buy through links on our pages. That never changes the price you pay.
+        Read the details on our <a href="/affiliate-disclosure">affiliate disclosure</a> page.
+      </p>
+
+      <h2>Who runs it</h2>
+      <p>{AUTHOR.bio}</p>
+      <p>
+        Spotted a mistake or have a guide idea? <a href="/contact">Get in touch</a>. We correct errors promptly and
+        update guides when products or advice change.
+      </p>
+    </div>
+  </div>
+</Base>

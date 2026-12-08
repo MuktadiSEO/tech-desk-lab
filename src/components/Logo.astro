@@ -1,0 +1,53 @@
+---
+import { LAB_PATH, LETTERING_WIDTH, TECHDESK_PATH } from '../data/logo-lettering';
+
+interface Props {
+  variant?: 'full' | 'stacked' | 'icon';
+  appearance?: 'light' | 'dark';
+  class?: string;
+}
+const { variant = 'full', appearance = 'light', class: className = '' } = Astro.props;
+
+const monitor = {
+  frame:
+    'M15 10h34a6 6 0 0 1 6 6v23a6 6 0 0 1-6 6H15a6 6 0 0 1-6-6V16a6 6 0 0 1 6-6Z M32 45v10 M22 55h20',
+  accent: 'M40 20h5v5',
+};
+const fullW = LETTERING_WIDTH + 80;
+const stackedX = (LETTERING_WIDTH - 72) / 2;
+---
+
+{variant === 'full' && (
+  <svg xmlns="http://www.w3.org/2000/svg" role="img" aria-label="TechDeskLab" data-appearance={appearance} class={`tdl-logo ${className}`} viewBox={`0 0 ${fullW} 64`} width="240">
+    <g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="5">
+      <path stroke="currentColor" d={monitor.frame} />
+      <path class="logo-accent" stroke="currentColor" d={monitor.accent} />
+    </g>
+    <g transform="translate(80 6)" fill="currentColor">
+      <path d={TECHDESK_PATH} />
+      <path class="logo-accent" d={LAB_PATH} />
+    </g>
+  </svg>
+)}
+
+{variant === 'stacked' && (
+  <svg xmlns="http://www.w3.org/2000/svg" role="img" aria-label="TechDeskLab" data-appearance={appearance} class={`tdl-logo ${className}`} viewBox={`0 0 ${LETTERING_WIDTH} 136`} width="200">
+    <g transform={`translate(${stackedX} 0) scale(1.125)`} fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="5">
+      <path stroke="currentColor" d={monitor.frame} />
+      <path class="logo-accent" stroke="currentColor" d={monitor.accent} />
+    </g>
+    <g transform="translate(0 82)" fill="currentColor">
+      <path d={TECHDESK_PATH} />
+      <path class="logo-accent" d={LAB_PATH} />
+    </g>
+  </svg>
+)}
+
+{variant === 'icon' && (
+  <svg xmlns="http://www.w3.org/2000/svg" role="img" aria-label="TechDeskLab" data-appearance={appearance} class={`tdl-logo ${className}`} viewBox="0 0 64 64" width="64">
+    <g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="5">
+      <path stroke="currentColor" d={monitor.frame} />
+      <path class="logo-accent" stroke="currentColor" d={monitor.accent} />
+    </g>
+  </svg>
+)}

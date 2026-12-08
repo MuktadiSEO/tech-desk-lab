@@ -1,0 +1,41 @@
+---
+import Base from '../layouts/Base.astro';
+import Breadcrumbs from '../components/Breadcrumbs.astro';
+import { SITE } from '../config';
+---
+
+<Base
+  title="Contact"
+  description="Share a question, correction or guide idea with TechDeskLab."
+  path="/contact"
+>
+  <div class="wrap">
+    <Breadcrumbs items={[{ name: 'Home', href: '/' }, { name: 'Contact' }]} />
+    <header class="page-head">
+      <p class="eyebrow">Get in touch</p>
+      <h1>Contact TechDeskLab</h1>
+      <p>Share a question, correction or guide idea. We read every message.</p>
+    </header>
+
+    <div class="info">
+      {SITE.contactEmail ? (
+        <>
+          <p>The quickest way to reach us is by email:</p>
+          <p><a class="btn" href={`mailto:${SITE.contactEmail}`}>{SITE.contactEmail}</a></p>
+        </>
+      ) : (
+        <p class="notice">
+          Our contact mailbox is being set up and will be published on this page shortly.
+        </p>
+      )}
+
+      <h2>What to write to us about</h2>
+      <ul>
+        <li>A mistake or outdated detail in one of our guides</li>
+        <li>A product type or topic you would like us to cover</li>
+        <li>Questions about how we research and choose</li>
+      </ul>
+      <p>We cannot provide personal purchase advice or medical advice, but we will point you to the right guide where we can.</p>
+    </div>
+  </div>
+</Base>

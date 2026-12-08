@@ -1,0 +1,182 @@
+---
+import { Image, getImage } from 'astro:assets';
+import { render } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import Breadcrumbs from '../../components/Breadcrumbs.astro';
+import GuideCard from '../../components/GuideCard.astro';
+import Icon from '../../components/Icon.astro';
+import { AUTHOR, SITE, categoryBySlug } from '../../config';
+import { allGuides, formatDate, isoDate, readingMinutes } from '../../lib/guides';
+
+export async function getStaticPaths() {
+  const guides = await allGuides();
+  return guides.map((guide) => ({ params: { slug: guide.id }, props: { guide, all: guides } }));
+}
+
+const { guide, all } = Astro.props;
+const d = guide.data;
+const { Content, headings } = await render(guide);
+const category = categoryBySlug(d.category)!;
+const mins = readingMinutes(guide);
+const url = `${SITE.url}/guides/${guide.id}`;
+
+// Table of contents: every H2 in the body, plus the sections this template adds.
+const toc = [
+  ...(d.picks.length ? [{ slug: 'at-a-glance', text: d.picksTitle }] : []),
+  ...headings.filter((h) => h.depth === 2).map((h) => ({ slug: h.slug, text: h.text })),
+  ...(d.faqs.length ? [{ slug: 'faq', text: 'Frequently asked questions' }] : []),
+];
+
+const og = await getImage({ src: d.cover, width: 1200, height: 630, fit: 'cover', format: 'jpg' });
+
+const related = (d.related.length
+  ? d.related.map((id) => all.find((g) => g.id === id)).filter(Boolean)
+  : all.filter((g) => g.id !== guide.id && g.data.category === d.category)
+)
+  .concat(all.filter((g) => g.id !== guide.id))
+  .filter((g, i, arr) => g && g.id !== guide.id && arr.findIndex((x) => x?.id === g.id) === i)
+  .slice(0, 3);
+
+const jsonld: Record<string, unknown>[] = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'Article',
+    headline: d.title,
+    description: d.description,
+    image: new URL(og.src, SITE.url).toString(),
+    datePublished: isoDate(d.published),
+    dateModified: isoDate(d.updated),
+    author: { '@type': 'Person', name: AUTHOR.name, url: `${SITE.url}/about` },
+    publisher: { '@type': 'Organization', name: SITE.name, logo: { '@type': 'ImageObject', url: `${SITE.url}/logo-512.png` } },
+    mainEntityOfPage: { '@type': 'WebPage', '@id': url },
+    articleSection: category.name,
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Home', item: SITE.url },
+      { '@type': 'ListItem', position: 2, name: category.name, item: `${SITE.url}/category/${category.slug}` },
+      { '@type': 'ListItem', position: 3, name: d.title, item: url },
+    ],
+  },
+];
+if (d.faqs.length) {
+  jsonld.push({
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    mainEntity: d.faqs.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })),
+  });
+}
+---
+
+<Base
+  title={d.seoTitle ?? d.title}
+  description={d.description}
+  path={`/guides/${guide.id}`}
+  type="article"
+  image={og.src}
+  jsonld={jsonld}
+  published={d.published}
+  modified={d.updated}
+>
+  <div class="wrap">
+    <Breadcrumbs items={[{ name: 'Home', href: '/' }, { name: category.name, href: `/category/${category.slug}` }, { name: d.title }]} />
+
+    <header class="article-head">
+      <p class="eyebrow">{d.kind}</p>
+      <h1>{d.title}</h1>
+      <p class="lead">{d.description}</p>
+      <div class="byline">
+        <span>By <strong>{AUTHOR.name}</strong></span>
+        <span class="dot">Updated {formatDate(d.updated)}</span>
+        <span class="dot">{mins} min read</span>
+      </div>
+      <p class="note-bar">
+        <strong>How we research:</strong> this guide compares specifications, documentation and owner feedback. It is not based on hands-on lab testing.
+        <a href="/how-we-choose">See our method</a>.
+        {SITE.affiliateLive && (<> As an Amazon Associate I earn from qualifying purchases. <a href="/affiliate-disclosure">Disclosure</a>.</>)}
+      </p>
+    </header>
+
+    <figure class="article-cover">
+      <Image src={d.cover} alt={d.coverAlt} widths={[640, 960, 1280]} sizes="(min-width: 1180px) 1140px, 100vw" loading="eager" fetchpriority="high" />
+      <figcaption>Illustrative image.</figcaption>
+    </figure>
+
+    <div class="article-layout">
+      <aside class="toc-col" aria-label="Table of contents">
+        <nav class="toc">
+          <details open>
+            <summary>In this guide</summary>
+            <ol>
+              {toc.map((t) => (<li><a href={`#${t.slug}`}>{t.text}</a></li>))}
+            </ol>
+          </details>
+        </nav>
+      </aside>
+
+      <div class="prose">
+        {d.takeaways.length > 0 && (
+          <section class="takeaways" aria-label="Key takeaways">
+            <h2>Key takeaways</h2>
+            <ul>{d.takeaways.map((t) => (<li>{t}</li>))}</ul>
+          </section>
+        )}
+
+        {d.picks.length > 0 && (
+          <section class="picks" id="at-a-glance">
+            <h2>{d.picksTitle}</h2>
+            {d.picksNote && <p class="picks__note">{d.picksNote}</p>}
+            {d.picks.map((p, i) => (
+              <article class="product">
+                <div class="product__top">
+                  <span class="product__num">{i + 1}</span>
+                  <div>
+                    <span class="label">{p.label}</span>
+                    <h3>{p.name}</h3>
+                    <p style="margin:0;color:var(--muted)">{p.summary}</p>
+                  </div>
+                </div>
+                {p.specs.length > 0 && (<ul class="spec-list" style="margin-top:12px">{p.specs.map((s) => (<li>{s}</li>))}</ul>)}
+                <div class="pros-cons">
+                  <div class="pros"><h4>Pros</h4><ul>{p.pros.map((x) => (<li>{x}</li>))}</ul></div>
+                  <div class="cons"><h4>Trade-offs</h4><ul>{p.cons.map((x) => (<li>{x}</li>))}</ul></div>
+                </div>
+                {p.url && (
+                  <p style="margin:14px 0 0"><a class="btn btn--sm" href={p.url} target="_blank" rel="sponsored nofollow noopener">View on Amazon <Icon name="arrow" size={16} /></a></p>
+                )}
+              </article>
+            ))}
+          </section>
+        )}
+
+        <Content />
+
+        {d.faqs.length > 0 && (
+          <section class="faq" id="faq">
+            <h2>Frequently asked questions</h2>
+            {d.faqs.map((f) => (<details><summary>{f.q}</summary><p>{f.a}</p></details>))}
+          </section>
+        )}
+
+        <aside class="author" aria-label="About the author">
+          <div class="author__avatar" aria-hidden="true">MR</div>
+          <div>
+            <h3>{AUTHOR.name}</h3>
+            <span class="muted" style="font-size:.9rem">{AUTHOR.role}</span>
+            <p>{AUTHOR.bio}</p>
+            <p><a href="/about">About TechDeskLab</a></p>
+          </div>
+        </aside>
+      </div>
+    </div>
+
+    {related.length > 0 && (
+      <section class="related" aria-labelledby="more">
+        <h2 id="more">Keep reading</h2>
+        <div class="grid grid--3">{related.map((g) => (<GuideCard guide={g!} />))}</div>
+      </section>
+    )}
+  </div>
+</Base>

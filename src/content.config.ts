@@ -1,0 +1,44 @@
+import { defineCollection, z } from 'astro:content';
+import { glob } from 'astro/loaders';
+
+const pick = z.object({
+  label: z.string(),
+  name: z.string(),
+  summary: z.string(),
+  specs: z.array(z.string()).default([]),
+  pros: z.array(z.string()).default([]),
+  cons: z.array(z.string()).default([]),
+  // Real product link. Leave out until a verified product and tracking link exist.
+  url: z.string().url().optional(),
+});
+
+const guides = defineCollection({
+  loader: glob({ pattern: '**/*.md', base: './src/content/guides' }),
+  schema: ({ image }) =>
+    z.object({
+      title: z.string(),
+      seoTitle: z.string().optional(),
+      description: z.string().min(60).max(165),
+      category: z.enum([
+        'monitors',
+        'chairs-and-desks',
+        'keyboards-and-mice',
+        'accessories',
+        'setup-guides',
+      ]),
+      kind: z.enum(['Buying guide', 'Comparison', 'Setup guide', 'Practical guide']),
+      published: z.coerce.date(),
+      updated: z.coerce.date(),
+      cover: image(),
+      coverAlt: z.string(),
+      featured: z.boolean().default(false),
+      takeaways: z.array(z.string()).default([]),
+      picksTitle: z.string().default('At a glance'),
+      picksNote: z.string().optional(),
+      picks: z.array(pick).default([]),
+      faqs: z.array(z.object({ q: z.string(), a: z.string() })).default([]),
+      related: z.array(z.string()).default([]),
+    }),
+});
+
+export const collections = { guides };
