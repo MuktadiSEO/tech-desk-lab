@@ -1,3 +1,5 @@
-import { urlset } from '../lib/sitemap';
-export const GET = () =>
-  urlset(['/', '/guides', '/about', '/how-we-choose', '/contact', '/privacy-policy', '/affiliate-disclosure'].map((path) => ({ path })));
+import { sitemapData, urlset, sitemapIndex } from '../lib/sitemap';
+export const GET = async () => {
+  const d = await sitemapData('page-sitemap');
+  return d.kind === 'index' ? sitemapIndex(d.entries) : urlset(d.entries);
+};
