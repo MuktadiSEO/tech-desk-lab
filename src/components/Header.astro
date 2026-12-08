@@ -1,10 +1,18 @@
 ---
 import Logo from './Logo.astro';
 import Icon from './Icon.astro';
-import { NAV_LINKS } from '../config';
+import { CATEGORIES } from '../config';
 
 const path = Astro.url.pathname.replace(/\/$/, '') || '/';
-const links = [...NAV_LINKS, { href: '/guides', label: 'All guides' }];
+const links = [
+  ...CATEGORIES.map((c) => ({ href: `/category/${c.slug}`, label: c.name, icon: c.icon })),
+];
+const more = [
+  { href: '/guides', label: 'All guides' },
+  { href: '/how-we-choose', label: 'How we choose' },
+  { href: '/about', label: 'About' },
+];
+const active = (href: string) => (path === href || path.startsWith(href + '/') ? 'page' : undefined);
 ---
 
 <header class="site-header">
@@ -12,17 +20,49 @@ const links = [...NAV_LINKS, { href: '/guides', label: 'All guides' }];
     <a class="brand" href="/" aria-label="TechDeskLab home"><Logo variant="full" /></a>
 
     <nav class="nav" aria-label="Main">
-      {links.map((l) => (
-        <a href={l.href} aria-current={path === l.href || path.startsWith(l.href + '/') ? 'page' : undefined}>{l.label}</a>
-      ))}
+      {links.map((l) => (<a href={l.href} aria-current={active(l.href)}>{l.label}</a>))}
+      <a href="/guides" aria-current={active('/guides')}>All guides</a>
     </nav>
 
-    <details class="menu">
-      <summary aria-label="Open menu"><Icon name="menu" size={24} /></summary>
-      <nav class="menu__panel" aria-label="Mobile">
-        {links.map((l) => (<a href={l.href}>{l.label}</a>))}
-        <a href="/about">About</a>
-      </nav>
+    <details class="menu" id="mobile-menu">
+      <summary aria-label="Menu">
+        <span class="menu__open"><Icon name="menu" size={24} /></span>
+        <span class="menu__close"><Icon name="close" size={24} /></span>
+      </summary>
+      <div class="menu__panel">
+        <p class="menu__label">Browse by category</p>
+        <nav aria-label="Mobile categories" class="menu__list">
+          {links.map((l) => (
+            <a href={l.href} aria-current={active(l.href)}>
+              <span class="menu__ico"><Icon name={l.icon} size={20} /></span>
+              <span class="menu__text">{l.label}</span>
+              <span class="menu__chev"><Icon name="chevron" size={18} /></span>
+            </a>
+          ))}
+        </nav>
+        <p class="menu__label">More</p>
+        <nav aria-label="Mobile more" class="menu__list menu__list--plain">
+          {more.map((l) => (
+            <a href={l.href} aria-current={active(l.href)}>
+              <span class="menu__text">{l.label}</span>
+              <span class="menu__chev"><Icon name="chevron" size={18} /></span>
+            </a>
+          ))}
+        </nav>
+        <div class="menu__cta">
+          <a class="btn" href="/guides">Explore all guides <Icon name="arrow" size={18} /></a>
+        </div>
+      </div>
     </details>
   </div>
 </header>
+
+<script>
+  const menu = document.getElementById('mobile-menu') as HTMLDetailsElement | null;
+  if (menu) {
+    menu.addEventListener('toggle', () => document.body.classList.toggle('menu-open', menu.open));
+    menu.querySelectorAll('a').forEach((a) => a.addEventListener('click', () => (menu.open = false)));
+    document.addEventListener('keydown', (e) => { if (e.key === 'Escape') menu.open = false; });
+    window.matchMedia('(min-width: 980px)').addEventListener('change', (m) => { if (m.matches) menu.open = false; });
+  }
+</script>
