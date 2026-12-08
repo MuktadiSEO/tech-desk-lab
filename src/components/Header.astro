@@ -60,9 +60,24 @@ const active = (href: string) => (path === href || path.startsWith(href + '/') ?
 <script>
   const menu = document.getElementById('mobile-menu') as HTMLDetailsElement | null;
   if (menu) {
+    const reset = () => {
+      menu.open = false;
+      menu.classList.remove('is-loading');
+      menu.querySelectorAll('.is-pending').forEach((el) => el.classList.remove('is-pending'));
+    };
     menu.addEventListener('toggle', () => document.body.classList.toggle('menu-open', menu.open));
-    menu.querySelectorAll('a').forEach((a) => a.addEventListener('click', () => (menu.open = false)));
-    document.addEventListener('keydown', (e) => { if (e.key === 'Escape') menu.open = false; });
-    window.matchMedia('(min-width: 980px)').addEventListener('change', (m) => { if (m.matches) menu.open = false; });
+    // Keep the menu open while the next page loads, so the old page never flashes behind it.
+    menu.querySelectorAll('a').forEach((a) =>
+      a.addEventListener('click', (e) => {
+        const ev = e as MouseEvent;
+        if (ev.metaKey || ev.ctrlKey || ev.shiftKey || ev.button !== 0) return;
+        if (a.getAttribute('aria-current') === 'page') { e.preventDefault(); reset(); return; }
+        menu.classList.add('is-loading');
+        a.classList.add('is-pending');
+      })
+    );
+    document.addEventListener('keydown', (e) => { if (e.key === 'Escape') reset(); });
+    window.addEventListener('pageshow', reset);
+    window.matchMedia('(min-width: 980px)').addEventListener('change', (m) => { if (m.matches) reset(); });
   }
 </script>

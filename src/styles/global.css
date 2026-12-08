@@ -72,10 +72,12 @@ p { margin: 0 0 1.1em; }
 .nav { display: none; }
 .nav a { font-family: var(--font-head); font-weight: 700; font-size: .98rem; color: var(--ink); text-decoration: none; padding: 8px 12px; border-radius: 999px; }
 .nav a:hover, .nav a[aria-current='page'] { background: var(--tint); color: var(--green-dark); }
-.menu summary { list-style: none; cursor: pointer; display: inline-flex; align-items: center; justify-content: center; width: 46px; height: 46px; border-radius: 12px; border: 1px solid var(--border); background: #fff; box-shadow: var(--shadow); }
+.menu summary { list-style: none; cursor: pointer; display: grid; place-items: center; padding: 0; line-height: 0; width: 46px; height: 46px; border-radius: 12px; border: 1px solid var(--border); background: #fff; box-shadow: var(--shadow); }
 .menu summary::-webkit-details-marker { display: none; }
+.menu summary svg { display: block; }
+.menu__open, .menu__close { display: grid; place-items: center; line-height: 0; }
 .menu__close { display: none; }
-.menu[open] .menu__close { display: inline-flex; }
+.menu[open] .menu__close { display: grid; }
 .menu[open] .menu__open { display: none; }
 .menu__panel { position: absolute; left: 0; right: 0; top: 100%; background: #fff; border-top: 1px solid var(--border); box-shadow: 0 24px 40px -20px rgb(15 31 46 / 35%); padding: 8px 20px 24px; max-height: calc(100dvh - 72px); overflow-y: auto; overscroll-behavior: contain; }
 .menu__label { font-family: var(--font-head); font-weight: 800; font-size: .72rem; letter-spacing: .12em; text-transform: uppercase; color: var(--muted); margin: 18px 0 4px; }
@@ -281,3 +283,11 @@ body.menu-open { overflow: hidden; }
 .tdl-logo .logo-accent { color: var(--green); }
 .tdl-logo[data-appearance='dark'] { color: #fff; }
 .tdl-logo[data-appearance='dark'] .logo-accent { color: var(--green-light); }
+
+/* Mobile menu: loading state while the next page loads */
+.menu.is-loading .menu__panel::before { content: ''; position: absolute; left: 0; top: 0; height: 3px; width: 100%; background: linear-gradient(90deg, transparent, var(--green), transparent); background-size: 50% 100%; background-repeat: no-repeat; animation: menu-bar 1s linear infinite; }
+.menu.is-loading .menu__list a:not(.is-pending), .menu.is-loading .menu__cta { opacity: .45; pointer-events: none; }
+.menu__list a.is-pending .menu__chev { width: 18px; height: 18px; border: 2px solid var(--border); border-top-color: var(--green); border-radius: 50%; animation: menu-spin .7s linear infinite; }
+.menu__list a.is-pending .menu__chev svg { display: none; }
+@keyframes menu-spin { to { transform: rotate(360deg); } }
+@keyframes menu-bar { from { background-position: -50% 0; } to { background-position: 150% 0; } }
