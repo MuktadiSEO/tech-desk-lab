@@ -50,6 +50,7 @@ picks:
     pros: ["Taller back supports the shoulders", "Lumbar support can be moved", "Arms flip out of the way"]
     cons: ["Less-known brand", "Padding is on the thin side"]
     url: "https://www.amazon.com/dp/B0BG1H99FB?tag=mrmzone08-20"
+    photo: "chair-6"
     art: "chair"
   - label: "Best big and tall"
     name: "GTPLAYER Big and Tall Office Chair"
