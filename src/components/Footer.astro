@@ -22,6 +22,7 @@ const shares = [
         <p><strong class="footer__tag">{SITE.tagline}</strong> Independent buying guides for a more comfortable, more focused workday.</p>
         <p class="share__label">Share this page</p>
         <ul class="share">
+          <li class="share__native-li" hidden><button type="button" class="share__native" data-url={pageUrl} aria-label="Share this page" title="Share"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="2.5" /><circle cx="6" cy="12" r="2.5" /><circle cx="18" cy="19" r="2.5" /><path d="M8.2 10.8l7.6-4.4M8.2 13.2l7.6 4.4" /></svg></button></li>
           {shares.map((s) => (
             <li><a href={s.href} target="_blank" rel="noopener" aria-label={`Share on ${s.name}`} title={`Share on ${s.name}`}><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d={s.path} /></svg></a></li>
           ))}
@@ -65,6 +66,14 @@ const shares = [
 </footer>
 
 <script>
+  if (navigator.share) {
+    document.querySelectorAll<HTMLElement>('.share__native-li').forEach((li) => (li.hidden = false));
+    document.querySelectorAll<HTMLButtonElement>('.share__native').forEach((b) =>
+      b.addEventListener('click', () => {
+        navigator.share({ title: document.title, url: b.dataset.url || location.href }).catch(() => {});
+      })
+    );
+  }
   document.querySelectorAll<HTMLButtonElement>('.share__copy').forEach((b) =>
     b.addEventListener('click', async () => {
       try { await navigator.clipboard.writeText(b.dataset.url || location.href); b.classList.add('is-done'); setTimeout(() => b.classList.remove('is-done'), 1800); } catch {}
