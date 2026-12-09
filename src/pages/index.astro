@@ -59,9 +59,12 @@ const jsonld = [
       <div class="symptoms">
         {symptoms.map((s) => (
           <a class="symptom" href={`/guides/${s.id}`}>
-            <strong>{s.feel}</strong>
-            <span>{s.why}</span>
-            <em>Read the guide</em>
+            <div class="symptom__img"><Image src={byId(s.id).data.cover} alt={byId(s.id).data.coverAlt} widths={[240, 360]} sizes="120px" /></div>
+            <div class="symptom__txt">
+              <strong>{s.feel}</strong>
+              <span>{s.why}</span>
+              <em>Read the guide</em>
+            </div>
           </a>
         ))}
       </div>
