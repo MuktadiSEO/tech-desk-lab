@@ -23,6 +23,7 @@ picks:
     pros: ["Number pad in a smaller footprint", "Three ways to connect", "Switches can be changed later"]
     cons: ["Layout takes a few days to learn", "RGB styling is not for every office"]
     url: "https://www.amazon.com/dp/B0CLLHSWRL?tag=mrmzone08-20"
+    photo: "keyboard-1"
     art: "keyboard"
   - label: "Best compact"
     name: "AULA F75 Pro Wireless Mechanical Keyboard"
@@ -31,6 +32,7 @@ picks:
     pros: ["Saves desk space", "Keeps arrow and function keys"]
     cons: ["No number pad", "Compact layout has a learning curve"]
     url: "https://www.amazon.com/dp/B0D14N2QZF?tag=mrmzone08-20"
+    photo: "keyboard-2"
     art: "keyboard"
   - label: "Best office brand"
     name: "Logitech MX Mechanical Wireless Keyboard"
@@ -39,6 +41,7 @@ picks:
     pros: ["Quiet, office-friendly design", "Pairs with several devices", "Plain styling"]
     cons: ["Higher price", "Switches are not hot-swappable"]
     url: "https://www.amazon.com/dp/B09LK1P1RD?tag=mrmzone08-20"
+    photo: "keyboard-3"
     art: "keyboard"
   - label: "Best budget"
     name: "Redragon K673 PRO Wireless Keyboard"
