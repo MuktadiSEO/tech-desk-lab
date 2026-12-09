@@ -13,7 +13,7 @@
     <path d="M30 410l-10 12M60 410l-10 12M90 410l-10 12M120 410l-10 12M150 410l-10 12M180 410l-10 12M210 410l-10 12M240 410l-10 12M270 410l-10 12M300 410l-10 12M330 410l-10 12M360 410l-10 12M390 410l-10 12M420 410l-10 12M450 410l-10 12M480 410l-10 12M510 410l-10 12M540 410l-10 12M570 410l-10 12M600 410l-10 12M630 410l-10 12" stroke="#c3ccc6" stroke-width="1.2" />
 
     <!-- desk -->
-    <a class="part" href="/category/chairs-and-desks" aria-label="Desks: see chair and desk guides">
+    <a class="part" href="/category/chairs-and-desks" aria-label="Desks: see chair and desk guides" data-tip="Desk: about 120 cm wide and 70 cm deep is a practical minimum for a laptop and one monitor." data-more="Chair and desk guides">
       <rect class="fill ln" x="268" y="226" width="330" height="14" rx="3" />
       <path class="ln" d="M292 240V410M574 240V410M282 410h22M564 410h22" />
       <path class="ln" d="M292 300H574" stroke-width="1.6" opacity=".45" />
@@ -21,29 +21,35 @@
     </a>
 
     <!-- keyboard -->
-    <a class="part" href="/category/keyboards-and-mice" aria-label="Keyboards and mice guides">
+    <a class="part" href="/category/keyboards-and-mice" aria-label="Keyboards and mice guides" data-tip="Keyboard: keep it close, so your elbows stay near your sides and your wrists relaxed." data-more="Keyboard and mouse guides">
       <path class="fill ln" d="M300 226l4-9h74l2 9z" />
       <g class="tag" transform="translate(312 254)"><rect x="0" y="0" width="80" height="24" rx="5" /><text x="10" y="16.5">Keyboard</text></g>
     </a>
 
     <!-- monitor -->
-    <a class="part" href="/category/monitors" aria-label="Monitor guides">
+    <a class="part" href="/category/monitors" aria-label="Monitor guides" data-tip="Monitor: top of the screen at or just below eye level, about an arm's length away." data-more="Monitor guides">
       <path class="fill ln" d="M520 226h56l-6-6h-44z" />
-      <path class="ln" d="M548 220V164" stroke-width="5" />
-      <path class="fill ln" d="M537 66l12 -2v104l-12 2z" />
-      <path class="soft" d="M539 70l8 -1.5v96l-8 1.5z" />
+      <g class="mv-monitor">
+        <path class="ln" d="M548 220V164" stroke-width="5" />
+        <path class="fill ln" d="M537 66l12 -2v104l-12 2z" />
+        <path class="soft" d="M539 70l8 -1.5v96l-8 1.5z" />
+      </g>
       <g class="tag" transform="translate(568 120)"><rect x="0" y="0" width="70" height="24" rx="5" /><text x="10" y="16.5">Monitor</text></g>
     </a>
 
+    <!-- lamp light -->
+    <path class="lightcone" d="M486 146l24 -2 44 82H430z" />
+
     <!-- lamp -->
-    <a class="part" href="/category/accessories" aria-label="Accessory guides">
+    <a class="part" href="/category/accessories" aria-label="Accessory guides" data-tip="Light: no glare on the screen, and never only behind you on video calls." data-more="Accessory guides">
       <path class="ln" d="M452 226h36M470 226l-14-64 40-34" />
-      <path class="fill ln" d="M488 122l26 18-8 10-26-16z" />
+      <path class="fill ln lamphead" d="M488 122l26 18-8 10-26-16z" />
       <g class="tag" transform="translate(398 140)"><rect x="0" y="0" width="50" height="24" rx="5" /><text x="10" y="16.5">Light</text></g>
     </a>
 
     <!-- chair -->
-    <a class="part" href="/guides/ergonomic-chair-buying-guide" aria-label="Ergonomic chair buying guide">
+    <a class="part" href="/guides/ergonomic-chair-buying-guide" aria-label="Ergonomic chair buying guide" data-tip="Chair: a seat height that keeps your feet flat on the floor and your knees free." data-more="Ergonomic chair guide">
+      <g class="mv-chair">
       <path class="fill ln" d="M96 140c-4 0-7 3-6 7l12 112c1 5 4 7 8 7h8L106 146c-1-4-5-6-10-6z" />
       <path class="fill ln" d="M110 266h112c6 0 10 4 10 10v4H108z" />
       <path class="ln" d="M206 266v-24" stroke-width="3" /><path class="ln" d="M190 240h36" stroke-width="6" />
@@ -51,6 +57,7 @@
       <path class="ln" d="M168 346v20M110 380l58-14 58 14" />
       <circle class="fill ln" cx="112" cy="396" r="12" />
       <circle class="fill ln" cx="224" cy="396" r="12" />
+      </g>
       <g class="tag" transform="translate(58 300)"><rect x="0" y="0" width="54" height="24" rx="5" /><text x="10" y="16.5">Chair</text></g>
     </a>
 
@@ -74,5 +81,29 @@
     <path class="dim" d="M250 410v-36M330 410v-36M250 380h80" />
     <text class="dimtxt" x="342" y="384">Feet flat, knees free</text>
   </svg>
-  <figcaption>Tap the chair, desk, keyboard, light or monitor to open its guides.</figcaption>
+  <figcaption aria-live="polite"><span class="dd-default">Tap the chair, desk, keyboard, light or monitor to open its guides.</span><span class="dd-tip" hidden></span></figcaption>
 </figure>
+
+<script>
+  document.querySelectorAll<HTMLElement>('.drawing').forEach((fig) => {
+    const def = fig.querySelector<HTMLElement>('.dd-default');
+    const tip = fig.querySelector<HTMLElement>('.dd-tip');
+    if (!def || !tip) return;
+    const show = (a: Element) => {
+      tip.innerHTML = '';
+      const t = document.createElement('span');
+      t.textContent = a.getAttribute('data-tip') || '';
+      const m = document.createElement('b');
+      m.textContent = ' ' + (a.getAttribute('data-more') || '');
+      tip.append(t, m);
+      def.hidden = true; tip.hidden = false;
+    };
+    const hide = () => { tip.hidden = true; def.hidden = false; };
+    fig.querySelectorAll('a.part').forEach((a) => {
+      a.addEventListener('mouseenter', () => show(a));
+      a.addEventListener('focus', () => show(a));
+      a.addEventListener('mouseleave', hide);
+      a.addEventListener('blur', hide);
+    });
+  });
+</script>
