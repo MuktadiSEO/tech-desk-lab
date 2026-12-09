@@ -12,6 +12,8 @@ const pick = z.object({
   url: z.string().url().optional(),
   // Key of a line drawing in PickArt.astro (product type, not the exact model).
   art: z.string().optional(),
+  // File name (no extension) of a photo in src/assets/picks/. Shown instead of the drawing.
+  photo: z.string().optional(),
 });
 
 const guides = defineCollection({

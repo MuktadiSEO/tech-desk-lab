@@ -1,0 +1,17 @@
+---
+// Photo for a pick card. Files live in src/assets/picks/<name>.jpg.
+import { Image } from 'astro:assets';
+interface Props { name?: string; alt: string }
+const { name = '', alt } = Astro.props;
+const files = import.meta.glob<{ default: ImageMetadata }>('../assets/picks/*.{jpg,jpeg,png,webp}', { eager: true });
+const hit = Object.entries(files).find(([p]) => p.split('/').pop()!.replace(/\.[a-z]+$/, '') === name);
+---
+{hit && (
+  <div class="pickphoto"><Image src={hit[1].default} alt={alt} widths={[480, 760, 1200]} sizes="(min-width: 900px) 760px, 100vw" /></div>
+)}
+
+<style is:global>
+  .pickphoto { border-bottom: 1px solid var(--rule); background: var(--paper-2); }
+  .pickphoto img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; }
+  .toppick .pickphoto { border: 0; border-radius: 10px; overflow: hidden; margin: 0 0 14px; }
+</style>

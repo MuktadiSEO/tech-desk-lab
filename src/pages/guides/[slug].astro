@@ -4,6 +4,7 @@ import { render } from 'astro:content';
 import Base from '../../layouts/Base.astro';
 import Breadcrumbs from '../../components/Breadcrumbs.astro';
 import GuideCard from '../../components/GuideCard.astro';
+import PickPhoto from '../../components/PickPhoto.astro';
 import PickArt from '../../components/PickArt.astro';
 import Icon from '../../components/Icon.astro';
 import { TEAM, SITE, categoryBySlug } from '../../config';
@@ -130,14 +131,15 @@ if (d.faqs.length) {
             {d.picksNote && <p class="picks__note">{d.picksNote}</p>}
             {d.picks.map((p, i) => (
               <article class="product">
-                <div class={`product__top${p.art ? ' product__top--art' : ''}`}>
+                {p.photo && (<PickPhoto name={p.photo} alt={p.name} />)}
+                <div class={`product__top${p.art && !p.photo ? ' product__top--art' : ''}`}>
                   <span class="product__num">{i + 1}</span>
                   <div>
                     <span class="label">{p.label}</span>
                     <h3>{p.name}</h3>
                     <p style="margin:0;color:var(--muted)">{p.summary}</p>
                   </div>
-                  {p.art && (<div class="product__art"><PickArt kind={p.art} /></div>)}
+                  {p.art && !p.photo && (<div class="product__art"><PickArt kind={p.art} /></div>)}
                 </div>
                 {p.specs.length > 0 && (<ul class="spec-list" style="margin-top:12px">{p.specs.map((s) => (<li>{s}</li>))}</ul>)}
                 <div class="pros-cons">
@@ -145,7 +147,7 @@ if (d.faqs.length) {
                   <div class="cons"><h4>Trade-offs</h4><ul>{p.cons.map((x) => (<li>{x}</li>))}</ul></div>
                 </div>
                 {p.url && (
-                  <p style="margin:14px 0 0"><a class="btn btn--sm" href={p.url} target="_blank" rel="sponsored nofollow noopener">View on Amazon <Icon name="arrow" size={16} /></a></p>
+                  <p style="margin:14px 0 0"><a class="btn btn--sm" href={p.url} target="_blank" rel="sponsored nofollow noopener">Check price on Amazon <Icon name="arrow" size={16} /></a></p>
                 )}
               </article>
             ))}

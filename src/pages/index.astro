@@ -1,6 +1,7 @@
 ---
 import { Image } from 'astro:assets';
 import Base from '../layouts/Base.astro';
+import PickPhoto from '../components/PickPhoto.astro';
 import PickArt from '../components/PickArt.astro';
 import Icon from '../components/Icon.astro';
 import DeskDrawing from '../components/DeskDrawing.astro';
@@ -88,13 +89,14 @@ const jsonld = [
       <div class="toppicks">
         {topPicks.map(({ guide, pick }) => (
           <article class="toppick">
-            {pick.art && (<div class="toppick__art"><PickArt kind={pick.art} /></div>)}
+            {pick.photo && (<PickPhoto name={pick.photo} alt={pick.name} />)}
+            {pick.art && !pick.photo && (<div class="toppick__art"><PickArt kind={pick.art} /></div>)}
             <span class="label">{pick.label}</span>
             <h3>{pick.name}</h3>
             <p>{pick.summary}</p>
             <ul>{pick.specs.slice(0, 3).map((x) => (<li>{x}</li>))}</ul>
             <div class="toppick__cta">
-              <a class="btn btn--sm" href={pick.url} target="_blank" rel="sponsored nofollow noopener">View on Amazon <Icon name="arrow" size={16} /></a>
+              <a class="btn btn--sm" href={pick.url} target="_blank" rel="sponsored nofollow noopener">Check price on Amazon <Icon name="arrow" size={16} /></a>
               <a class="link-plain" href={`/guides/${guide.id}`}>Read the guide</a>
             </div>
           </article>
