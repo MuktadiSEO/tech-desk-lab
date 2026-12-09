@@ -4,8 +4,7 @@
 ---
 
 <figure class="drawing draw-anim">
-  <svg viewBox="0 0 660 460" role="img" aria-labelledby="dd-title dd-desc">
-    <title id="dd-title">A well set-up desk, drawn from the side</title>
+  <svg viewBox="0 0 660 460" role="img" aria-label="A well set-up desk, drawn from the side" aria-describedby="dd-desc">
     <desc id="dd-desc">The top of the screen sits at eye level, about an arm's length (50 to 70 cm) away. Elbows bend about 90 to 110 degrees at the keyboard, and feet rest flat on the floor.</desc>
 
     <!-- floor -->
@@ -89,16 +88,25 @@
     const def = fig.querySelector<HTMLElement>('.dd-default');
     const tip = fig.querySelector<HTMLElement>('.dd-tip');
     if (!def || !tip) return;
+    let timer: number | undefined;
+    let current: Element | null = null;
     const show = (a: Element) => {
+      clearTimeout(timer);
+      if (current === a) return;
+      current = a;
       tip.innerHTML = '';
       const t = document.createElement('span');
-      t.textContent = a.getAttribute('data-tip') || '';
+      t.textContent = (a.getAttribute('data-tip') || '') + ' ';
       const m = document.createElement('b');
-      m.textContent = ' ' + (a.getAttribute('data-more') || '');
+      m.textContent = (a.getAttribute('data-more') || '') + ' →';
       tip.append(t, m);
       def.hidden = true; tip.hidden = false;
     };
-    const hide = () => { tip.hidden = true; def.hidden = false; };
+    // small delay, so moving between two parts does not flash the default text
+    const hide = () => {
+      clearTimeout(timer);
+      timer = window.setTimeout(() => { current = null; tip.hidden = true; def.hidden = false; }, 250);
+    };
     fig.querySelectorAll('a.part').forEach((a) => {
       a.addEventListener('mouseenter', () => show(a));
       a.addEventListener('focus', () => show(a));

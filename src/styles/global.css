@@ -138,7 +138,7 @@ body.menu-open { overflow: hidden; }
 @keyframes light-on { from { opacity: 0; } 40% { opacity: .32; } to { opacity: .2; } }
 @keyframes lamp-on { from { fill: var(--white); } to { fill: #f6e3b0; } }
 .drawing .lamphead { fill: #f6e3b0; }
-.dd-tip b { color: var(--green); font-weight: 600; }
+.dd-tip b { color: var(--green); font-weight: 600; white-space: nowrap; }
 @keyframes draw { to { stroke-dashoffset: 0; } }
 @keyframes fadein { to { opacity: 1; } }
 .drawing figcaption { font-size: .88rem; color: var(--muted); margin-top: 8px; text-align: right; }
@@ -410,5 +410,7 @@ figure { margin: 0; } .article-cover { margin: 8px 0 44px; }
 .share__native-li[hidden] { display: none; }
 
 .drawing figcaption { min-height: 2.9em; }
-.drawing figcaption .dd-tip { display: inline; }
+.drawing figcaption .dd-tip { display: inline; animation: fadein-tip .2s ease-out; }
+.drawing figcaption { text-wrap: balance; }
+@keyframes fadein-tip { from { opacity: 0; } to { opacity: 1; } }
 .drawing figcaption [hidden] { display: none; }
