@@ -1,64 +1,50 @@
 ---
 import { Image } from 'astro:assets';
 import Base from '../layouts/Base.astro';
-import GuideCard from '../components/GuideCard.astro';
 import Icon from '../components/Icon.astro';
+import DeskDrawing from '../components/DeskDrawing.astro';
 import { CATEGORIES, SITE } from '../config';
-import { allGuides } from '../lib/guides';
-import workspace from '../assets/images/workspace.jpg';
+import { allGuides, formatDate, readingMinutes } from '../lib/guides';
 
 const guides = await allGuides();
-const featured = guides.filter((g) => g.data.featured).slice(0, 3);
-const rest = guides.filter((g) => !featured.includes(g)).slice(0, 6);
+const byId = (id: string) => guides.find((g) => g.id === id)!;
 const counts = Object.fromEntries(CATEGORIES.map((c) => [c.slug, guides.filter((g) => g.data.category === c.slug).length]));
+const lead = guides.find((g) => g.data.featured) ?? guides[0];
+const latest = guides.filter((g) => g.id !== lead.id).slice(0, 5);
+
+const symptoms = [
+  { feel: 'Neck or shoulders ache by mid-afternoon', why: 'Usually a screen that sits too low or too far away.', id: 'ergonomic-desk-setup-guide' },
+  { feel: 'Lower back aches after a long day', why: 'Your chair may not support you where it should.', id: 'ergonomic-chair-buying-guide' },
+  { feel: 'You spend the day looking down at a laptop', why: 'A stand plus a separate keyboard fixes the angle.', id: 'laptop-stand-buying-guide' },
+  { feel: 'Text looks soft, or you run out of screen', why: 'Size, resolution and ports decide this.', id: 'home-office-monitor-buying-guide' },
+  { feel: 'You look grey and grainy on video calls', why: 'Light matters more than the camera.', id: 'webcam-and-lighting-guide' },
+  { feel: 'A tangle of adapters every morning', why: 'One hub or dock can turn it into one cable.', id: 'usb-c-hub-and-dock-guide' },
+  { feel: 'You sit for eight hours straight', why: 'A standing desk helps, if it is stable at your height.', id: 'standing-desk-buying-guide' },
+  { feel: 'Typing feels loud, mushy or tiring', why: 'Layout and switch feel change everything.', id: 'mechanical-keyboards-for-work' },
+];
 
 const jsonld = [
-  {
-    '@context': 'https://schema.org',
-    '@type': 'WebSite',
-    name: SITE.name,
-    url: SITE.url,
-    description: SITE.description,
-    inLanguage: 'en',
-  },
-  {
-    '@context': 'https://schema.org',
-    '@type': 'Organization',
-    name: SITE.name,
-    url: SITE.url,
-    logo: `${SITE.url}/logo-512.png`,
-  },
+  { '@context': 'https://schema.org', '@type': 'WebSite', name: SITE.name, url: SITE.url, description: SITE.description, inLanguage: 'en' },
+  { '@context': 'https://schema.org', '@type': 'Organization', name: SITE.name, url: SITE.url, logo: `${SITE.url}/logo-512.png` },
 ];
 ---
 
-<Base
-  title="Home office gear, thoughtfully chosen"
-  description={SITE.description}
-  path="/"
-  jsonld={jsonld}
->
+<Base title="Home office gear, thoughtfully chosen" description={SITE.description} path="/" jsonld={jsonld}>
   <section class="hero">
     <div class="wrap hero__grid">
       <div>
-        <p class="eyebrow">Independent buying guides</p>
-        <h1>Home office gear, thoughtfully chosen.</h1>
+        <h1>Set up a desk you can work at all day.</h1>
         <p class="hero__lead">
-          Clear, researched guides to monitors, chairs, desks, keyboards and the little things that make remote
-          work better. Less guesswork. Fewer gadgets you don't need.
+          Independent buying guides for monitors, chairs, desks, keyboards and the small things that make remote work
+          more comfortable. We explain what fits your body and your space, so you buy less and buy right.
         </p>
         <div class="hero__cta">
-          <a class="btn" href="/guides">Explore the guides <Icon name="arrow" size={18} /></a>
-          <a class="btn btn--ghost" href="/how-we-choose">How we choose</a>
+          <a class="btn" href="/guides">Browse all guides</a>
+          <a class="btn btn--ghost" href="/guides/ergonomic-desk-setup-guide">Fix your desk setup</a>
         </div>
-        <ul class="trust">
-          <li><Icon name="shield" size={20} /> Independent opinions</li>
-          <li><Icon name="book" size={20} /> Specs and owner feedback, compared</li>
-          <li><Icon name="clock" size={20} /> Updated when things change</li>
-        </ul>
+        <p class="hero__fine">Research-based guides. We compare specifications, documentation and owner feedback, and we say so on every page.</p>
       </div>
-      <div class="hero__media">
-        <Image src={workspace} alt="Sunlit home office with an oak desk, monitor, laptop stand and ergonomic chair" widths={[480, 720, 960]} sizes="(min-width: 900px) 540px, 100vw" loading="eager" fetchpriority="high" />
-      </div>
+      <DeskDrawing />
     </div>
   </section>
 
@@ -66,69 +52,80 @@ const jsonld = [
     <div class="wrap">
       <div class="section__head">
         <div>
-          <p class="eyebrow">The shortlist</p>
-          <h2>A good place to start</h2>
-          <p>Practical guides to your next everyday upgrade.</p>
-        </div>
-        <a class="link-arrow" href="/guides">All guides <Icon name="arrow" size={18} /></a>
-      </div>
-      <div class="grid grid--3">
-        {featured.map((g) => (<GuideCard guide={g} eager />))}
-      </div>
-    </div>
-  </section>
-
-  <section class="section section--soft">
-    <div class="wrap">
-      <div class="section__head">
-        <div>
-          <p class="eyebrow">One upgrade at a time</p>
-          <h2>What's on your desk?</h2>
-          <p>Find the advice you need, right where you need it.</p>
+          <h2>Start with what's bothering you</h2>
+          <p>Most desk problems have a simple cause. Pick the one that sounds like your day.</p>
         </div>
       </div>
-      <div class="grid grid--cats">
-        {CATEGORIES.map((c) => (
-          <a class="cat" href={`/category/${c.slug}`}>
-            <span class="cat__icon"><Icon name={c.icon} size={24} /></span>
-            <strong>{c.name}</strong>
-            <span>{c.blurb}</span>
-            <span class="muted" style="font-size:.85rem">{counts[c.slug]} {counts[c.slug] === 1 ? 'guide' : 'guides'}</span>
+      <div class="symptoms">
+        {symptoms.map((s) => (
+          <a class="symptom" href={`/guides/${s.id}`}>
+            <strong>{s.feel}</strong>
+            <span>{s.why}</span>
+            <em>Read the guide</em>
           </a>
         ))}
       </div>
     </div>
   </section>
 
+  <section class="section section--tint">
+    <div class="wrap">
+      <div class="section__head">
+        <div>
+          <h2>Or browse by what's on your desk</h2>
+        </div>
+        <a class="link-plain" href="/guides">All {guides.length} guides</a>
+      </div>
+      <nav class="shelf" aria-label="Guide categories">
+        {CATEGORIES.map((c) => (
+          <a href={`/category/${c.slug}`}>
+            <span class="shelf__ico"><Icon name={c.icon} size={30} /></span>
+            <strong>{c.name}</strong>
+            <span>{c.blurb}</span>
+            <small>{counts[c.slug]} {counts[c.slug] === 1 ? 'guide' : 'guides'}</small>
+          </a>
+        ))}
+      </nav>
+    </div>
+  </section>
+
   <section class="section">
     <div class="wrap">
-      <div class="band">
-        <div>
-          <p class="eyebrow">Less hype. More help.</p>
-          <h2>Your workday deserves a little thought.</h2>
-          <p>We're here to make choosing home office gear simpler, not to fill your desk with things you don't need.</p>
-          <a class="btn" href="/how-we-choose">See how we research</a>
-        </div>
-        <ul>
-          <li><Icon name="check" size={22} /><span><strong>Say what a product is not good at</strong>Every guide lists real trade-offs, not just highlights.</span></li>
-          <li><Icon name="check" size={22} /><span><strong>Honest about our method</strong>We tell you when a guide is research-based and not hands-on testing.</span></li>
-          <li><Icon name="check" size={22} /><span><strong>Fit before features</strong>The right size, height and connections beat a longer spec list.</span></li>
+      <div class="section__head">
+        <div><h2>Recently updated</h2></div>
+      </div>
+      <div class="lead-story">
+        <article class="lead-story__main">
+          <div class="ls-img"><Image src={lead.data.cover} alt={lead.data.coverAlt} widths={[640, 960, 1280]} sizes="(min-width: 1040px) 640px, 100vw" /></div>
+          <h3><a href={`/guides/${lead.id}`}>{lead.data.title}</a></h3>
+          <p>{lead.data.description}</p>
+          <div class="card__meta"><span class="chip">{CATEGORIES.find((c) => c.slug === lead.data.category)?.name}</span><span>{readingMinutes(lead)} min read</span><span>Updated {formatDate(lead.data.updated)}</span></div>
+        </article>
+        <ul class="reads">
+          {latest.map((g) => (
+            <li>
+              <a href={`/guides/${g.id}`}>
+                <Image src={g.data.cover} alt="" widths={[184]} sizes="92px" loading="eager" />
+                <span><strong>{g.data.title}</strong><small>{readingMinutes(g)} min read</small></span>
+              </a>
+            </li>
+          ))}
         </ul>
       </div>
     </div>
   </section>
 
-  <section class="section" style="padding-top:0">
-    <div class="wrap">
-      <div class="section__head">
-        <div>
-          <p class="eyebrow">Fresh from the desk</p>
-          <h2>The latest reads</h2>
-          <p>Small changes. A noticeable difference.</p>
-        </div>
+  <section class="section section--tint">
+    <div class="wrap method">
+      <div>
+        <h2>How we decide what to recommend</h2>
+        <p style="margin-top:18px"><a class="link-plain" href="/how-we-choose">Read our full method</a></p>
       </div>
-      <div class="grid grid--3">
-        {rest.map((g) => (<GuideCard guide={g} />))}
+      <div class="method__list">
+        <div><h3>Fit before features</h3><p>The right size, height and connections for your desk matter more than a longer spec list.</p></div>
+        <div><h3>Trade-offs in writing</h3><p>Every guide says what a product type is not good at, as clearly as what it does well.</p></div>
+        <div><h3>Honest about method</h3><p>We compare manufacturer specifications, documentation and long-term owner feedback. When a guide is research-based rather than hands-on, we say so.</p></div>
+        <div><h3>No paid placement</h3><p>Brands cannot pay to be included. If we earn a commission later, it never changes what we recommend or what you pay.</p></div>
       </div>
     </div>
   </section>

@@ -1,0 +1,78 @@
+---
+// Side elevation of a home office desk, measured the way our guides describe it.
+// Each piece of furniture links to its category.
+---
+
+<figure class="drawing draw-anim">
+  <svg viewBox="0 0 660 460" role="img" aria-labelledby="dd-title dd-desc">
+    <title id="dd-title">A well set-up desk, drawn from the side</title>
+    <desc id="dd-desc">The top of the screen sits at eye level, about an arm's length (50 to 70 cm) away. Elbows bend about 90 to 110 degrees at the keyboard, and feet rest flat on the floor.</desc>
+
+    <!-- floor -->
+    <path class="ln" d="M20 410H640" stroke-width="2.6" />
+    <path d="M30 410l-10 12M60 410l-10 12M90 410l-10 12M120 410l-10 12M150 410l-10 12M180 410l-10 12M210 410l-10 12M240 410l-10 12M270 410l-10 12M300 410l-10 12M330 410l-10 12M360 410l-10 12M390 410l-10 12M420 410l-10 12M450 410l-10 12M480 410l-10 12M510 410l-10 12M540 410l-10 12M570 410l-10 12M600 410l-10 12M630 410l-10 12" stroke="#c3ccc6" stroke-width="1.2" />
+
+    <!-- desk -->
+    <a class="part" href="/category/chairs-and-desks" aria-label="Desks: see chair and desk guides">
+      <rect class="fill ln" x="268" y="226" width="330" height="14" rx="3" />
+      <path class="ln" d="M292 240V410M574 240V410M282 410h22M564 410h22" />
+      <path class="ln" d="M292 300H574" stroke-width="1.6" opacity=".45" />
+      <g class="tag" transform="translate(470 300)"><rect x="0" y="0" width="54" height="24" rx="5" /><text x="10" y="16.5">Desk</text></g>
+    </a>
+
+    <!-- keyboard -->
+    <a class="part" href="/category/keyboards-and-mice" aria-label="Keyboards and mice guides">
+      <path class="fill ln" d="M300 226l4-9h74l2 9z" />
+      <g class="tag" transform="translate(312 254)"><rect x="0" y="0" width="80" height="24" rx="5" /><text x="10" y="16.5">Keyboard</text></g>
+    </a>
+
+    <!-- monitor -->
+    <a class="part" href="/category/monitors" aria-label="Monitor guides">
+      <path class="fill ln" d="M520 226h56l-6-6h-44z" />
+      <path class="ln" d="M548 220V164" stroke-width="5" />
+      <path class="fill ln" d="M537 66l12 -2v104l-12 2z" />
+      <path class="soft" d="M539 70l8 -1.5v96l-8 1.5z" />
+      <g class="tag" transform="translate(568 120)"><rect x="0" y="0" width="70" height="24" rx="5" /><text x="10" y="16.5">Monitor</text></g>
+    </a>
+
+    <!-- lamp -->
+    <a class="part" href="/category/accessories" aria-label="Accessory guides">
+      <path class="ln" d="M452 226h36M470 226l-14-64 40-34" />
+      <path class="fill ln" d="M488 122l26 18-8 10-26-16z" />
+      <g class="tag" transform="translate(398 140)"><rect x="0" y="0" width="50" height="24" rx="5" /><text x="10" y="16.5">Light</text></g>
+    </a>
+
+    <!-- chair -->
+    <a class="part" href="/guides/ergonomic-chair-buying-guide" aria-label="Ergonomic chair buying guide">
+      <path class="fill ln" d="M96 140c-4 0-7 3-6 7l12 112c1 5 4 7 8 7h8L106 146c-1-4-5-6-10-6z" />
+      <path class="fill ln" d="M110 266h112c6 0 10 4 10 10v4H108z" />
+      <path class="ln" d="M206 266v-24" stroke-width="3" /><path class="ln" d="M190 240h36" stroke-width="6" />
+      <path class="ln" d="M168 280v66" stroke-width="7" />
+      <path class="ln" d="M168 346v20M110 380l58-14 58 14" />
+      <circle class="fill ln" cx="112" cy="396" r="12" />
+      <circle class="fill ln" cx="224" cy="396" r="12" />
+      <g class="tag" transform="translate(58 300)"><rect x="0" y="0" width="54" height="24" rx="5" /><text x="10" y="16.5">Chair</text></g>
+    </a>
+
+    <!-- eye point and eye line -->
+    <circle cx="168" cy="66" r="9" fill="none" stroke="#1b2630" stroke-width="2" />
+    <circle cx="168" cy="66" r="3.5" fill="#1b2630" />
+    <path class="dash" d="M180 66H534" />
+    <text class="dimtxt" x="188" y="58">Top of screen at eye level</text>
+
+    <!-- viewing distance -->
+    <path class="dim" d="M168 26H543M168 18v16M543 18v16M176 21l-8 5 8 5M535 21l8 5-8 5" />
+    <rect x="276" y="15" width="162" height="22" style="fill:var(--paper)" />
+    <text class="dimtxt" x="286" y="31">50–70 cm, an arm's length</text>
+
+    <!-- elbow angle -->
+    <path class="dim" d="M262 176a40 40 0 0 1 40 40" />
+    <text class="dimtxt" x="250" y="152">Elbows 90–110°</text>
+    <text class="dimsub" x="250" y="169">keyboard at elbow height</text>
+
+    <!-- feet -->
+    <path class="dim" d="M250 410v-36M330 410v-36M250 380h80" />
+    <text class="dimtxt" x="342" y="384">Feet flat, knees free</text>
+  </svg>
+  <figcaption>Tap the chair, desk, keyboard, light or monitor to open its guides.<span class="swipe"> Swipe to see the whole desk.</span></figcaption>
+</figure>

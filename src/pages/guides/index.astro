@@ -20,9 +20,7 @@ const guides = await allGuides();
       <h1>All buying guides</h1>
       <p>Researched, practical guides for a more comfortable home office. Pick a topic or browse everything below.</p>
     </header>
-    <p style="display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 32px">
-      {CATEGORIES.map((c) => (<a class="chip" href={`/category/${c.slug}`} style="text-decoration:none;padding:8px 14px;font-size:.8rem">{c.name}</a>))}
-    </p>
+    <nav class="filters" aria-label="Categories">{CATEGORIES.map((c) => (<a href={`/category/${c.slug}`}>{c.name}</a>))}</nav>
     <div class="grid grid--3" style="padding-bottom:72px">
       {guides.map((g) => (<GuideCard guide={g} />))}
     </div>
