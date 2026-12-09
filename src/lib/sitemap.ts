@@ -31,7 +31,7 @@ export function sitemapIndex(files: UrlEntry[]): Response {
 
 export type SitemapKind = 'index' | 'urlset';
 
-const PAGES = ['/', '/guides', '/about', '/how-we-choose', '/contact', '/privacy-policy', '/affiliate-disclosure'];
+const PAGES = ['/', '/guides', '/about', '/how-we-choose', '/contact', '/privacy-policy', '/affiliate-disclosure', '/terms'];
 export const SITEMAP_FILES = ['page-sitemap', 'category-sitemap', 'post-sitemap'] as const;
 
 /** Entries for each sitemap file, shared by the XML endpoints and the HTML view browsers get. */
