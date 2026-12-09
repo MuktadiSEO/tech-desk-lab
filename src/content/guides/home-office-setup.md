@@ -41,6 +41,7 @@ picks:
     pros: ["Sharp text", "Room for two windows"]
     cons: ["No USB-C on this version"]
     url: "https://www.amazon.com/dp/B0GD1LMWH3?tag=mrmzone08-20"
+    photo: "monitor-4"
     art: "monitor"
   - label: "Webcam"
     name: "Logitech C920x HD Pro Webcam"

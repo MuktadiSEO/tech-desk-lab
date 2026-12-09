@@ -23,6 +23,7 @@ picks:
     pros: ["Sharp text at normal desk distance", "One-cable laptop connection over USB-C", "Smooth scrolling at 144 Hz"]
     cons: ["Costs more than the non-USB-C version", "Check the USB-C charging wattage against your laptop"]
     url: "https://www.amazon.com/dp/B0GD21577Z?tag=mrmzone08-20"
+    photo: "monitor-1"
     art: "monitor"
   - label: "Best budget"
     name: "Philips 241V8LB 24-inch Full HD Monitor"
@@ -31,6 +32,7 @@ picks:
     pros: ["Low cost", "Fits small desks", "Can go on a monitor arm"]
     cons: ["Text is less sharp than 1440p", "Basic stand", "No USB-C"]
     url: "https://www.amazon.com/dp/B0C8ZKV5R9?tag=mrmzone08-20"
+    photo: "monitor-2"
     art: "monitor"
   - label: "Best 4K"
     name: "Dell 27 4K USB-C Monitor (S2725QC)"
@@ -39,6 +41,7 @@ picks:
     pros: ["Very crisp text with display scaling", "IPS colours suit photo work", "USB-C for laptops"]
     cons: ["Asks more of your laptop's graphics", "Higher price than 1440p"]
     url: "https://www.amazon.com/dp/B0F1GFD44G?tag=mrmzone08-20"
+    photo: "monitor-3"
     art: "monitor"
   - label: "Best value 1440p"
     name: "KTC 27-inch QHD Monitor (H27T27S)"
@@ -47,6 +50,7 @@ picks:
     pros: ["Good price for the resolution", "Smooth refresh rate", "Works for work and casual gaming"]
     cons: ["Less-known brand", "No USB-C", "Stand adjustments are limited"]
     url: "https://www.amazon.com/dp/B0D3PKPZCK?tag=mrmzone08-20"
+    photo: "monitor-4"
     art: "monitor"
   - label: "Best portable"
     name: "KYY 15.6-inch Portable Monitor"
@@ -55,6 +59,7 @@ picks:
     pros: ["Easy to store or travel with", "Low price for a second screen"]
     cons: ["Small text and limited workspace", "Needs a laptop port that supports video"]
     url: "https://www.amazon.com/dp/B088D8JG3L?tag=mrmzone08-20"
+    photo: "monitor-5"
     art: "portable-monitor"
 faqs:
   - q: "Is a 4K monitor worth it for office work?"
