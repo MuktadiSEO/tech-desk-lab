@@ -14,7 +14,7 @@ takeaways:
   - "Aim for relaxed shoulders, elbows near a right angle, and the top of the screen near eye level."
   - "The best posture is the next one. Move and change position regularly."
 picksTitle: "Gear that helps with setup"
-picksNote: "We have not tested these models hands-on. They are chosen from manufacturer specifications and buyer feedback on Amazon, and listings change, so check the current details before you buy. Drawings show the type of product, not the exact model."
+picksNote: "We have not tested these models hands-on. They are chosen from manufacturer specifications and buyer feedback on Amazon, and listings change, so check the current details before you buy. Pictures show the type of product, not the exact model."
 picks:
   - label: "Monitor arm"
     name: "HUANUO Single Monitor Mount"

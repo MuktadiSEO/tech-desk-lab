@@ -14,7 +14,7 @@ takeaways:
   - "A 34-inch ultrawide is about 80 cm wide, while two 27-inch screens take roughly 120 cm. Measure your desk first."
   - "Check how many external displays your laptop supports before you buy either option."
 picksTitle: "Screens and mounts worth a look"
-picksNote: "We have not tested these models hands-on. They are chosen from manufacturer specifications and buyer feedback on Amazon, and listings change, so check the current details before you buy. Drawings show the type of product, not the exact model."
+picksNote: "We have not tested these models hands-on. They are chosen from manufacturer specifications and buyer feedback on Amazon, and listings change, so check the current details before you buy. Pictures show the type of product, not the exact model."
 picks:
   - label: "Ultrawide pick"
     name: "Dell 34 Curved Monitor (S3425DW)"

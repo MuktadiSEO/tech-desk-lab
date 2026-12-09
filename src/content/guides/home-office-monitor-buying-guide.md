@@ -14,7 +14,7 @@ takeaways:
   - "Check ports before price. USB-C only helps if it carries video and enough charging power for your laptop."
   - "Height adjustment or a VESA mount matters more for comfort than extra refresh rate or colour claims."
 picksTitle: "Monitors worth a look"
-picksNote: "We have not tested these models hands-on. They are chosen from manufacturer specifications and buyer feedback on Amazon, and listings change, so check the current details before you buy. Drawings show the type of product, not the exact model."
+picksNote: "We have not tested these models hands-on. They are chosen from manufacturer specifications and buyer feedback on Amazon, and listings change, so check the current details before you buy. Pictures show the type of product, not the exact model."
 picks:
   - label: "Best overall"
     name: "Dell 27 Plus QHD USB-C Monitor (S2725DC)"

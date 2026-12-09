@@ -14,7 +14,7 @@ takeaways:
   - "A dock suits a permanent desk. A compact hub suits light use and travel."
   - "Match the dock's charging power and display support to your laptop and monitors."
 picksTitle: "Hubs and docks worth a look"
-picksNote: "We have not tested these models hands-on. They are chosen from manufacturer specifications and buyer feedback on Amazon, and listings change, so check the current details before you buy. Drawings show the type of product, not the exact model."
+picksNote: "We have not tested these models hands-on. They are chosen from manufacturer specifications and buyer feedback on Amazon, and listings change, so check the current details before you buy. Pictures show the type of product, not the exact model."
 picks:
   - label: "Best hub overall"
     name: "Anker 7-in-1 USB-C Hub"

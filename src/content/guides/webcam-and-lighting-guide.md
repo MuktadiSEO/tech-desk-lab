@@ -14,7 +14,7 @@ takeaways:
   - "Put the camera near eye level and face your light source, never sit with a window behind you."
   - "Clear audio matters as much as picture. A headset often helps more than a better camera."
 picksTitle: "Webcams and lights worth a look"
-picksNote: "We have not tested these models hands-on. They are chosen from manufacturer specifications and buyer feedback on Amazon, and listings change, so check the current details before you buy. Drawings show the type of product, not the exact model."
+picksNote: "We have not tested these models hands-on. They are chosen from manufacturer specifications and buyer feedback on Amazon, and listings change, so check the current details before you buy. Pictures show the type of product, not the exact model."
 picks:
   - label: "Best webcam overall"
     name: "Logitech C920x HD Pro Webcam"

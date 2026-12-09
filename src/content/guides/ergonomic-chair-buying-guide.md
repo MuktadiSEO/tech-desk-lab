@@ -14,7 +14,7 @@ takeaways:
   - "Seat height, seat depth, lumbar support and armrest height are the adjustments worth paying for."
   - "Buy from a seller with a fair return window, because comfort is personal and hard to judge online."
 picksTitle: "Office chairs worth a look"
-picksNote: "We have not tested these models hands-on. They are chosen from manufacturer specifications and buyer feedback on Amazon, and listings change, so check the current details before you buy. Drawings show the type of product, not the exact model."
+picksNote: "We have not tested these models hands-on. They are chosen from manufacturer specifications and buyer feedback on Amazon, and listings change, so check the current details before you buy. Pictures show the type of product, not the exact model."
 picks:
   - label: "Best overall"
     name: "SIHOO M18 Ergonomic Office Chair"

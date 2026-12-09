@@ -14,7 +14,7 @@ takeaways:
   - "Measure your room before you buy furniture, and leave space for your chair to move."
   - "Improve one friction point at a time. You do not need to buy everything at once."
 picksTitle: "Home office essentials worth a look"
-picksNote: "We have not tested these models hands-on. They are chosen from manufacturer specifications and buyer feedback on Amazon, and listings change, so check the current details before you buy. Drawings show the type of product, not the exact model."
+picksNote: "We have not tested these models hands-on. They are chosen from manufacturer specifications and buyer feedback on Amazon, and listings change, so check the current details before you buy. Pictures show the type of product, not the exact model."
 picks:
   - label: "Desk"
     name: "FLEXISPOT EN1 Electric Standing Desk"
@@ -23,6 +23,7 @@ picks:
     pros: ["Lets you change posture through the day", "Presets make switching quick"]
     cons: ["Single-motor frame"]
     url: "https://www.amazon.com/dp/B08BHPMYGK?tag=mrmzone08-20"
+    photo: "desk-1"
     art: "desk"
   - label: "Chair"
     name: "SIHOO M18 Ergonomic Office Chair"

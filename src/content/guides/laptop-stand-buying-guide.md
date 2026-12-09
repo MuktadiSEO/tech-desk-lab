@@ -14,7 +14,7 @@ takeaways:
   - "Stability and weight rating matter more than looks."
   - "Choose adjustable for a permanent desk and a folding stand for travel."
 picksTitle: "Laptop stands worth a look"
-picksNote: "We have not tested these models hands-on. They are chosen from manufacturer specifications and buyer feedback on Amazon, and listings change, so check the current details before you buy. Drawings show the type of product, not the exact model."
+picksNote: "We have not tested these models hands-on. They are chosen from manufacturer specifications and buyer feedback on Amazon, and listings change, so check the current details before you buy. Pictures show the type of product, not the exact model."
 picks:
   - label: "Best overall"
     name: "Nulaxy Adjustable Laptop Stand"
