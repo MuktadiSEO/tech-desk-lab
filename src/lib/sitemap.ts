@@ -51,22 +51,36 @@ export function sitemapHtml(kind: SitemapKind, entries: UrlEntry[]): Response {
     .map((e) => `<tr><td><a href="${esc(abs(e.path))}">${esc(abs(e.path))}</a></td><td>${e.lastmod ?? ''}</td></tr>`)
     .join('');
   const count = entries.length;
-  const summary = kind === 'index' ? `This sitemap index contains <span class="count">${count}</span> sitemaps.` : `This sitemap contains <span class="count">${count}</span> URLs.`;
-  const html = `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex, follow"><title>XML Sitemap · TechDeskLab</title><style>
-*{box-sizing:border-box}body{margin:0;background:#f4f7fa;color:#1d2b3a;font-family:'Nunito',system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif;line-height:1.6}a{color:#0f7a63;text-decoration:none}a:hover{text-decoration:underline}
-.top{background:#0b1f3a;border-bottom:4px solid #2fb58c;color:#fff;padding:28px 20px}.top__in{max-width:1160px;margin:0 auto;display:flex;align-items:center;gap:20px}
-.logo{width:66px;height:66px;border-radius:14px;background:#10294a;border:1px solid #234470;display:grid;place-items:center;flex:none}
-.eyebrow{font-size:13px;font-weight:800;letter-spacing:.22em;text-transform:uppercase;color:#3fd6a6;margin:0}h1{margin:2px 0 0;font-size:40px;line-height:1.1;font-weight:800;letter-spacing:-.01em}
-main{max-width:1160px;margin:0 auto;padding:36px 20px 24px}.info{background:#fff;border:1px solid #e2e8ee;border-left:5px solid #0f8f73;border-radius:16px;padding:22px 26px;font-size:18px}.info p{margin:0 0 6px}
-.count{display:inline-grid;place-items:center;min-width:34px;height:34px;padding:0 8px;border-radius:999px;background:#0b1f3a;color:#fff;font-weight:800;font-size:15px;margin:0 4px}
-table{width:100%;border-collapse:separate;border-spacing:0;margin-top:28px;background:#fff;border:1px solid #e2e8ee;border-radius:18px;overflow:hidden}
-thead th{background:#0b1f3a;color:#fff;text-align:left;font-size:14px;letter-spacing:.12em;text-transform:uppercase;font-weight:800;padding:20px 26px}thead th:last-child{text-align:right}
-tbody td{padding:18px 26px;border-top:1px solid #e8edf2;font-size:18px;word-break:break-all}tbody tr:nth-child(even) td{background:#f8fafc}tbody td:last-child{text-align:right;white-space:nowrap;color:#4b5a69;word-break:normal}tbody tr:hover td{background:#eef7f3}
-footer{max-width:1160px;margin:0 auto;padding:18px 20px 48px;text-align:center;color:#5a6978;font-size:16px}footer span{margin:0 4px;color:#a3afbb}
-@media(max-width:640px){h1{font-size:30px}.logo{width:54px;height:54px}.info{font-size:16px;padding:18px}thead th,tbody td{padding:14px 16px;font-size:15px}}
-</style></head><body><header class="top"><div class="top__in"><div class="logo"><svg xmlns="http://www.w3.org/2000/svg" width="34" height="34" viewBox="0 0 64 64" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M15 10h34a6 6 0 0 1 6 6v23a6 6 0 0 1-6 6H15a6 6 0 0 1-6-6V16a6 6 0 0 1 6-6Z M32 45v10 M22 55h20"/><path d="M40 20h5v5" stroke="#3fd6a6"/></svg></div><div><p class="eyebrow">TechDeskLab</p><h1>XML Sitemap</h1></div></div></header>
-<main><div class="info"><p>This is the XML Sitemap of <strong>techdesklab.com</strong>. It is made for search engines such as Google and Bing that follow the <a href="https://www.sitemaps.org/" rel="noopener">XML Sitemap standard</a>, and it lists the public pages of TechDeskLab, an independent home office buying-guide site.</p><p>${summary}</p></div>
-<table><thead><tr><th>${kind === 'index' ? 'Sitemap' : 'URL'}</th><th>Last modified</th></tr></thead><tbody>${rows}</tbody></table></main>
-<footer>© TechDeskLab <span>·</span> <a href="/">Home</a> <span>·</span> <a href="/guides">Guides</a> <span>·</span> <a href="/about">About</a> <span>·</span> <a href="/robots.txt">robots.txt</a></footer></body></html>`;
+  const title = 'XML Sitemap';
+  const html = `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex, follow"><title>${title} · TechDeskLab</title><link rel="icon" href="/favicon.svg" type="image/svg+xml"><style>
+:root{--paper:#f2f4f1;--paper-2:#e8ece7;--white:#fbfcfa;--ink:#1b2630;--ink-2:#33424d;--muted:#5d6b70;--rule:#d3dad5;--green:#1f6b4f;--green-tint:#dfeae3;--pencil:#e9b949}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:400 15px/1.6 'Bricolage Grotesque',system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif}
+a{color:var(--green);text-decoration:none}a:hover{text-decoration:underline;text-underline-offset:3px}
+.wrap{max-width:960px;margin:0 auto;padding:0 20px}
+.bar{border-bottom:1px solid var(--rule);background:var(--paper)}.bar .wrap{display:flex;align-items:center;justify-content:space-between;height:60px}
+.brand{display:flex;align-items:center;gap:8px;color:var(--ink);font-weight:800;font-size:19px;letter-spacing:-.02em}.brand:hover{text-decoration:none}.brand b{color:var(--green);font-weight:800}
+.bar nav a{color:var(--ink-2);font-size:14px;margin-left:18px}
+.head{padding:34px 0 20px}.eyebrow{margin:0;font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--green)}
+h1{margin:4px 0 8px;font-size:28px;line-height:1.15;letter-spacing:-.02em;font-weight:750}
+.lead{margin:0;max-width:640px;color:var(--muted);font-family:'Source Serif 4',Georgia,serif;font-size:15.5px}
+.meta{display:flex;align-items:center;gap:10px;margin:18px 0 0;font-size:13.5px;color:var(--ink-2)}
+.count{display:inline-flex;align-items:center;justify-content:center;min-width:26px;height:24px;padding:0 8px;border-radius:999px;background:var(--ink);color:#fff;font-weight:700;font-size:12.5px}
+.pill{padding:3px 10px;border:1px solid var(--rule);border-radius:999px;background:var(--white);font-size:12.5px}
+.card{margin:0 0 28px;background:var(--white);border:1.5px solid var(--ink);border-radius:14px;overflow:hidden}
+table{width:100%;border-collapse:collapse}
+thead th{white-space:nowrap;text-align:left;font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;font-weight:700;color:var(--muted);padding:12px 18px;border-bottom:1.5px solid var(--ink);background:var(--paper-2)}
+thead th:last-child,tbody td:last-child{text-align:right;width:140px}
+tbody td{padding:11px 18px;border-top:1px solid var(--rule);font-size:14px;word-break:break-all}
+tbody tr:first-child td{border-top:0}tbody td:last-child{white-space:nowrap;color:var(--muted);word-break:normal;font-variant-numeric:tabular-nums;font-size:13px}
+tbody tr:hover td{background:var(--green-tint)}
+tbody td a{color:var(--ink)}tbody td a:hover{color:var(--green)}
+footer{border-top:1px solid var(--rule);padding:18px 0 32px;color:var(--muted);font-size:13px}footer .wrap{display:flex;gap:14px;flex-wrap:wrap;justify-content:space-between}footer nav a{color:var(--ink-2);margin-right:14px}
+@media(max-width:640px){.bar nav{display:none}.head{padding:26px 0 16px}h1{font-size:24px}thead th,tbody td{padding:10px 12px}tbody td{font-size:13px}thead th:last-child,tbody td:last-child{width:96px}}
+</style></head><body>
+<header class="bar"><div class="wrap"><a class="brand" href="/" aria-label="TechDeskLab home"><svg width="24" height="24" viewBox="0 0 64 64" fill="none" stroke="#1b2630" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 10h34a6 6 0 0 1 6 6v23a6 6 0 0 1-6 6H15a6 6 0 0 1-6-6V16a6 6 0 0 1 6-6Z M32 45v10 M22 55h20"/><path d="M40 20h5v5" stroke="#1f6b4f"/></svg><span>TechDesk<b>Lab</b></span></a><nav><a href="/guides">Guides</a><a href="/about">About</a><a href="/contact">Contact</a></nav></div></header>
+<main class="wrap"><div class="head"><p class="eyebrow">For search engines</p><h1>${title}</h1><p class="lead">This is the XML Sitemap of techdesklab.com. Search engines such as Google and Bing read it to find every public page on the site. It follows the <a href="https://www.sitemaps.org/" rel="noopener">sitemaps.org standard</a>.</p>
+<div class="meta"><span class="count">${count}</span><span>${kind === 'index' ? (count === 1 ? 'sitemap' : 'sitemaps') : (count === 1 ? 'URL' : 'URLs')}</span>${kind === 'urlset' ? '<a class="pill" href="/sitemap.xml">← Sitemap index</a>' : ''}</div></div>
+<div class="card"><table><thead><tr><th>${kind === 'index' ? 'Sitemap' : 'URL'}</th><th>Last modified</th></tr></thead><tbody>${rows}</tbody></table></div></main>
+<footer><div class="wrap"><span>© ${new Date().getFullYear()} TechDeskLab</span><nav><a href="/">Home</a><a href="/guides">Guides</a><a href="/robots.txt">robots.txt</a></nav></div></footer></body></html>`;
   return new Response(html, { headers: { 'Content-Type': 'text/html; charset=utf-8' } });
 }
