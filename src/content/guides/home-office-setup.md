@@ -32,6 +32,7 @@ picks:
     pros: ["Covers the key adjustments", "Mesh stays cooler"]
     cons: ["Fit depends on your body"]
     url: "https://www.amazon.com/dp/B07GNDDNMW?tag=mrmzone08-20"
+    photo: "chair-1"
     art: "chair"
   - label: "Monitor"
     name: "Dell 27 Plus QHD Monitor (S2725DSM)"

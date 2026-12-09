@@ -23,6 +23,7 @@ picks:
     pros: ["Mesh stays cooler in warm rooms", "Lumbar and headrest both adjust", "Long sales history with many buyers"]
     cons: ["Fit still depends on your body", "Assembly required"]
     url: "https://www.amazon.com/dp/B07GNDDNMW?tag=mrmzone08-20"
+    photo: "chair-1"
     art: "chair"
   - label: "Best budget"
     name: "COMHOMA Mesh Office Chair with Flip-up Armrests"
@@ -31,6 +32,7 @@ picks:
     pros: ["Arms flip up so the chair tucks under a desk", "Low price"]
     cons: ["Fewer adjustments for fit", "Not aimed at all-day sitting"]
     url: "https://www.amazon.com/dp/B0GVDX3VN2?tag=mrmzone08-20"
+    photo: "chair-2"
     art: "chair"
   - label: "Best mid-range"
     name: "Staples Dexley Ergonomic Mesh Task Chair"
@@ -39,6 +41,7 @@ picks:
     pros: ["Office-supply brand with clear specs", "Breathable mesh seat"]
     cons: ["Mesh seats feel firm to some people", "No headrest"]
     url: "https://www.amazon.com/dp/B07Z44KBR7?tag=mrmzone08-20"
+    photo: "chair-3"
     art: "chair"
   - label: "Best premium"
     name: "ELABEST X100 Ergonomic Mesh Office Chair"
@@ -47,6 +50,7 @@ picks:
     pros: ["Many adjustment points", "Footrest for breaks", "Suits bigger and taller users"]
     cons: ["Higher price", "Large footprint"]
     url: "https://www.amazon.com/dp/B0DPHLWNBG?tag=mrmzone08-20"
+    photo: "chair-4"
     art: "chair"
   - label: "Best big and tall"
     name: "GTPLAYER Big and Tall Office Chair"
@@ -55,6 +59,7 @@ picks:
     pros: ["Roomy seat", "Soft, cushioned feel"]
     cons: ["Upholstery runs warmer than mesh", "Bulky in a small room"]
     url: "https://www.amazon.com/dp/B0H94T4Q22?tag=mrmzone08-20"
+    photo: "chair-5"
     art: "chair"
 faqs:
   - q: "How do I know if a chair is the right height?"
