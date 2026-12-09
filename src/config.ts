@@ -14,6 +14,9 @@ export const SITE = {
    */
   affiliateLive: false,
 
+  /** Amazon Associates tracking ID, appended to product links as ?tag=. */
+  associateTag: 'mrmzone08-20',
+
   /** Public contact address. Leave empty until the mailbox exists. */
   contactEmail: '',
 } as const;
