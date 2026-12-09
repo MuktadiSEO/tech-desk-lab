@@ -1,10 +1,11 @@
 ---
 title: "Ergonomic Desk Setup: Heights, Distances and Angles"
+seoTitle: "Ergonomic Desk Setup: Heights, Distances and Gear That Helps"
 description: "A practical checklist for chair height, desk height, monitor distance and keyboard position, so you can sit comfortably through the workday."
 category: setup-guides
 kind: Setup guide
 published: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-09
 cover: ../../assets/images/keyboard.jpg
 coverAlt: "Compact mechanical keyboard on a wooden home office desk"
 featured: true
@@ -12,6 +13,44 @@ takeaways:
   - "Adjust from the ground up: chair height first, then desk, then screen."
   - "Aim for relaxed shoulders, elbows near a right angle, and the top of the screen near eye level."
   - "The best posture is the next one. Move and change position regularly."
+picksTitle: "Gear that helps with setup"
+picksNote: "We have not tested these models hands-on. They are chosen from manufacturer specifications and buyer feedback on Amazon, and listings change, so check the current details before you buy."
+picks:
+  - label: "Monitor arm"
+    name: "HUANUO Single Monitor Mount"
+    summary: "Sets screen height and distance exactly."
+    specs: ["Fits 13 to 32 inch monitors", "Height, tilt and swivel adjustment", "Desk clamp"]
+    pros: ["Puts the screen at eye level", "Clears space under the monitor"]
+    cons: ["Monitor must have VESA mount holes"]
+    url: "https://www.amazon.com/dp/B07T3KCQ94?tag=mrmzone08-20"
+  - label: "Laptop stand"
+    name: "Nulaxy Adjustable Laptop Stand"
+    summary: "Raises a laptop screen toward eye level."
+    specs: ["Adjustable height and angle", "Foldable", "Aluminium build"]
+    pros: ["Cheap fix for a low screen", "Folds flat"]
+    cons: ["You need an external keyboard and mouse with it"]
+    url: "https://www.amazon.com/dp/B077B9W343?tag=mrmzone08-20"
+  - label: "Vertical mouse"
+    name: "Logitech Lift Vertical Ergonomic Mouse"
+    summary: "Keeps the forearm in a handshake position."
+    specs: ["Vertical grip", "Wireless", "Quiet clicks"]
+    pros: ["Reduces forearm twisting", "Suits small to medium hands"]
+    cons: ["Takes a few days to get used to", "Larger hands may prefer a bigger model"]
+    url: "https://www.amazon.com/dp/B09J1TB35S?tag=mrmzone08-20"
+  - label: "Split keyboard"
+    name: "Logitech Ergo K860 Split Keyboard"
+    summary: "A curved, split layout with a built-in wrist rest."
+    specs: ["Split, curved layout", "Cushioned wrist rest", "Wireless"]
+    pros: ["Keeps wrists straighter", "Wrist rest included"]
+    cons: ["Large footprint", "Layout takes practice"]
+    url: "https://www.amazon.com/dp/B07ZWK2TQT?tag=mrmzone08-20"
+  - label: "Monitor light"
+    name: "Quntis Monitor Light Bar"
+    summary: "Lights the desk without glare on the screen."
+    specs: ["Sits on top of the monitor", "USB powered", "Adjustable brightness"]
+    pros: ["Saves desk space", "Even light on the work surface"]
+    cons: ["May not fit curved or very thin screens"]
+    url: "https://www.amazon.com/dp/B08DKQ3JG1?tag=mrmzone08-20"
 faqs:
   - q: "How far should my monitor be from my eyes?"
     a: "About an arm's length, roughly 50 to 70 cm (20 to 28 inches), is a common starting point. If you have to lean forward to read, move the screen closer or increase the text size."

@@ -12,7 +12,7 @@ export const SITE = {
    * guides contain real tracking links. It switches on the required
    * "As an Amazon Associate I earn from qualifying purchases" statement.
    */
-  affiliateLive: false,
+  affiliateLive: true,
 
   /** Amazon Associates tracking ID, appended to product links as ?tag=. */
   associateTag: 'mrmzone08-20',

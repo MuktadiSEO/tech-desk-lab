@@ -23,6 +23,9 @@ const symptoms = [
   { feel: 'Typing feels loud, mushy or tiring', why: 'Layout and switch feel change everything.', id: 'mechanical-keyboards-for-work' },
 ];
 
+const pickFrom = ['ergonomic-chair-buying-guide', 'standing-desk-buying-guide', 'home-office-monitor-buying-guide', 'webcam-and-lighting-guide', 'mechanical-keyboards-for-work', 'usb-c-hub-and-dock-guide'];
+const topPicks = pickFrom.map((id) => ({ guide: byId(id), pick: byId(id).data.picks.find((p) => p.url) })).filter((x) => x.pick);
+
 const jsonld = [
   { '@context': 'https://schema.org', '@type': 'WebSite', name: SITE.name, url: SITE.url, description: SITE.description, inLanguage: 'en' },
   { '@context': 'https://schema.org', '@type': 'Organization', name: SITE.name, url: SITE.url, logo: `${SITE.url}/logo-512.png` },
@@ -70,6 +73,35 @@ const jsonld = [
       </div>
     </div>
   </section>
+
+  {topPicks.length > 0 && (
+  <section class="section">
+    <div class="wrap">
+      <div class="section__head">
+        <div>
+          <h2>Popular picks from our guides</h2>
+          <p style="margin:6px 0 0;color:var(--muted)">One well-rated option from each guide. Read the guide for the alternatives and the trade-offs.</p>
+        </div>
+        <a class="link-plain" href="/guides">All {guides.length} guides</a>
+      </div>
+      <div class="toppicks">
+        {topPicks.map(({ guide, pick }) => (
+          <article class="toppick">
+            <span class="label">{pick.label}</span>
+            <h3>{pick.name}</h3>
+            <p>{pick.summary}</p>
+            <ul>{pick.specs.slice(0, 3).map((x) => (<li>{x}</li>))}</ul>
+            <div class="toppick__cta">
+              <a class="btn btn--sm" href={pick.url} target="_blank" rel="sponsored nofollow noopener">View on Amazon <Icon name="arrow" size={16} /></a>
+              <a class="link-plain" href={`/guides/${guide.id}`}>Read the guide</a>
+            </div>
+          </article>
+        ))}
+      </div>
+      {SITE.affiliateLive && (<p class="toppicks__note">As an Amazon Associate I earn from qualifying purchases. <a href="/affiliate-disclosure">Disclosure</a>.</p>)}
+    </div>
+  </section>
+  )}
 
   <section class="section section--tint">
     <div class="wrap">
@@ -144,3 +176,13 @@ const jsonld = [
     </div>
   </section>
 </Base>
+
+<style>
+  .toppicks { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 18px; }
+  .toppick { display: flex; flex-direction: column; padding: 20px; border: 1px solid var(--rule); border-radius: 14px; background: var(--white); }
+  .toppick h3 { margin: 8px 0 6px; font-size: 1.12rem; line-height: 1.3; }
+  .toppick p { margin: 0 0 10px; color: var(--muted); font-size: .98rem; }
+  .toppick ul { margin: 0 0 16px; padding-left: 18px; font-size: .95rem; }
+  .toppick__cta { margin-top: auto; display: flex; flex-wrap: wrap; gap: 14px; align-items: center; }
+  .toppicks__note { margin: 16px 0 0; font-size: .9rem; color: var(--muted); }
+</style>

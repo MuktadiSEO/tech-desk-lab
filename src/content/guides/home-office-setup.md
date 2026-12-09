@@ -1,10 +1,11 @@
 ---
 title: "Home Office Setup Guide: Build a Workspace That Works"
+seoTitle: "Home Office Setup Guide: Layout, Essentials and What to Buy First"
 description: "A step-by-step approach to a comfortable home office: where to put the desk, how to place your screen, lighting, cables and what to buy first."
 category: setup-guides
 kind: Setup guide
 published: 2026-10-12
-updated: 2026-12-08
+updated: 2026-12-09
 cover: ../../assets/images/guide-setup.jpg
 coverAlt: "White standing desk with a monitor arm in a bright home office"
 featured: false
@@ -12,27 +13,51 @@ takeaways:
   - "Spend first on what your body touches most: the chair, then the screen, then your keyboard and mouse."
   - "Measure your room before you buy furniture, and leave space for your chair to move."
   - "Improve one friction point at a time. You do not need to buy everything at once."
-picksTitle: "Desk types to consider"
-picksNote: "These are product types to help you decide what to shop for. They are not tested or ranked models."
+picksTitle: "Home office essentials worth a look"
+picksNote: "We have not tested these models hands-on. They are chosen from manufacturer specifications and buyer feedback on Amazon, and listings change, so check the current details before you buy."
 picks:
-  - label: "Best all-rounder type"
-    name: "Adjustable sit-stand desk"
-    summary: "A flexible desk for changing position through the day."
-    specs: ["Height-adjustable frame", "Stable work surface", "Cable routing"]
-    pros: ["Lets you change position", "Adapts to different users"]
-    cons: ["Measure your space first", "Stability varies at full height"]
-  - label: "Budget-friendly type"
-    name: "Fixed-height writing desk"
-    summary: "A simple surface for a focused workspace."
-    specs: ["Fixed height", "Flat work surface", "Basic frame"]
-    pros: ["Simple to assemble and maintain", "Costs less"]
-    cons: ["Height must suit you and your chair", "No option to stand"]
-  - label: "Space-saver type"
-    name: "Compact or wall-mounted desk"
-    summary: "A small desk for a corner, hallway or shared room."
-    specs: ["Narrow depth", "Fold-away options", "Light frame"]
-    pros: ["Fits tight spaces", "Easy to clear away"]
-    cons: ["Limited depth for a monitor", "Lower weight capacity"]
+  - label: "Desk"
+    name: "FLEXISPOT EN1 Electric Standing Desk"
+    summary: "An electric sit-stand desk with memory presets."
+    specs: ["Electric height adjustment", "4 memory presets", "176 lb capacity"]
+    pros: ["Lets you change posture through the day", "Presets make switching quick"]
+    cons: ["Single-motor frame"]
+    url: "https://www.amazon.com/dp/B08BHPMYGK?tag=mrmzone08-20"
+  - label: "Chair"
+    name: "SIHOO M18 Ergonomic Office Chair"
+    summary: "A mesh chair with adjustable lumbar and headrest."
+    specs: ["Mesh back", "Adjustable lumbar", "Adjustable headrest"]
+    pros: ["Covers the key adjustments", "Mesh stays cooler"]
+    cons: ["Fit depends on your body"]
+    url: "https://www.amazon.com/dp/B07GNDDNMW?tag=mrmzone08-20"
+  - label: "Monitor"
+    name: "Dell 27 Plus QHD Monitor (S2725DSM)"
+    summary: "A 27-inch 1440p screen for everyday work."
+    specs: ["27-inch, 2560 × 1440", "144 Hz", "Built-in speakers"]
+    pros: ["Sharp text", "Room for two windows"]
+    cons: ["No USB-C on this version"]
+    url: "https://www.amazon.com/dp/B0GD1LMWH3?tag=mrmzone08-20"
+  - label: "Webcam"
+    name: "Logitech C920x HD Pro Webcam"
+    summary: "A reliable 1080p camera for calls."
+    specs: ["1080p at 30 fps", "Built-in microphones"]
+    pros: ["Better than most laptop cameras", "Simple to set up"]
+    cons: ["No privacy shutter"]
+    url: "https://www.amazon.com/dp/B085TFF7M1?tag=mrmzone08-20"
+  - label: "USB-C hub"
+    name: "Anker 7-in-1 USB-C Hub"
+    summary: "Adds the ports a thin laptop lacks."
+    specs: ["7 ports", "HDMI up to 4K at 60 Hz", "Power pass-through"]
+    pros: ["One plug connects the desk", "Compact"]
+    cons: ["One external display only"]
+    url: "https://www.amazon.com/dp/B0DXJQT19B?tag=mrmzone08-20"
+  - label: "Light"
+    name: "Quntis Monitor Light Bar"
+    summary: "Desk light that sits on the monitor."
+    specs: ["USB powered", "Adjustable brightness"]
+    pros: ["Saves desk space"]
+    cons: ["May not fit curved screens"]
+    url: "https://www.amazon.com/dp/B08DKQ3JG1?tag=mrmzone08-20"
 faqs:
   - q: "What should I buy first for a home office?"
     a: "Start with a chair that fits you, then a screen at a sensible height, then a keyboard and mouse that suit your hands. Lighting and cable tidying come next."
