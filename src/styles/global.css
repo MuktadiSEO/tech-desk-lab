@@ -360,17 +360,9 @@ body.menu-open { overflow: hidden; }
   .footer__brand p { max-width: none; }
   .footer__col:nth-child(2) { grid-row: span 2; }
   .footer__col ul { gap: 11px; }
-  /* mobile: whole desk fits the screen, no sideways scroll; labels enlarged so they stay readable */
+  /* mobile: same drawing, scaled down to fit the screen (no sideways scroll) */
   .drawing { width: auto; margin: 0 -12px; overflow: hidden; }
   .drawing svg { width: 100%; max-width: 100%; height: auto; overflow: hidden; }
-  .drawing .dimtxt { font-size: 19px; }
-  .drawing .dimsub { font-size: 15px; }
-  .drawing .dimtxt, .drawing .dimsub { paint-order: stroke; stroke: var(--paper); stroke-width: 5px; stroke-linejoin: round; }
-  .drawing .elbow { transform: translateX(-40px); }
-  .drawing .dimbg { display: none; }
-  .drawing .tag rect { display: none; }
-  .drawing .tag text { fill: var(--ink); font-size: 19px; font-weight: 700; paint-order: stroke; stroke: var(--paper); stroke-width: 5px; stroke-linejoin: round; }
-  .drawing .part:hover .tag text, .drawing .part:focus-visible .tag text { fill: var(--green); }
   .drawing figcaption { margin: 8px 12px 0; }
   .drawing figcaption { text-align: left; }
 }
