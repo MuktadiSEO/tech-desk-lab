@@ -5,7 +5,7 @@ category: accessories
 kind: Buying guide
 published: 2026-12-08
 updated: 2026-12-08
-cover: ../../assets/images/guide-laptop-stands.jpg
+cover: ../../assets/images/guide-usbc-hub.jpg
 coverAlt: "Aluminum laptop stand with an external keyboard and a folding travel stand"
 featured: false
 takeaways:
