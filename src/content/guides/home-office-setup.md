@@ -14,7 +14,7 @@ takeaways:
   - "Measure your room before you buy furniture, and leave space for your chair to move."
   - "Improve one friction point at a time. You do not need to buy everything at once."
 picksTitle: "Home office essentials worth a look"
-picksNote: "We have not tested these models hands-on. They are chosen from manufacturer specifications and buyer feedback on Amazon, and listings change, so check the current details before you buy."
+picksNote: "We have not tested these models hands-on. They are chosen from manufacturer specifications and buyer feedback on Amazon, and listings change, so check the current details before you buy. Drawings show the type of product, not the exact model."
 picks:
   - label: "Desk"
     name: "FLEXISPOT EN1 Electric Standing Desk"
@@ -23,6 +23,7 @@ picks:
     pros: ["Lets you change posture through the day", "Presets make switching quick"]
     cons: ["Single-motor frame"]
     url: "https://www.amazon.com/dp/B08BHPMYGK?tag=mrmzone08-20"
+    art: "desk"
   - label: "Chair"
     name: "SIHOO M18 Ergonomic Office Chair"
     summary: "A mesh chair with adjustable lumbar and headrest."
@@ -30,6 +31,7 @@ picks:
     pros: ["Covers the key adjustments", "Mesh stays cooler"]
     cons: ["Fit depends on your body"]
     url: "https://www.amazon.com/dp/B07GNDDNMW?tag=mrmzone08-20"
+    art: "chair"
   - label: "Monitor"
     name: "Dell 27 Plus QHD Monitor (S2725DSM)"
     summary: "A 27-inch 1440p screen for everyday work."
@@ -37,6 +39,7 @@ picks:
     pros: ["Sharp text", "Room for two windows"]
     cons: ["No USB-C on this version"]
     url: "https://www.amazon.com/dp/B0GD1LMWH3?tag=mrmzone08-20"
+    art: "monitor"
   - label: "Webcam"
     name: "Logitech C920x HD Pro Webcam"
     summary: "A reliable 1080p camera for calls."
@@ -44,6 +47,7 @@ picks:
     pros: ["Better than most laptop cameras", "Simple to set up"]
     cons: ["No privacy shutter"]
     url: "https://www.amazon.com/dp/B085TFF7M1?tag=mrmzone08-20"
+    art: "webcam"
   - label: "USB-C hub"
     name: "Anker 7-in-1 USB-C Hub"
     summary: "Adds the ports a thin laptop lacks."
@@ -51,6 +55,7 @@ picks:
     pros: ["One plug connects the desk", "Compact"]
     cons: ["One external display only"]
     url: "https://www.amazon.com/dp/B0DXJQT19B?tag=mrmzone08-20"
+    art: "hub"
   - label: "Light"
     name: "Quntis Monitor Light Bar"
     summary: "Desk light that sits on the monitor."
@@ -58,6 +63,7 @@ picks:
     pros: ["Saves desk space"]
     cons: ["May not fit curved screens"]
     url: "https://www.amazon.com/dp/B08DKQ3JG1?tag=mrmzone08-20"
+    art: "light-bar"
 faqs:
   - q: "What should I buy first for a home office?"
     a: "Start with a chair that fits you, then a screen at a sensible height, then a keyboard and mouse that suit your hands. Lighting and cable tidying come next."

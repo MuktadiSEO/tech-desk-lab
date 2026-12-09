@@ -14,7 +14,7 @@ takeaways:
   - "A 34-inch ultrawide is about 80 cm wide, while two 27-inch screens take roughly 120 cm. Measure your desk first."
   - "Check how many external displays your laptop supports before you buy either option."
 picksTitle: "Screens and mounts worth a look"
-picksNote: "We have not tested these models hands-on. They are chosen from manufacturer specifications and buyer feedback on Amazon, and listings change, so check the current details before you buy."
+picksNote: "We have not tested these models hands-on. They are chosen from manufacturer specifications and buyer feedback on Amazon, and listings change, so check the current details before you buy. Drawings show the type of product, not the exact model."
 picks:
   - label: "Ultrawide pick"
     name: "Dell 34 Curved Monitor (S3425DW)"
@@ -23,6 +23,7 @@ picks:
     pros: ["No bezel in the middle", "One cable to manage"]
     cons: ["Shared badly on video calls unless you share a window", "Needs a deep desk"]
     url: "https://www.amazon.com/dp/B0F1H325FN?tag=mrmzone08-20"
+    art: "ultrawide"
   - label: "Budget ultrawide"
     name: "Samsung 34-inch ViewFinity S50GC"
     summary: "A lower-cost flat ultrawide."
@@ -30,6 +31,7 @@ picks:
     pros: ["Good price for the size", "Two inputs side by side with PBP"]
     cons: ["Tilt-only stand", "No USB-C"]
     url: "https://www.amazon.com/dp/B0C1KPXPM9?tag=mrmzone08-20"
+    art: "ultrawide"
   - label: "Dual-monitor pick"
     name: "Dell 27 Plus QHD Monitor (S2725DSM)"
     summary: "Buy two for a classic dual 1440p setup."
@@ -37,6 +39,7 @@ picks:
     pros: ["Each screen can be angled separately", "Easy full-screen sharing on calls"]
     cons: ["Bezel gap in the middle", "Two cables and two stands"]
     url: "https://www.amazon.com/dp/B0GD1LMWH3?tag=mrmzone08-20"
+    art: "monitor"
   - label: "Dual monitor arm"
     name: "HUANUO Dual Monitor Stand"
     summary: "Lifts two screens off the desk."
@@ -44,6 +47,7 @@ picks:
     pros: ["Frees desk space", "Sets both screens at the same height"]
     cons: ["Check your monitors' weight and VESA pattern", "Needs a sturdy desk edge"]
     url: "https://www.amazon.com/dp/B07T5SY43L?tag=mrmzone08-20"
+    art: "monitor-arm"
   - label: "Ultrawide arm"
     name: "VIVO Single Monitor Desk Mount"
     summary: "A single arm rated for ultrawide screens."
@@ -51,6 +55,7 @@ picks:
     pros: ["Pushes a deep screen back", "Low cost"]
     cons: ["Check the weight of your monitor first"]
     url: "https://www.amazon.com/dp/B00B21TLQU?tag=mrmzone08-20"
+    art: "monitor-arm"
 faqs:
   - q: "Is a 34-inch ultrawide the same as two monitors?"
     a: "Not quite. A 34-inch 3440 × 1440 ultrawide has the same height in pixels as one 27-inch 1440p screen, but about two thirds of the pixels of two such screens. You get one continuous surface instead of two, with less total space."

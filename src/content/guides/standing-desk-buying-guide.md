@@ -14,7 +14,7 @@ takeaways:
   - "A deeper top (70 to 80 cm) gives your screen a comfortable viewing distance."
   - "Stability at standing height matters more than extra memory presets or app control."
 picksTitle: "Standing desks worth a look"
-picksNote: "We have not tested these models hands-on. They are chosen from manufacturer specifications and buyer feedback on Amazon, and listings change, so check the current details before you buy."
+picksNote: "We have not tested these models hands-on. They are chosen from manufacturer specifications and buyer feedback on Amazon, and listings change, so check the current details before you buy. Drawings show the type of product, not the exact model."
 picks:
   - label: "Best overall"
     name: "FLEXISPOT EN1 Electric Standing Desk"
@@ -23,6 +23,7 @@ picks:
     pros: ["Presets make switching quick", "Established standing-desk brand", "Quiet motor per the maker"]
     cons: ["Single-motor frame", "Lower weight capacity than dual-motor desks"]
     url: "https://www.amazon.com/dp/B08BHPMYGK?tag=mrmzone08-20"
+    art: "desk"
   - label: "Best budget"
     name: "ErGear 48 × 24 Electric Standing Desk"
     summary: "A compact electric desk at a low price."
@@ -30,6 +31,7 @@ picks:
     pros: ["Low cost for an electric desk", "Fits small rooms"]
     cons: ["Small top for two monitors", "Spliced top on some sizes"]
     url: "https://www.amazon.com/dp/B0B41YH9B6?tag=mrmzone08-20"
+    art: "desk"
   - label: "Best with storage"
     name: "SHW 55 × 28 Electric Standing Desk with Drawer"
     summary: "More surface and a drawer for a tidier desk."
@@ -37,6 +39,7 @@ picks:
     pros: ["Room for a monitor and laptop", "Drawer keeps small items off the top"]
     cons: ["Drawer reduces knee room slightly", "Heavier to assemble"]
     url: "https://www.amazon.com/dp/B085KBN2DN?tag=mrmzone08-20"
+    art: "desk"
   - label: "Best large desk"
     name: "VIVO Electric Standing Desk 60 × 30"
     summary: "A big top with a higher weight rating."
@@ -44,6 +47,7 @@ picks:
     pros: ["Space for dual monitors", "Higher capacity"]
     cons: ["Needs a larger room", "Higher price than compact desks"]
     url: "https://www.amazon.com/dp/B0CH1V1MVG?tag=mrmzone08-20"
+    art: "desk"
   - label: "Best converter"
     name: "VIVO 32-inch Standing Desk Converter"
     summary: "Sits on your current desk to add standing height."
@@ -51,6 +55,7 @@ picks:
     pros: ["Keeps your existing desk", "No motor or power needed"]
     cons: ["Limited surface", "Takes up desk depth"]
     url: "https://www.amazon.com/dp/B075JYG2TB?tag=mrmzone08-20"
+    art: "converter"
 faqs:
   - q: "Should I stand all day?"
     a: "No. The idea is to change position regularly rather than to stand for long periods. Many people alternate between sitting and standing during the day, and keep moving in between."

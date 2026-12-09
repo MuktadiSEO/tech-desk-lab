@@ -14,7 +14,7 @@ takeaways:
   - "Linear and quieter tactile switches suit shared rooms and video calls. Clicky switches are loud."
   - "Check operating-system support and connection type before you fall for the looks."
 picksTitle: "Keyboards worth a look"
-picksNote: "We have not tested these models hands-on. They are chosen from manufacturer specifications and buyer feedback on Amazon, and listings change, so check the current details before you buy."
+picksNote: "We have not tested these models hands-on. They are chosen from manufacturer specifications and buyer feedback on Amazon, and listings change, so check the current details before you buy. Drawings show the type of product, not the exact model."
 picks:
   - label: "Best overall"
     name: "AULA F99 Wireless Mechanical Keyboard"
@@ -23,6 +23,7 @@ picks:
     pros: ["Number pad in a smaller footprint", "Three ways to connect", "Switches can be changed later"]
     cons: ["Layout takes a few days to learn", "RGB styling is not for every office"]
     url: "https://www.amazon.com/dp/B0CLLHSWRL?tag=mrmzone08-20"
+    art: "keyboard"
   - label: "Best compact"
     name: "AULA F75 Pro Wireless Mechanical Keyboard"
     summary: "A 75% board that frees up mouse space."
@@ -30,6 +31,7 @@ picks:
     pros: ["Saves desk space", "Keeps arrow and function keys"]
     cons: ["No number pad", "Compact layout has a learning curve"]
     url: "https://www.amazon.com/dp/B0D14N2QZF?tag=mrmzone08-20"
+    art: "keyboard"
   - label: "Best office brand"
     name: "Logitech MX Mechanical Wireless Keyboard"
     summary: "A low-profile mechanical board built for office use."
@@ -37,6 +39,7 @@ picks:
     pros: ["Quiet, office-friendly design", "Pairs with several devices", "Plain styling"]
     cons: ["Higher price", "Switches are not hot-swappable"]
     url: "https://www.amazon.com/dp/B09LK1P1RD?tag=mrmzone08-20"
+    art: "keyboard"
   - label: "Best budget"
     name: "Redragon K673 PRO Wireless Keyboard"
     summary: "A low-cost wireless board with a volume knob."
@@ -44,6 +47,7 @@ picks:
     pros: ["Low price", "Wireless at a budget price"]
     cons: ["Gaming styling", "No number pad"]
     url: "https://www.amazon.com/dp/B0CDX5XGLK?tag=mrmzone08-20"
+    art: "keyboard"
   - label: "Quiet alternative"
     name: "Logitech MX Keys S Wireless Keyboard"
     summary: "Not mechanical, but a quiet pick for shared spaces."
@@ -51,6 +55,7 @@ picks:
     pros: ["Very quiet typing", "Familiar laptop-style feel"]
     cons: ["Not a mechanical keyboard", "Shallow key travel"]
     url: "https://www.amazon.com/dp/B0BKW3LB2B?tag=mrmzone08-20"
+    art: "keyboard"
 faqs:
   - q: "Are mechanical keyboards too loud for an office or video calls?"
     a: "They can be. Clicky switches are the loudest. Linear and tactile switches, plus a keyboard with sound-dampening foam, are much quieter, and a headset microphone also helps on calls."

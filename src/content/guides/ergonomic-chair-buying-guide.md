@@ -14,7 +14,7 @@ takeaways:
   - "Seat height, seat depth, lumbar support and armrest height are the adjustments worth paying for."
   - "Buy from a seller with a fair return window, because comfort is personal and hard to judge online."
 picksTitle: "Office chairs worth a look"
-picksNote: "We have not tested these models hands-on. They are chosen from manufacturer specifications and buyer feedback on Amazon, and listings change, so check the current details before you buy."
+picksNote: "We have not tested these models hands-on. They are chosen from manufacturer specifications and buyer feedback on Amazon, and listings change, so check the current details before you buy. Drawings show the type of product, not the exact model."
 picks:
   - label: "Best overall"
     name: "SIHOO M18 Ergonomic Office Chair"
@@ -23,6 +23,7 @@ picks:
     pros: ["Mesh stays cooler in warm rooms", "Lumbar and headrest both adjust", "Long sales history with many buyers"]
     cons: ["Fit still depends on your body", "Assembly required"]
     url: "https://www.amazon.com/dp/B07GNDDNMW?tag=mrmzone08-20"
+    art: "chair"
   - label: "Best budget"
     name: "COMHOMA Mesh Office Chair with Flip-up Armrests"
     summary: "A low-cost task chair for shorter work sessions."
@@ -30,6 +31,7 @@ picks:
     pros: ["Arms flip up so the chair tucks under a desk", "Low price"]
     cons: ["Fewer adjustments for fit", "Not aimed at all-day sitting"]
     url: "https://www.amazon.com/dp/B0GVDX3VN2?tag=mrmzone08-20"
+    art: "chair"
   - label: "Best mid-range"
     name: "Staples Dexley Ergonomic Mesh Task Chair"
     summary: "A step up in adjustability without a premium price."
@@ -37,6 +39,7 @@ picks:
     pros: ["Office-supply brand with clear specs", "Breathable mesh seat"]
     cons: ["Mesh seats feel firm to some people", "No headrest"]
     url: "https://www.amazon.com/dp/B07Z44KBR7?tag=mrmzone08-20"
+    art: "chair"
   - label: "Best premium"
     name: "ELABEST X100 Ergonomic Mesh Office Chair"
     summary: "A highly adjustable chair with a footrest for long days."
@@ -44,6 +47,7 @@ picks:
     pros: ["Many adjustment points", "Footrest for breaks", "Suits bigger and taller users"]
     cons: ["Higher price", "Large footprint"]
     url: "https://www.amazon.com/dp/B0DPHLWNBG?tag=mrmzone08-20"
+    art: "chair"
   - label: "Best big and tall"
     name: "GTPLAYER Big and Tall Office Chair"
     summary: "A wide, padded chair with a high back."
@@ -51,6 +55,7 @@ picks:
     pros: ["Roomy seat", "Soft, cushioned feel"]
     cons: ["Upholstery runs warmer than mesh", "Bulky in a small room"]
     url: "https://www.amazon.com/dp/B0H94T4Q22?tag=mrmzone08-20"
+    art: "chair"
 faqs:
   - q: "How do I know if a chair is the right height?"
     a: "Sit with your feet flat on the floor and your thighs roughly level with the seat. Your knees should be about the same height as your hips or slightly lower, and your arms should reach the desk without lifting your shoulders."

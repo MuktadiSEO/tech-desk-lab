@@ -10,6 +10,8 @@ const pick = z.object({
   cons: z.array(z.string()).default([]),
   // Real product link. Leave out until a verified product and tracking link exist.
   url: z.string().url().optional(),
+  // Key of a line drawing in PickArt.astro (product type, not the exact model).
+  art: z.string().optional(),
 });
 
 const guides = defineCollection({

@@ -1,0 +1,34 @@
+---
+// Simple line drawings of product types, in the site's drawing style.
+// They show the kind of product, not the exact model.
+interface Props { kind?: string }
+const { kind = '' } = Astro.props;
+const ART: Record<string, string> = {
+  monitor: '<rect class="f" x="20" y="10" width="80" height="50" rx="4"/><path d="M60 60v13M42 75h36"/><path class="a" d="M30 22h28M30 30h18"/>',
+  ultrawide: '<path class="f" d="M8 16Q60 25 112 16V56Q60 65 8 56Z"/><path d="M60 61v12M40 75h40"/><path class="a" d="M60 24v28" stroke-dasharray="3 5"/>',
+  'portable-monitor': '<path class="f" d="M30 16h64l-7 46H23z"/><path d="M87 62l13 12H36l-13-12"/><path class="a" d="M38 27h26M37 35h16"/>',
+  chair: '<path class="f" d="M40 10q-6 22 2 40h10q-6-18-1-40z"/><path class="f" d="M40 50h40q6 0 6 6H42z"/><path d="M60 56v14M40 78l20-8 20 8M60 70v8"/><circle cx="40" cy="80" r="3"/><circle cx="60" cy="81" r="3"/><circle cx="80" cy="80" r="3"/><path class="a" d="M54 40h18v6"/>',
+  desk: '<rect class="f" x="12" y="28" width="96" height="8" rx="2"/><path d="M28 36v38M92 36v38M18 76h20M82 76h20M28 54h64"/><path class="a" d="M60 22V8M55 13l5-5 5 5"/>',
+  converter: '<path d="M8 76h104"/><rect class="f" x="22" y="26" width="76" height="7" rx="2"/><path d="M32 33l56 37M88 33L32 70M26 70h68"/><rect class="f" x="34" y="44" width="52" height="5" rx="2"/><path class="a" d="M60 20V8M55 13l5-5 5 5"/>',
+  keyboard: '<rect class="f" x="10" y="26" width="100" height="40" rx="6"/><path d="M20 36h80M20 45h80" stroke-dasharray="7 4"/><path d="M20 54h14M86 54h14"/><path class="a" d="M40 54h40"/>',
+  webcam: '<circle class="f" cx="60" cy="34" r="22"/><circle class="a" cx="60" cy="34" r="10"/><circle cx="60" cy="34" r="3"/><path d="M44 52l-8 14h48l-8-14M36 66v10h48V66"/>',
+  light: '<rect class="f" x="34" y="10" width="52" height="38" rx="6"/><path d="M60 48v25M44 75h32"/><path class="a" d="M22 20l-8-4M20 30H10M98 20l8-4M100 30h10"/>',
+  'laptop-stand': '<path class="f" d="M34 18l52 14-4 8-52-14z"/><path d="M30 26l52 14 14 4"/><path d="M40 30v44M24 76h62M40 52l34-13"/><path class="a" d="M46 22l14 4"/>',
+  hub: '<rect class="f" x="40" y="32" width="66" height="26" rx="6"/><path d="M40 45H22"/><rect x="10" y="40" width="12" height="10" rx="2"/><path d="M52 45h8M66 45h8M94 45h4"/><rect class="a" x="80" y="41" width="9" height="8" rx="1"/>',
+  dock: '<rect class="f" x="24" y="24" width="72" height="34" rx="6"/><path d="M34 48h8M48 48h8M62 48h8M76 48h10"/><circle class="a" cx="36" cy="35" r="3"/><path d="M40 58q0 16-22 18M80 58q0 16 22 18"/>',
+  'monitor-arm': '<rect class="f" x="46" y="8" width="64" height="42" rx="4"/><path d="M22 28v48M12 78h20M78 50L56 62 22 44"/><circle cx="56" cy="62" r="3"/><circle cx="22" cy="44" r="3"/><path class="a" d="M56 18h26M56 26h16"/>',
+  mouse: '<path class="f" d="M44 76q-10-30 4-54 8-12 22-10 12 4 10 22l-6 42z"/><path d="M62 14q-8 20-4 40"/><path class="a" d="M70 26v12"/><path d="M36 78h56"/>',
+  'light-bar': '<rect class="f" x="22" y="20" width="76" height="46" rx="4"/><path d="M60 66v8M44 76h32"/><rect class="a" x="28" y="10" width="64" height="7" rx="3.5"/><path d="M36 22l-6 16M60 22v16M84 22l6 16" stroke-dasharray="3 4"/>',
+};
+const svg = ART[kind];
+---
+{svg && (
+  <svg class="pickart" viewBox="0 0 120 88" aria-hidden="true" focusable="false" set:html={svg} />
+)}
+
+<style is:global>
+  .pickart { width: 100%; height: auto; display: block; fill: none; stroke: var(--ink); stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; }
+  .pickart .f { fill: var(--green-tint); }
+  .pickart .a { stroke: var(--pencil-2); }
+  .pickart rect.a, .pickart circle.a { fill: var(--pencil); stroke: var(--ink); }
+</style>

@@ -14,7 +14,7 @@ takeaways:
   - "A dock suits a permanent desk. A compact hub suits light use and travel."
   - "Match the dock's charging power and display support to your laptop and monitors."
 picksTitle: "Hubs and docks worth a look"
-picksNote: "We have not tested these models hands-on. They are chosen from manufacturer specifications and buyer feedback on Amazon, and listings change, so check the current details before you buy."
+picksNote: "We have not tested these models hands-on. They are chosen from manufacturer specifications and buyer feedback on Amazon, and listings change, so check the current details before you buy. Drawings show the type of product, not the exact model."
 picks:
   - label: "Best hub overall"
     name: "Anker 7-in-1 USB-C Hub"
@@ -23,6 +23,7 @@ picks:
     pros: ["4K at 60 Hz output", "Well-known accessory brand"]
     cons: ["One external display only", "Needs your own charger for pass-through"]
     url: "https://www.amazon.com/dp/B0DXJQT19B?tag=mrmzone08-20"
+    art: "hub"
   - label: "Best budget hub"
     name: "UGREEN 5-in-1 USB-C Hub"
     summary: "The basics at a low price."
@@ -30,6 +31,7 @@ picks:
     pros: ["Low cost", "Small enough for a laptop bag"]
     cons: ["Fewer ports", "Check the HDMI refresh rate at 4K"]
     url: "https://www.amazon.com/dp/B0BR3M8XHK?tag=mrmzone08-20"
+    art: "hub"
   - label: "Best with Ethernet"
     name: "Anker 6-in-1 USB-C Hub with Ethernet"
     summary: "Adds a wired network port for steadier calls."
@@ -37,6 +39,7 @@ picks:
     pros: ["Wired internet for video calls", "Compact"]
     cons: ["One external display only"]
     url: "https://www.amazon.com/dp/B08C9HZ5YT?tag=mrmzone08-20"
+    art: "hub"
   - label: "Best for dual monitors"
     name: "Anker 8-in-1 Dual Monitor Docking Station"
     summary: "Two HDMI outputs from a single USB-C port."
@@ -44,6 +47,7 @@ picks:
     pros: ["Runs two screens on supported Windows laptops", "Low cost for dual display"]
     cons: ["Many Macs will mirror, not extend, across the two screens", "Your laptop port must support video output"]
     url: "https://www.amazon.com/dp/B0874M3KW4?tag=mrmzone08-20"
+    art: "dock"
   - label: "Best full dock"
     name: "Anker Prime 14-in-1 Docking Station"
     summary: "A powered desk dock for a permanent setup."
@@ -51,6 +55,7 @@ picks:
     pros: ["Charges the laptop from the dock", "Plenty of ports left over"]
     cons: ["Higher price", "Stays on the desk, not travel-friendly"]
     url: "https://www.amazon.com/dp/B0CW9249DK?tag=mrmzone08-20"
+    art: "dock"
 faqs:
   - q: "What is the difference between a hub and a dock?"
     a: "A hub is a small adapter that adds a few ports. A dock is a larger desktop unit with its own power supply that adds more ports, can drive multiple screens and charges your laptop."
