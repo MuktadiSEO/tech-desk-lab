@@ -32,6 +32,7 @@ picks:
     pros: ["Cheap fix for a low screen", "Folds flat"]
     cons: ["You need an external keyboard and mouse with it"]
     url: "https://www.amazon.com/dp/B077B9W343?tag=mrmzone08-20"
+    photo: "stand-1"
     art: "laptop-stand"
   - label: "Vertical mouse"
     name: "Logitech Lift Vertical Ergonomic Mouse"

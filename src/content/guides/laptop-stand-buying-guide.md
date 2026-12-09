@@ -23,6 +23,7 @@ picks:
     pros: ["Raises the screen toward eye level", "Folds flat for storage"]
     cons: ["Typing on the raised laptop is uncomfortable, so add a keyboard", "Hinges need firm adjustment"]
     url: "https://www.amazon.com/dp/B077B9W343?tag=mrmzone08-20"
+    photo: "stand-1"
     art: "laptop-stand"
   - label: "Best fixed riser"
     name: "BESIGN LS03 Aluminum Laptop Stand"
@@ -31,6 +32,7 @@ picks:
     pros: ["Very stable", "Low price"]
     cons: ["Height cannot be changed", "Not ideal for very tall users"]
     url: "https://www.amazon.com/dp/B08BRCT4JH?tag=mrmzone08-20"
+    photo: "stand-2"
     art: "laptop-stand"
   - label: "Best for sit-stand"
     name: "Nulaxy 18-inch Telescopic Laptop Stand"
@@ -39,6 +41,7 @@ picks:
     pros: ["Works seated or standing", "Rotates to share the screen"]
     cons: ["Larger base", "Some wobble at full height is normal"]
     url: "https://www.amazon.com/dp/B0B2P4B8WL?tag=mrmzone08-20"
+    photo: "stand-3"
     art: "laptop-stand"
   - label: "Best rotating"
     name: "OMOTON LA10 Rotating Laptop Stand"
@@ -47,6 +50,7 @@ picks:
     pros: ["Easy to turn toward someone", "Folds for storage"]
     cons: ["Less height than telescopic stands"]
     url: "https://www.amazon.com/dp/B0CQR99BG2?tag=mrmzone08-20"
+    photo: "stand-4"
     art: "laptop-stand"
   - label: "Best portable"
     name: "Amazon Basics Portable Laptop Stand"
@@ -55,6 +59,7 @@ picks:
     pros: ["Easy to pack", "Sturdy for its size"]
     cons: ["Lower maximum height", "Plain design"]
     url: "https://www.amazon.com/dp/B0BLRJ4R8F?tag=mrmzone08-20"
+    photo: "stand-5"
     art: "laptop-stand"
 faqs:
   - q: "Do I need an external keyboard with a laptop stand?"
