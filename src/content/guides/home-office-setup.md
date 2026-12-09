@@ -59,6 +59,7 @@ picks:
     pros: ["One plug connects the desk", "Compact"]
     cons: ["One external display only"]
     url: "https://www.amazon.com/dp/B0DXJQT19B?tag=mrmzone08-20"
+    photo: "hub-1"
     art: "hub"
   - label: "Light"
     name: "Quntis Monitor Light Bar"
@@ -67,6 +68,7 @@ picks:
     pros: ["Saves desk space"]
     cons: ["May not fit curved screens"]
     url: "https://www.amazon.com/dp/B08DKQ3JG1?tag=mrmzone08-20"
+    photo: "lightbar-1"
     art: "light-bar"
 faqs:
   - q: "What should I buy first for a home office?"

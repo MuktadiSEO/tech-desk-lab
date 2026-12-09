@@ -41,6 +41,7 @@ picks:
     pros: ["Reduces forearm twisting", "Suits small to medium hands"]
     cons: ["Takes a few days to get used to", "Larger hands may prefer a bigger model"]
     url: "https://www.amazon.com/dp/B09J1TB35S?tag=mrmzone08-20"
+    photo: "mouse-1"
     art: "mouse"
   - label: "Split keyboard"
     name: "Logitech Ergo K860 Split Keyboard"
@@ -58,6 +59,7 @@ picks:
     pros: ["Saves desk space", "Even light on the work surface"]
     cons: ["May not fit curved or very thin screens"]
     url: "https://www.amazon.com/dp/B08DKQ3JG1?tag=mrmzone08-20"
+    photo: "lightbar-1"
     art: "light-bar"
 faqs:
   - q: "How far should my monitor be from my eyes?"
