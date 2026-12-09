@@ -3,7 +3,7 @@ import { Image } from 'astro:assets';
 import Base from '../layouts/Base.astro';
 import Icon from '../components/Icon.astro';
 import DeskDrawing from '../components/DeskDrawing.astro';
-import { AUTHOR, CATEGORIES, SITE } from '../config';
+import { CATEGORIES, SITE } from '../config';
 import { allGuides, formatDate, readingMinutes } from '../lib/guides';
 
 const guides = await allGuides();
@@ -131,8 +131,8 @@ const jsonld = [
           <div><dt>{formatDate(guides[0].data.updated)}</dt><dd>most recent update</dd></div>
         </dl>
         <div class="method__author">
-          <span class="method__avatar" aria-hidden="true">MR</span>
-          <p>Researched and written by <a href="/about">{AUTHOR.name}</a>, founder and editor.</p>
+          <span class="method__avatar" aria-hidden="true"><Icon name="book" size={22} /></span>
+          <p>Can't find the guide you need? <a href="/contact">Tell us what you're trying to fix</a> and we'll look into it.</p>
         </div>
       </div>
       <div class="method__list">
