@@ -48,6 +48,7 @@ picks:
     pros: ["Keeps wrists straighter", "Wrist rest included"]
     cons: ["Large footprint", "Layout takes practice"]
     url: "https://www.amazon.com/dp/B07ZWK2TQT?tag=mrmzone08-20"
+    photo: "keyboard-6"
     art: "keyboard"
   - label: "Monitor light"
     name: "Quntis Monitor Light Bar"

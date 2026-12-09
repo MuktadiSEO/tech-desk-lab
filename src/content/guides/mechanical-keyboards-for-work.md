@@ -50,6 +50,7 @@ picks:
     pros: ["Low price", "Wireless at a budget price"]
     cons: ["Gaming styling", "No number pad"]
     url: "https://www.amazon.com/dp/B0CDX5XGLK?tag=mrmzone08-20"
+    photo: "keyboard-4"
     art: "keyboard"
   - label: "Quiet alternative"
     name: "Logitech MX Keys S Wireless Keyboard"
@@ -58,6 +59,7 @@ picks:
     pros: ["Very quiet typing", "Familiar laptop-style feel"]
     cons: ["Not a mechanical keyboard", "Shallow key travel"]
     url: "https://www.amazon.com/dp/B0BKW3LB2B?tag=mrmzone08-20"
+    photo: "keyboard-5"
     art: "keyboard"
 faqs:
   - q: "Are mechanical keyboards too loud for an office or video calls?"

@@ -23,6 +23,7 @@ picks:
     pros: ["Clear step up from most laptop cameras", "Works with the common call apps", "Long track record"]
     cons: ["30 fps only", "No built-in privacy shutter"]
     url: "https://www.amazon.com/dp/B085TFF7M1?tag=mrmzone08-20"
+    photo: "webcam-1"
     art: "webcam"
   - label: "Best budget webcam"
     name: "EMEET C960 1080p Webcam"
@@ -31,6 +32,7 @@ picks:
     pros: ["Low price", "Simple setup"]
     cons: ["Fixed focus", "Colour is less refined than pricier models"]
     url: "https://www.amazon.com/dp/B07M6Y7355?tag=mrmzone08-20"
+    photo: "webcam-2"
     art: "webcam"
   - label: "Best webcam upgrade"
     name: "Logitech Brio 500 Webcam"
@@ -39,6 +41,7 @@ picks:
     pros: ["Handles uneven room light better", "Built-in privacy cover"]
     cons: ["Costs more than the C920x", "Still 1080p"]
     url: "https://www.amazon.com/dp/B07W5JKKFJ?tag=mrmzone08-20"
+    photo: "webcam-3"
     art: "webcam"
   - label: "Best light"
     name: "Logitech Litra Glow Streaming Light"
@@ -47,6 +50,7 @@ picks:
     pros: ["Soft, even light on your face", "Takes almost no desk space"]
     cons: ["Lights one person at close range only", "Uses a USB port"]
     url: "https://www.amazon.com/dp/B097QZGRCQ?tag=mrmzone08-20"
+    photo: "light-1"
     art: "light"
   - label: "Best premium light"
     name: "Elgato Key Light"
@@ -55,6 +59,7 @@ picks:
     pros: ["Bright and even", "Clamp keeps the desk clear"]
     cons: ["High price", "More than most people need for calls"]
     url: "https://www.amazon.com/dp/B07L755X9G?tag=mrmzone08-20"
+    photo: "light-2"
     art: "light"
 faqs:
   - q: "Is a 4K webcam worth it?"

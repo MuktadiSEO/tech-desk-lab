@@ -50,6 +50,7 @@ picks:
     pros: ["Better than most laptop cameras", "Simple to set up"]
     cons: ["No privacy shutter"]
     url: "https://www.amazon.com/dp/B085TFF7M1?tag=mrmzone08-20"
+    photo: "webcam-1"
     art: "webcam"
   - label: "USB-C hub"
     name: "Anker 7-in-1 USB-C Hub"
