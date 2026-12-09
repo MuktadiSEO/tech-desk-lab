@@ -23,6 +23,7 @@ picks:
     pros: ["Puts the screen at eye level", "Clears space under the monitor"]
     cons: ["Monitor must have VESA mount holes"]
     url: "https://www.amazon.com/dp/B07T3KCQ94?tag=mrmzone08-20"
+    photo: "arm-1"
     art: "monitor-arm"
   - label: "Laptop stand"
     name: "Nulaxy Adjustable Laptop Stand"

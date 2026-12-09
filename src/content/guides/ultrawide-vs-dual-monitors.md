@@ -23,6 +23,7 @@ picks:
     pros: ["No bezel in the middle", "One cable to manage"]
     cons: ["Shared badly on video calls unless you share a window", "Needs a deep desk"]
     url: "https://www.amazon.com/dp/B0F1H325FN?tag=mrmzone08-20"
+    photo: "ultrawide-1"
     art: "ultrawide"
   - label: "Budget ultrawide"
     name: "Samsung 34-inch ViewFinity S50GC"
@@ -31,6 +32,7 @@ picks:
     pros: ["Good price for the size", "Two inputs side by side with PBP"]
     cons: ["Tilt-only stand", "No USB-C"]
     url: "https://www.amazon.com/dp/B0C1KPXPM9?tag=mrmzone08-20"
+    photo: "ultrawide-2"
     art: "ultrawide"
   - label: "Dual-monitor pick"
     name: "Dell 27 Plus QHD Monitor (S2725DSM)"
@@ -39,6 +41,7 @@ picks:
     pros: ["Each screen can be angled separately", "Easy full-screen sharing on calls"]
     cons: ["Bezel gap in the middle", "Two cables and two stands"]
     url: "https://www.amazon.com/dp/B0GD1LMWH3?tag=mrmzone08-20"
+    photo: "dual-1"
     art: "monitor"
   - label: "Dual monitor arm"
     name: "HUANUO Dual Monitor Stand"
@@ -47,6 +50,7 @@ picks:
     pros: ["Frees desk space", "Sets both screens at the same height"]
     cons: ["Check your monitors' weight and VESA pattern", "Needs a sturdy desk edge"]
     url: "https://www.amazon.com/dp/B07T5SY43L?tag=mrmzone08-20"
+    photo: "arm-2"
     art: "monitor-arm"
   - label: "Ultrawide arm"
     name: "VIVO Single Monitor Desk Mount"
@@ -55,6 +59,7 @@ picks:
     pros: ["Pushes a deep screen back", "Low cost"]
     cons: ["Check the weight of your monitor first"]
     url: "https://www.amazon.com/dp/B00B21TLQU?tag=mrmzone08-20"
+    photo: "arm-1"
     art: "monitor-arm"
 faqs:
   - q: "Is a 34-inch ultrawide the same as two monitors?"
