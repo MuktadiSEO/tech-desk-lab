@@ -391,3 +391,4 @@ figure { margin: 0; } .article-cover { margin: 8px 0 44px; }
 .share a:hover, .share button:hover { background: var(--pencil); border-color: var(--pencil); color: var(--ink); }
 .share__done { position: absolute; bottom: calc(100% + 8px); left: 50%; transform: translateX(-50%); background: var(--pencil); color: var(--ink); font: 600 12px var(--display); padding: 3px 8px; border-radius: 4px; opacity: 0; pointer-events: none; transition: opacity .15s; white-space: nowrap; }
 .share__copy.is-done .share__done { opacity: 1; }
+.author__avatar { font-size: .95rem !important; }

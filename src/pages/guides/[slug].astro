@@ -5,7 +5,7 @@ import Base from '../../layouts/Base.astro';
 import Breadcrumbs from '../../components/Breadcrumbs.astro';
 import GuideCard from '../../components/GuideCard.astro';
 import Icon from '../../components/Icon.astro';
-import { AUTHOR, SITE, categoryBySlug } from '../../config';
+import { TEAM, SITE, categoryBySlug } from '../../config';
 import { allGuides, formatDate, isoDate, readingMinutes } from '../../lib/guides';
 
 export async function getStaticPaths() {
@@ -46,7 +46,7 @@ const jsonld: Record<string, unknown>[] = [
     image: new URL(og.src, SITE.url).toString(),
     datePublished: isoDate(d.published),
     dateModified: isoDate(d.updated),
-    author: { '@type': 'Person', name: AUTHOR.name, url: `${SITE.url}/about` },
+    author: { '@type': 'Organization', name: SITE.name, url: `${SITE.url}/about` },
     publisher: { '@type': 'Organization', name: SITE.name, logo: { '@type': 'ImageObject', url: `${SITE.url}/logo-512.png` } },
     mainEntityOfPage: { '@type': 'WebPage', '@id': url },
     articleSection: category.name,
@@ -88,7 +88,7 @@ if (d.faqs.length) {
       <h1>{d.title}</h1>
       <p class="lead">{d.description}</p>
       <div class="byline">
-        <span>By <strong>{AUTHOR.name}</strong></span>
+        <span>By the <strong>TechDeskLab team</strong></span>
         <span class="dot">Updated {formatDate(d.updated)}</span>
         <span class="dot">{mins} min read</span>
       </div>
@@ -159,12 +159,11 @@ if (d.faqs.length) {
           </section>
         )}
 
-        <aside class="author" aria-label="About the author">
-          <div class="author__avatar" aria-hidden="true">MR</div>
+        <aside class="author" aria-label="About TechDeskLab">
+          <div class="author__avatar" aria-hidden="true">TDL</div>
           <div>
-            <h3>{AUTHOR.name}</h3>
-            <span class="muted" style="font-size:.9rem">{AUTHOR.role}</span>
-            <p>{AUTHOR.bio}</p>
+            <h3>{TEAM.name}</h3>
+                        <p>{TEAM.bio}</p>
             <p><a href="/about">About TechDeskLab</a></p>
           </div>
         </aside>

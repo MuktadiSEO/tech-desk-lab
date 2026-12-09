@@ -18,10 +18,15 @@ export const SITE = {
   contactEmail: '',
 } as const;
 
+export const TEAM = {
+  name: 'TechDeskLab team',
+  bio: 'Our guides compare manufacturer specifications, product documentation and long-term owner feedback, and say plainly what each type of product is not good at. TechDeskLab is run by founder and editor Muktadi Reza Munna.',
+} as const;
+
 export const AUTHOR = {
   name: 'Muktadi Reza Munna',
   role: 'Founder and editor',
-  bio: 'Muktadi Reza Munna is the founder and editor of TechDeskLab. He researches home office and remote-work gear by comparing manufacturer specifications, product documentation and long-term owner feedback, and writes buying guides for people who want a practical, comfortable workspace without the hype.',
+  bio: 'Muktadi Reza Munna is the founder and editor of TechDeskLab. He runs the site and looks after its guides, which compare manufacturer specifications, product documentation and long-term owner feedback for people who want a practical, comfortable workspace without the hype.',
 } as const;
 
 export type CategorySlug =
