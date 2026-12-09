@@ -305,6 +305,7 @@ body.menu-open { overflow: hidden; }
 .footer__grid { display: grid; grid-template-columns: 1.6fr 1fr 1fr 1fr; gap: 40px; }
 .footer__brand .tdl-logo { width: 210px; }
 .footer__brand p { margin-top: 18px; max-width: 24rem; font-family: var(--serif); }
+.footer__tag { display: block; margin-bottom: 4px; color: #fff; font-family: var(--display); font-size: 1.12rem; font-weight: 600; letter-spacing: -0.01em; }
 .footer__col h2 { color: #fff; font-size: 1rem; font-weight: 650; margin-bottom: 14px; letter-spacing: 0; }
 .footer__col ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 9px; }
 .site-footer a { color: #d6dee2; text-decoration: none; }
@@ -354,12 +355,8 @@ body.menu-open { overflow: hidden; }
   .pros-cons { grid-template-columns: 1fr; }
   .pros-cons > div + div { border-left: 0; border-top: 1px solid var(--rule); }
   .product__top { grid-template-columns: 48px 1fr; }
-  .site-footer { padding-top: 52px; }
-  .footer__grid { grid-template-columns: 1fr 1fr; gap: 32px 24px; }
-  .footer__brand { grid-column: 1 / -1; }
+  .footer__grid { grid-template-columns: 1fr; }
   .footer__brand p { max-width: none; }
-  .footer__col:nth-child(2) { grid-row: span 2; }
-  .footer__col ul { gap: 11px; }
   /* mobile: same drawing, scaled down to fit the screen (no sideways scroll) */
   .drawing { width: auto; margin: 0 -12px; overflow: hidden; }
   .drawing svg { width: 100%; max-width: 100%; height: auto; overflow: hidden; }
