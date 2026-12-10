@@ -142,6 +142,9 @@ body.menu-open { overflow: hidden; }
 @keyframes draw { to { stroke-dashoffset: 0; } }
 @keyframes fadein { to { opacity: 1; } }
 .drawing figcaption { font-size: .88rem; color: var(--muted); margin-top: 8px; text-align: right; }
+.clip { margin: 22px auto 30px; max-width: 340px; font-family: var(--display); }
+.clip video { display: block; width: 100%; height: auto; aspect-ratio: 9 / 16; background: var(--ink); border: 1.5px solid var(--ink); border-radius: var(--r); }
+.clip figcaption { font-size: .88rem; line-height: 1.45; color: var(--muted); margin-top: 8px; text-align: center; }
 
 /* sections */
 .section { padding: 88px 0; }

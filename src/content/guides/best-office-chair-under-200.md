@@ -101,6 +101,15 @@ A fixed lumbar curve suits some backs and misses others. Support that moves up a
 
 Armrests should let your shoulders relax while your elbows stay near your sides. If the arms are too high or too wide and cannot move, flip-up arms are the next best thing, because you can get them out of the way and pull the chair close to the desk.
 
+### Watch: five checks before you buy
+
+<figure class="clip">
+  <video controls preload="none" playsinline poster="/videos/office-chair-under-200-poster.jpg" width="1080" height="1920">
+    <source src="/videos/office-chair-under-200.mp4" type="video/mp4" />
+  </video>
+  <figcaption>A one-minute run through the five details worth checking on any chair under $200.</figcaption>
+</figure>
+
 ## Mesh or padding?
 
 | | Mesh back | Padded back |
