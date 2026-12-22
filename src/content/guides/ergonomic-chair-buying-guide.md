@@ -83,6 +83,8 @@ related:
 - **Seat depth:** there should be a small gap, about two to three fingers wide, between the front edge of the seat and the back of your knees.
 - **Seat width:** you should sit comfortably without feeling squeezed or sliding around.
 
+Shopping for a specific fit? See our picks for [shorter people](/guides/best-office-chair-for-short-person), [big and tall users](/guides/best-big-and-tall-office-chair) and [budgets under $200](/guides/best-office-chair-under-200).
+
 ## Adjustments that actually help
 
 You do not need every lever, but these make a real difference:
