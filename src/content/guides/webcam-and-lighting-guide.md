@@ -9,6 +9,7 @@ updated: 2026-12-09
 cover: ../../assets/images/guide-webcams.jpg
 coverAlt: "Webcam on a laptop beside an LED key light on a desk"
 featured: false
+answer: "Fix your light before you buy a camera. Sit facing a window or put a soft lamp behind your screen, and even a basic 1080p webcam will look clear. Then place the camera at eye level and use a headset or separate microphone for better sound."
 takeaways:
   - "Light is the biggest upgrade. A modest webcam in good light beats an expensive one in a dark room."
   - "Put the camera near eye level and face your light source, never sit with a window behind you."

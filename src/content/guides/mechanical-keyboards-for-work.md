@@ -9,6 +9,7 @@ updated: 2026-12-09
 cover: ../../assets/images/guide-keyboards.jpg
 coverAlt: "Compact mechanical keyboard and wireless mouse on a felt desk mat"
 featured: true
+answer: "For office work, a tenkeyless or 75% board with quiet tactile or linear switches suits most people. It keeps the arrow keys, brings the mouse closer and will not disturb calls. Choose a full-size layout only if you type numbers every day."
 takeaways:
   - "Choose the layout first. A smaller keyboard keeps your mouse closer, which is easier on your shoulder."
   - "Linear and quieter tactile switches suit shared rooms and video calls. Clicky switches are loud."

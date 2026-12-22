@@ -5,10 +5,11 @@ description: "Five well-reviewed office chairs that were listed under $200, with
 category: chairs-and-desks
 kind: Buying guide
 published: 2026-12-10
-updated: 2026-12-10
+updated: 2026-12-22
 cover: ../../assets/picks/chair-1.jpg
 coverAlt: "Black mesh office chair with a headrest in a bright home office"
 featured: false
+answer: "The SIHOO M18 is our first pick under $200 because both its lumbar support and headrest adjust, which most chairs at this price do not offer. For light use, the COMHOMA mesh chair costs less. Whichever you choose, check the seat height range against your leg length first."
 takeaways:
   - "Under $200, put adjustable lumbar support and seat height ahead of extras like footrests or leather-look upholstery."
   - "Mesh backs stay cooler; padded seats feel softer at first but can flatten with daily use."
@@ -132,4 +133,4 @@ Our [ergonomic desk setup guide](/guides/ergonomic-desk-setup-guide) covers the 
 
 ## When to spend more
 
-Consider a higher budget if you are much taller or shorter than average, if you have ongoing back pain, or if you work at your desk for most of the day, every day. A chair is no substitute for medical advice, so talk to a doctor or physiotherapist about persistent pain.
+Consider a higher budget, or a chair from our [big and tall office chairs](/guides/best-big-and-tall-office-chair) list, if you are larger or taller than average. The same goes if you have ongoing back pain, or if you work at your desk for most of the day, every day. A chair is no substitute for medical advice, so talk to a doctor or physiotherapist about persistent pain.

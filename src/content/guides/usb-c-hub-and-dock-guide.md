@@ -9,6 +9,7 @@ updated: 2026-12-09
 cover: ../../assets/images/guide-usbc-hub.jpg
 coverAlt: "Aluminum laptop stand with an external keyboard and a folding travel stand"
 featured: false
+answer: "Buy a hub if you need a few extra ports for a laptop you carry around. Buy a powered dock if you plug into the same desk every day with one or two monitors, wired internet and charging. Before either, check that your laptop's USB-C port supports video output and charging."
 takeaways:
   - "Check your laptop's USB-C port for video output and charging before you buy any hub or dock."
   - "A dock suits a permanent desk. A compact hub suits light use and travel."

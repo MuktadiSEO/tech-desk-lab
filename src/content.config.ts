@@ -36,6 +36,8 @@ const guides = defineCollection({
       cover: image(),
       coverAlt: z.string(),
       featured: z.boolean().default(false),
+      // Direct two- to three-sentence answer to the question in the title. Shown first.
+      answer: z.string().max(420).optional(),
       takeaways: z.array(z.string()).default([]),
       picksTitle: z.string().default('At a glance'),
       picksNote: z.string().optional(),

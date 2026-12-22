@@ -63,6 +63,14 @@ const jsonld: Record<string, unknown>[] = [
     ],
   },
 ];
+if (d.picks.length) {
+  jsonld.push({
+    '@context': 'https://schema.org',
+    '@type': 'ItemList',
+    name: d.picksTitle,
+    itemListElement: d.picks.map((p, i) => ({ '@type': 'ListItem', position: i + 1, name: p.name })),
+  });
+}
 if (d.faqs.length) {
   jsonld.push({
     '@context': 'https://schema.org',
@@ -118,6 +126,13 @@ if (d.faqs.length) {
       </aside>
 
       <div class="prose">
+        {d.answer && (
+          <section class="short-answer" aria-label="Short answer">
+            <h2>Short answer</h2>
+            <p>{d.answer}</p>
+          </section>
+        )}
+
         {d.takeaways.length > 0 && (
           <section class="takeaways" aria-label="Key takeaways">
             <h2>Key takeaways</h2>

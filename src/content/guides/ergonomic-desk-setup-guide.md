@@ -9,6 +9,7 @@ updated: 2026-12-09
 cover: ../../assets/images/keyboard.jpg
 coverAlt: "Compact mechanical keyboard on a wooden home office desk"
 featured: true
+answer: "Set your chair so your feet are flat and your thighs are level. Bring the desk or keyboard to elbow height, place the top of the screen near eye level and keep it about an arm's length away. Then change position often, because no posture stays comfortable all day."
 takeaways:
   - "Adjust from the ground up: chair height first, then desk, then screen."
   - "Aim for relaxed shoulders, elbows near a right angle, and the top of the screen near eye level."

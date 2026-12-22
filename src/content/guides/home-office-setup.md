@@ -9,6 +9,7 @@ updated: 2026-12-09
 cover: ../../assets/images/guide-setup.jpg
 coverAlt: "White standing desk with a monitor arm in a bright home office"
 featured: false
+answer: "Build a home office in this order: a chair that fits you, a desk at the right height, a screen at eye level, then good light and a reliable keyboard and mouse. Start with the chair and screen height, because they affect comfort every hour you work."
 takeaways:
   - "Spend first on what your body touches most: the chair, then the screen, then your keyboard and mouse."
   - "Measure your room before you buy furniture, and leave space for your chair to move."

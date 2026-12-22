@@ -9,6 +9,7 @@ updated: 2026-12-09
 cover: ../../assets/images/guide-chairs.jpg
 coverAlt: "Black mesh ergonomic office chair at a light wooden desk"
 featured: true
+answer: "Choose a chair by fit, not by the word ergonomic. Your feet should rest flat, two or three fingers should fit between the seat edge and your knee, and the lumbar support should meet the curve of your lower back. Pay for adjustable seat height, seat depth, lumbar support and armrests first."
 takeaways:
   - "\"Ergonomic\" on a label is not a guarantee of comfort. Fit to your body is what counts."
   - "Seat height, seat depth, lumbar support and armrest height are the adjustments worth paying for."

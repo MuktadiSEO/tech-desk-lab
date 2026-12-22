@@ -272,6 +272,9 @@ body.menu-open { overflow: hidden; }
 .prose td { border-bottom: 1px solid var(--rule); padding: 10px 12px 10px 0; vertical-align: top; }
 .prose blockquote { margin: 24px 0; padding-left: 20px; border-left: 4px solid var(--pencil); }
 
+.short-answer { margin: 0 0 32px; font-family: var(--display); }
+.short-answer h2 { font-size: 1.3rem; margin: 0 0 10px; }
+.short-answer p { font-size: 1.18rem; line-height: 1.6; margin: 0; color: var(--ink); }
 .takeaways { background: var(--ink); color: #e3e9ec; border-radius: var(--r); padding: 28px 30px; margin: 0 0 44px; font-family: var(--display); }
 .takeaways h2 { color: #fff; font-size: 1.3rem; margin: 0 0 14px; }
 .takeaways ul { margin: 0; padding: 0; list-style: none; display: grid; gap: 12px; }
@@ -432,3 +435,7 @@ figure { margin: 0; } .article-cover { margin: 8px 0 44px; }
 .drawing figcaption { text-wrap: balance; }
 @keyframes fadein-tip { from { opacity: 0; } to { opacity: 1; } }
 .drawing figcaption [hidden] { display: none; }
+
+/* wide comparison tables scroll inside their own box on phones */
+.article-layout > .prose { min-width: 0; }
+@media (max-width: 640px) { .prose table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; } .prose table th, .prose table td { min-width: 104px; } }

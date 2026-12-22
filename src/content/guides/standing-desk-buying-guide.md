@@ -9,6 +9,7 @@ updated: 2026-12-09
 cover: ../../assets/images/workspace.jpg
 coverAlt: "Sunlit home office with an oak desk, monitor, laptop stand and ergonomic chair"
 featured: false
+answer: "Choose an electric standing desk whose height range covers your seated and standing elbow height, and whose weight limit is comfortably above what you will place on it. Two motors, a crossbar or heavier legs help with stability at full height. Then check the desktop size and warranty."
 takeaways:
   - "Check that the height range suits your body at both sitting and standing, not just the headline number."
   - "A deeper top (70 to 80 cm) gives your screen a comfortable viewing distance."
