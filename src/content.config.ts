@@ -38,6 +38,8 @@ const guides = defineCollection({
       featured: z.boolean().default(false),
       // Direct two- to three-sentence answer to the question in the title. Shown first.
       answer: z.string().max(420).optional(),
+      // YouTube video for this guide. Adds an embed and VideoObject schema.
+      video: z.object({ id: z.string(), title: z.string(), description: z.string(), date: z.coerce.date(), duration: z.string() }).optional(),
       takeaways: z.array(z.string()).default([]),
       picksTitle: z.string().default('At a glance'),
       picksNote: z.string().optional(),

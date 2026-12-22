@@ -5,11 +5,17 @@ description: "Six gaming chairs for adults compared by seat height, weight ratin
 category: chairs-and-desks
 kind: Buying guide
 published: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-23
 cover: ../../assets/picks/gaming-1.jpg
 coverAlt: "Black high-back gaming chair beside a wooden desk in a bright room"
 featured: true
 answer: "For most adults who both work and play in one chair, the AutoFull C3 Pro is the best starting point: its seat drops to 17.3 inches, the lumbar support is built in and it carries a 3-year warranty. On a tight budget, choose the Homall. For larger frames, pick the 400 lb rated GTPLAYER Big and Tall."
+video:
+  id: "6gVWS36_dv0"
+  title: "6 Best Gaming Chairs for Adults: Check This Number First"
+  description: "Six gaming chairs compared by lowest seat height, weight rating and lumbar support, with a simple way to find the one that fits you."
+  date: 2026-12-22
+  duration: "PT2M10S"
 takeaways:
   - "Check the seat height range and the recommended user height first. Many gaming chairs bottom out around 18 to 19 inches, which is high for shorter people."
   - "The maximum weight rating and the comfortable weight range are not the same number. Look for both."
@@ -105,7 +111,7 @@ Homall's own site and its retail listings quote slightly different seat heights,
 
 Sit on a firm chair with your shoes on and measure from the floor to the crease behind your knee. If a gaming chair's lowest setting is above that number, your feet will hang and the front of the seat will press into your thighs. This is the most common fit problem with gaming chairs, because many of them start at 18 inches or more.
 
-If you are around 5'4" or shorter, look at the AutoFull C3 Pro first from this list, because its seat drops to 17.3 inches.
+If you are around 5'4" or shorter, look at the AutoFull C3 Pro first from this list, because its seat drops to 17.3 inches. Our guide to [office chairs for short people](/guides/best-office-chair-for-short-person) covers chairs that go lower.
 
 ### Built-in lumbar beats a loose pillow
 

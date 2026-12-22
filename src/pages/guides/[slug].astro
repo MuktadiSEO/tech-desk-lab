@@ -71,6 +71,19 @@ if (d.picks.length) {
     itemListElement: d.picks.map((p, i) => ({ '@type': 'ListItem', position: i + 1, name: p.name })),
   });
 }
+if (d.video) {
+  jsonld.push({
+    '@context': 'https://schema.org',
+    '@type': 'VideoObject',
+    name: d.video.title,
+    description: d.video.description,
+    thumbnailUrl: `https://i.ytimg.com/vi/${d.video.id}/maxresdefault.jpg`,
+    uploadDate: d.video.date.toISOString(),
+    duration: d.video.duration,
+    embedUrl: `https://www.youtube-nocookie.com/embed/${d.video.id}`,
+    contentUrl: `https://www.youtube.com/watch?v=${d.video.id}`,
+  });
+}
 if (d.faqs.length) {
   jsonld.push({
     '@context': 'https://schema.org',
@@ -130,6 +143,13 @@ if (d.faqs.length) {
           <section class="short-answer" aria-label="Short answer">
             <h2>Short answer</h2>
             <p>{d.answer}</p>
+          </section>
+        )}
+
+        {d.video && (
+          <section class="guide-video" aria-label="Video">
+            <h2>Watch the video</h2>
+            <iframe src={`https://www.youtube-nocookie.com/embed/${d.video.id}?rel=0`} title={d.video.title} loading="lazy" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
           </section>
         )}
 

@@ -439,3 +439,6 @@ figure { margin: 0; } .article-cover { margin: 8px 0 44px; }
 /* wide comparison tables scroll inside their own box on phones */
 .article-layout > .prose { min-width: 0; }
 @media (max-width: 640px) { .prose table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; } .prose table th, .prose table td { min-width: 104px; } }
+
+.guide-video { margin: 0 0 32px; }
+.guide-video iframe { width: 100%; aspect-ratio: 16 / 9; border: 0; border-radius: 14px; display: block; background: #17212a; }

@@ -5,7 +5,7 @@ description: "How to choose a sit-stand desk: height range, motors, top size, st
 category: chairs-and-desks
 kind: Buying guide
 published: 2026-12-08
-updated: 2026-12-09
+updated: 2026-12-23
 cover: ../../assets/images/workspace.jpg
 coverAlt: "Sunlit home office with an oak desk, monitor, laptop stand and ergonomic chair"
 featured: false
@@ -74,6 +74,9 @@ related:
   - ergonomic-desk-setup-guide
   - home-office-setup
 ---
+
+
+Need storage too? See our [standing desks with drawers](/guides/best-standing-desk-with-drawers).
 
 ## Start with your height range
 
