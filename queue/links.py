@@ -1,0 +1,24 @@
+"""Internal links added to older guides when a new guide goes live. add(root, slug)"""
+import os
+G=lambda s:f'(/guides/{s})'
+L={
+'chairs-now':[('ergonomic-chair-buying-guide','Fit matters more than the label',"Shopping for a specific fit? See our picks for [shorter people](/guides/best-office-chair-for-short-person), [big and tall users](/guides/best-big-and-tall-office-chair) and [budgets under $200](/guides/best-office-chair-under-200).")],
+'best-walking-pad-for-standing-desk':[('standing-desk-buying-guide','Use it well',"Want to walk while you work? Our guide to [walking pads for standing desks](/guides/best-walking-pad-for-standing-desk) covers belt size and the extra desk height you need."),('ergonomic-desk-setup-guide','Change position often',"A slow [walking pad](/guides/best-walking-pad-for-standing-desk) is another way to break up long hours of sitting.")],
+'best-monitor-arm':[('home-office-monitor-buying-guide','Stand, adjustment and mounting',"If the stand does not go high enough, compare [monitor arms](/guides/best-monitor-arm) by the weight they can hold."),('ergonomic-desk-setup-guide','Screen position',"A [monitor arm](/guides/best-monitor-arm) makes this easier when the stand only tilts.")],
+'best-docking-station-for-dual-monitors':[('usb-c-hub-and-dock-guide','Hub or dock?',"Running two screens? Compare [docking stations for dual monitors](/guides/best-docking-station-for-dual-monitors)."),('ultrawide-vs-dual-monitors','Connections and compatibility',"For two monitors on one laptop cable, see our [dual monitor docking stations](/guides/best-docking-station-for-dual-monitors).")],
+'best-portable-monitor-for-laptop':[('laptop-stand-buying-guide','Pair it with the right tools',"If you work away from your desk, a [portable monitor](/guides/best-portable-monitor-for-laptop) adds a second screen that fits in a laptop bag.")],
+'best-standing-desk-converter':[('standing-desk-buying-guide','Features worth paying for',"Happy with the desk you have? A [standing desk converter](/guides/best-standing-desk-converter) sits on top of it.")],
+'best-34-inch-ultrawide-monitor':[('ultrawide-vs-dual-monitors','Which should you choose?',"Decided on one wide screen? See our [34-inch ultrawide monitor picks](/guides/best-34-inch-ultrawide-monitor)."),('home-office-monitor-buying-guide','Size and resolution: the sharpness trade-off',"For extra width, compare [34-inch ultrawide monitors](/guides/best-34-inch-ultrawide-monitor).")],
+'best-l-shaped-standing-desk':[('standing-desk-buying-guide','Desk top size and depth',"Have an empty corner? Compare [L-shaped standing desks](/guides/best-l-shaped-standing-desk)."),('best-standing-desk-with-drawers','Size: 48, 55 or 60 inches?',"Need more surface than 60 inches? An [L-shaped standing desk](/guides/best-l-shaped-standing-desk) uses the corner.")],
+'best-27-inch-4k-monitor':[('home-office-monitor-buying-guide','Size and resolution: the sharpness trade-off',"If sharp text matters most, see our [27-inch 4K monitor picks](/guides/best-27-inch-4k-monitor)."),('best-monitor-under-200','When to spend more',"The next step up is a [27-inch 4K monitor](/guides/best-27-inch-4k-monitor).")],
+'best-vertical-mouse':[('ergonomic-desk-setup-guide','Keyboard and mouse',"If twisting your forearm bothers you, a [vertical mouse](/guides/best-vertical-mouse) keeps your hand in a handshake position.")],
+}
+def add(root,slug):
+    for f,h,s in L.get(slug,[]):
+        p=f'{root}/src/content/guides/{f}.md';t=open(p).read()
+        if s in t: continue
+        i=t.find(f'\n## {h}\n')
+        if i<0: print('NO HEADING',f,h); continue
+        j=t.find('\n## ',i+5); j=len(t) if j<0 else j
+        t=t[:j].rstrip()+'\n\n'+s+'\n'+t[j:]
+        open(p,'w').write(t);print('  link',f,'->',slug)
