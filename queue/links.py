@@ -12,6 +12,8 @@ L={
 'best-l-shaped-standing-desk':[('standing-desk-buying-guide','Desk top size and depth',"Have an empty corner? Compare [L-shaped standing desks](/guides/best-l-shaped-standing-desk)."),('best-standing-desk-with-drawers','Size: 48, 55 or 60 inches?',"Need more surface than 60 inches? An [L-shaped standing desk](/guides/best-l-shaped-standing-desk) uses the corner.")],
 'best-27-inch-4k-monitor':[('home-office-monitor-buying-guide','Size and resolution: the sharpness trade-off',"If sharp text matters most, see our [27-inch 4K monitor picks](/guides/best-27-inch-4k-monitor)."),('best-monitor-under-200','When to spend more',"The next step up is a [27-inch 4K monitor](/guides/best-27-inch-4k-monitor).")],
 'best-vertical-mouse':[('ergonomic-desk-setup-guide','Keyboard and mouse',"If twisting your forearm bothers you, a [vertical mouse](/guides/best-vertical-mouse) keeps your hand in a handshake position.")],
+'best-monitor-riser':[('ergonomic-desk-setup-guide','Screen position',"Only need a few inches? A [monitor riser](/guides/best-monitor-riser) is the simplest fix."),('laptop-stand-buying-guide','Height and angle',"Raising a separate screen instead? See our [monitor risers](/guides/best-monitor-riser).")],
+'best-office-chair-with-footrest':[('best-gaming-chairs','Gaming chair or office chair?',"Want to put your feet up between tasks? Compare [office chairs with a footrest](/guides/best-office-chair-with-footrest)."),('ergonomic-chair-buying-guide','Adjustments that actually help',"A footrest is useful for breaks, not for typing. See our [chairs with a footrest](/guides/best-office-chair-with-footrest).")],
 }
 def add(root,slug):
     for f,h,s in L.get(slug,[]):
