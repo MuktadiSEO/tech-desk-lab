@@ -14,6 +14,7 @@ L={
 'best-vertical-mouse':[('ergonomic-desk-setup-guide','Keyboard and mouse',"If twisting your forearm bothers you, a [vertical mouse](/guides/best-vertical-mouse) keeps your hand in a handshake position.")],
 'best-monitor-riser':[('ergonomic-desk-setup-guide','Screen position',"Only need a few inches? A [monitor riser](/guides/best-monitor-riser) is the simplest fix."),('laptop-stand-buying-guide','Height and angle',"Raising a separate screen instead? See our [monitor risers](/guides/best-monitor-riser).")],
 'best-office-chair-with-footrest':[('best-gaming-chairs','Gaming chair or office chair?',"Want to put your feet up between tasks? Compare [office chairs with a footrest](/guides/best-office-chair-with-footrest)."),('ergonomic-chair-buying-guide','Adjustments that actually help',"A footrest is useful for breaks, not for typing. See our [chairs with a footrest](/guides/best-office-chair-with-footrest).")],
+'best-usb-c-hub-for-macbook-pro':[('usb-c-hub-and-dock-guide','Hub or dock?',"Using a Mac? See our [USB-C hubs for MacBook Pro](/guides/best-usb-c-hub-for-macbook-pro).")],
 }
 def add(root,slug):
     for f,h,s in L.get(slug,[]):
