@@ -21,6 +21,9 @@ L={
 'best-ergonomic-keyboard':[('mechanical-keyboards-for-work','Keep your wrists relaxed',"Want a different shape? Compare [ergonomic keyboards](/guides/best-ergonomic-keyboard) from a gentle curve to a full split.")],
 'best-monitor-for-macbook-pro':[('home-office-monitor-buying-guide','Ports and connections',"On a Mac? See the best [monitors for MacBook Pro](/guides/best-monitor-for-macbook-pro)."),('laptop-stand-buying-guide','Pair it with the right tools',"MacBook users can also compare [monitors for MacBook Pro](/guides/best-monitor-for-macbook-pro).")],
 'best-office-chair-for-long-hours':[('best-office-chair-under-200','When to spend more',"Sitting all day? Compare [office chairs for long hours](/guides/best-office-chair-for-long-hours).")],
+'best-ergonomic-mouse':[('ergonomic-desk-setup-guide','Keyboard and mouse',"Not sure which shape you need? Compare vertical, trackball and curved models in our [ergonomic mouse guide](/guides/best-ergonomic-mouse)."),('best-vertical-mouse','When a vertical mouse is not the answer',"Short of desk space? A trackball may suit you better. See our [ergonomic mouse picks by shape](/guides/best-ergonomic-mouse).")],
+'best-keyboard-for-typing':[('mechanical-keyboards-for-work','Switch feel and sound',"Type all day and want something quiet? See our [keyboards for typing](/guides/best-keyboard-for-typing), including slim scissor boards.")],
+'best-desk-for-small-spaces':[('home-office-setup','Decide what to buy first',"Working in a bedroom or studio? Start with a [desk for small spaces](/guides/best-desk-for-small-spaces)."),('standing-desk-buying-guide','Desk top size and depth',"Short on room? Compare [compact desks for small spaces](/guides/best-desk-for-small-spaces).")],
 }
 def add(root,slug):
     for f,h,s in L.get(slug,[]):
