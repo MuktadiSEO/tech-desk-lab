@@ -17,6 +17,10 @@ L={
 'best-usb-c-hub-for-macbook-pro':[('usb-c-hub-and-dock-guide','Hub or dock?',"Using a Mac? See our [USB-C hubs for MacBook Pro](/guides/best-usb-c-hub-for-macbook-pro).")],
 'best-monitor-light-bar':[('ergonomic-desk-setup-guide','Light and breaks',"Short on desk space? A [monitor light bar](/guides/best-monitor-light-bar) lights the desk without shining on the screen.")],
 'best-webcam-for-zoom':[('webcam-and-lighting-guide','Do you need a new webcam?',"Ready to compare models? See our [webcams for Zoom meetings](/guides/best-webcam-for-zoom).")],
+'best-office-chair-for-back-pain':[('ergonomic-chair-buying-guide','Adjustments that actually help',"If your back hurts at your desk, start with our guide to [office chairs for back pain](/guides/best-office-chair-for-back-pain)."),('ergonomic-desk-setup-guide','Chair and desk',"Does your back still ache? See what to look for in an [office chair for back pain](/guides/best-office-chair-for-back-pain).")],
+'best-ergonomic-keyboard':[('mechanical-keyboards-for-work','Keep your wrists relaxed',"Want a different shape? Compare [ergonomic keyboards](/guides/best-ergonomic-keyboard) from a gentle curve to a full split.")],
+'best-monitor-for-macbook-pro':[('home-office-monitor-buying-guide','Ports and connections',"On a Mac? See the best [monitors for MacBook Pro](/guides/best-monitor-for-macbook-pro)."),('laptop-stand-buying-guide','Pair it with the right tools',"MacBook users can also compare [monitors for MacBook Pro](/guides/best-monitor-for-macbook-pro).")],
+'best-office-chair-for-long-hours':[('best-office-chair-under-200','When to spend more',"Sitting all day? Compare [office chairs for long hours](/guides/best-office-chair-for-long-hours).")],
 }
 def add(root,slug):
     for f,h,s in L.get(slug,[]):
