@@ -112,6 +112,8 @@ Check warranty length for the frame, motors and electronics separately, and ask 
 
 Alternate positions during the day and keep moving. An anti-fatigue mat and supportive shoes can make standing more comfortable. For persistent discomfort, speak to a qualified health professional.
 
+Want to walk while you work? Our guide to [walking pads for standing desks](/guides/best-walking-pad-for-standing-desk) covers belt size and the extra desk height you need.
+
 ## The bottom line
 
 Measure your body and your room, pick a stable desk with the right range, and treat extra features as nice-to-haves.

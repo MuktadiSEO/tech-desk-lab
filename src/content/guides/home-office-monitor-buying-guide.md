@@ -112,6 +112,8 @@ If you use more than one computer, look for a built-in USB hub or a KVM-style sw
 
 You will look at this screen for hours, so adjustment matters. Look for height adjustment, tilt and a stable base. If the stand is basic, check for a VESA mounting pattern (commonly 100 × 100 mm), which lets you add a monitor arm. An arm frees desk space and makes it easy to set the screen at the right height and distance.
 
+If the stand does not go high enough, compare [monitor arms](/guides/best-monitor-arm) by the weight they can hold.
+
 ## Features you can usually skip
 
 - Very high refresh rates and gaming features, if you work mostly with documents and code

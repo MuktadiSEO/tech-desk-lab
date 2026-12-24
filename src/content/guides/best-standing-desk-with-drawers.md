@@ -10,6 +10,12 @@ cover: ../../assets/picks/desk-3.jpg
 coverAlt: "Dark wood electric standing desk with a slim drawer"
 featured: false
 answer: "The HUANUO 48 x 24 is the best standing desk with drawers for most small offices. Its two drawers sit on top of the desk, so your knees stay clear, and it starts at 27.5 inches. For two monitors, choose the larger CubiCubi 60 x 30, which holds up to 176 pounds."
+video:
+  id: "5QgJxjszjy8"
+  title: "5 Best Standing Desks With Drawers: Will Your Knees Fit?"
+  description: "Five electric standing desks with drawers compared by size, height and weight capacity, with a quick knee-room check to do before you buy."
+  date: 2026-12-23
+  duration: "PT1M59S"
 takeaways:
   - "A drawer under the desktop takes away knee room, so check its depth if you are tall or sit high."
   - "Desks with drawers often have lower weight limits. Add up your monitors, arm and computer first."

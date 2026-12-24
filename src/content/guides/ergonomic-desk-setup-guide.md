@@ -113,6 +113,8 @@ Keep both close enough that your elbows stay near your sides. Reaching forward o
 
 Place the screen directly in front of you. If you wear bifocals or varifocals, you may need to lower it slightly. Position the screen at right angles to windows to reduce glare. For laptops, use an external keyboard and mouse with a [stand](/guides/laptop-stand-buying-guide).
 
+A [monitor arm](/guides/best-monitor-arm) makes this easier when the stand only tilts.
+
 ## Light and breaks
 
 Use soft, indirect light and avoid a bright window behind or directly in front of the screen. Take short breaks to stand, stretch and look into the distance. The 20-20-20 rule is a simple reminder.
@@ -120,6 +122,8 @@ Use soft, indirect light and avoid a bright window behind or directly in front o
 ## Change position often
 
 No single posture is perfect for hours. Alternate between sitting, standing and moving. Small changes every half hour are better than one big correction.
+
+A slow [walking pad](/guides/best-walking-pad-for-standing-desk) is another way to break up long hours of sitting.
 
 ## The bottom line
 
