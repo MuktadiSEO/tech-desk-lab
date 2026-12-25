@@ -10,6 +10,12 @@ cover: ../../assets/picks/arm-1.jpg
 coverAlt: "Single monitor arm clamped to the edge of a wooden desk"
 featured: false
 answer: "The HUANUO FlowLift is the best monitor arm for most two-screen desks, holding two 13 to 32-inch monitors of 4.4 to 19.8 pounds each. For one normal screen, the Amazon Basics gas spring arm costs less. For a heavy ultrawide, choose the HUANUO TitanLift, rated for 6.6 to 44 pounds."
+video:
+  id: "krV0b28Tmug"
+  title: "5 Best Monitor Arms: Why Yours Sinks and Which One Won't"
+  description: "Five monitor arms compared by weight range, screen size and reach, with a simple check so your screen does not sink."
+  date: 2026-12-24
+  duration: "PT1M59S"
 takeaways:
   - "Weigh your monitor without its stand. An arm has a minimum weight as well as a maximum, and a light screen can float upwards."
   - "Look for four screw holes on the back, 75 or 100 mm apart. That is the VESA mount most arms need."

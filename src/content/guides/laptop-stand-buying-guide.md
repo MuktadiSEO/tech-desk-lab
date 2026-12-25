@@ -98,6 +98,8 @@ If the stand stays on your desk, choose adjustable and stable. If you travel, ch
 
 Plan for an external keyboard and mouse, and think about cables. A dock or hub can reduce a tangle of cables to one connection. See our [USB-C hub and dock guide](/guides/usb-c-hub-and-dock-guide).
 
+If you work away from your desk, a [portable monitor](/guides/best-portable-monitor-for-laptop) adds a second screen that fits in a laptop bag.
+
 ## The bottom line
 
 Pick a stable stand that fits your laptop, set the screen height first, then add a keyboard and mouse that let your arms stay relaxed.

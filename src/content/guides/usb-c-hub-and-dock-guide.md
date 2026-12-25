@@ -78,6 +78,8 @@ related:
 
 A **hub** is a small adapter that plugs into one USB-C port and adds a few ports. A **dock** is a larger desktop unit, usually with its own power supply, that adds many ports, can drive more displays and charges your laptop. If you work at the same desk every day with a monitor, keyboard and network cable, a dock is the tidier choice. If you need a few ports on the go, a compact hub is enough.
 
+Running two screens? Compare [docking stations for dual monitors](/guides/best-docking-station-for-dual-monitors).
+
 ## Check your laptop first
 
 Not every USB-C port can do everything. Look in your laptop's specifications for:

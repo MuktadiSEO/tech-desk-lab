@@ -105,6 +105,8 @@ Window-snapping tools help with either choice. Windows and macOS include basic s
 
 Check how many external displays your laptop supports and which ports it uses. An ultrawide needs one video connection, usually HDMI, DisplayPort or USB-C. Two monitors need two. Some laptops limit the number of external displays, so check your model's specifications before buying. A dock can help. See our [USB-C hub and dock guide](/guides/usb-c-hub-and-dock-guide).
 
+For two monitors on one laptop cable, see our [dual monitor docking stations](/guides/best-docking-station-for-dual-monitors).
+
 ## Video calls and screen sharing
 
 An ultrawide shares well if you pick a single window. If you share a whole ultrawide screen, the other side sees a very wide, small-looking image. With two monitors you can share one screen and keep notes on the other.
