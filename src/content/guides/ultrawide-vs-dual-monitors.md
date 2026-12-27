@@ -116,3 +116,5 @@ An ultrawide shares well if you pick a single window. If you share a whole ultra
 - **Choose an ultrawide** for a tidy, single-cable setup and wide-canvas work.
 - **Choose two monitors** for maximum flexibility, portrait orientation and lower cost per pixel.
 - **Stay with one 27-inch** if your desk is small or your budget is tight. See our [monitor guide](/guides/home-office-monitor-buying-guide).
+
+Decided on one wide screen? See our [34-inch ultrawide monitor picks](/guides/best-34-inch-ultrawide-monitor).

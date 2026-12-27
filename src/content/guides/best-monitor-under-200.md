@@ -138,3 +138,5 @@ A higher refresh rate does make scrolling and moving windows feel smoother, and 
 ## When to spend more
 
 A bigger budget is worth it in three cases. If you connect a laptop every day and want one USB-C cable for video and charging. If you edit photos or video for print or broadcast and need wider colour coverage than sRGB. Or if you want 4K at 27 inches for the sharpest text you can get. For everything else, a well-chosen monitor under $200 will serve a home office for years.
+
+The next step up is a [27-inch 4K monitor](/guides/best-27-inch-4k-monitor).

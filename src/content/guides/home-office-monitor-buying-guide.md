@@ -94,6 +94,10 @@ Resolution and size together decide how sharp text looks. This is called pixel d
 
 A 27-inch 1440p screen is a strong default: text is clear, and you still get usable space for two windows. A 4K screen makes text crisper but is normally used with scaling, so it gives you sharpness more than extra room. Check that your laptop can output the resolution and refresh rate you want before you buy.
 
+For extra width, compare [34-inch ultrawide monitors](/guides/best-34-inch-ultrawide-monitor).
+
+If sharp text matters most, see our [27-inch 4K monitor picks](/guides/best-27-inch-4k-monitor).
+
 ## Panel type: IPS, VA and OLED
 
 - **IPS** panels keep colour and brightness consistent from different angles, which is why they are common for office monitors.

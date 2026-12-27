@@ -86,6 +86,8 @@ Measure your elbow height from the floor when you sit with your feet flat, and a
 
 Width depends on your equipment: about 120 cm suits a laptop and one screen, while 140 to 160 cm gives room for two screens. Depth matters for your eyes. Aim for at least 70 cm, and 75 to 80 cm if you can, so your screen sits at a comfortable distance. Check the desk's thickness and material too. A thicker top feels more solid, while thin tops can bounce.
 
+Have an empty corner? Compare [L-shaped standing desks](/guides/best-l-shaped-standing-desk).
+
 ## Motors and lifting
 
 - **Dual-motor** desks tend to be smoother, steadier and better with heavy loads.
@@ -103,6 +105,8 @@ Add up the weight of your monitors, computer and accessories, and compare it wit
 - **Cable management** such as a tray or holes that route cables so they do not snag.
 
 Features you can usually skip include app control and built-in speakers.
+
+Happy with the desk you have? A [standing desk converter](/guides/best-standing-desk-converter) sits on top of it.
 
 ## Warranty and returns
 

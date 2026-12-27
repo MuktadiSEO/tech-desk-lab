@@ -120,6 +120,8 @@ The [ergonomic desk setup guide](/guides/ergonomic-desk-setup-guide) shows how t
 
 If you are planning a wide screen, read [ultrawide or dual monitors](/guides/ultrawide-vs-dual-monitors) before you choose a desk.
 
+Need more surface than 60 inches? An [L-shaped standing desk](/guides/best-l-shaped-standing-desk) uses the corner.
+
 ## Before you order
 
 1. Add up the weight of everything that will sit on the desk.
