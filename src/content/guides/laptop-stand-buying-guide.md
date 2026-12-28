@@ -86,6 +86,8 @@ Check the stand's supported laptop size and weight rating. Look for a wide base,
 
 An adjustable stand lets you set the screen where you need it, which suits shared desks and different chairs. A fixed-height stand is simpler but only works if the height happens to suit you. Aim for the top of the screen to sit near eye level, at about an arm's length.
 
+Raising a separate screen instead? See our [monitor risers](/guides/best-monitor-riser).
+
 ## Ventilation and materials
 
 An open frame leaves vents clear and allows air to move around the laptop. Aluminium and sturdy plastic are common. Metal stands often feel more solid and spread heat a little, but a well-built plastic or wood stand can work well too.

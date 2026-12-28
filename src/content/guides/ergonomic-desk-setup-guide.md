@@ -109,11 +109,15 @@ Set the chair so your feet rest flat and your thighs are roughly parallel to the
 
 Keep both close enough that your elbows stay near your sides. Reaching forward or sideways puts strain on shoulders and wrists. A smaller keyboard leaves more room for the mouse. Our [keyboard guide](/guides/mechanical-keyboards-for-work) explains layouts.
 
+If twisting your forearm bothers you, a [vertical mouse](/guides/best-vertical-mouse) keeps your hand in a handshake position.
+
 ## Screen position
 
 Place the screen directly in front of you. If you wear bifocals or varifocals, you may need to lower it slightly. Position the screen at right angles to windows to reduce glare. For laptops, use an external keyboard and mouse with a [stand](/guides/laptop-stand-buying-guide).
 
 A [monitor arm](/guides/best-monitor-arm) makes this easier when the stand only tilts.
+
+Only need a few inches? A [monitor riser](/guides/best-monitor-riser) is the simplest fix.
 
 ## Light and breaks
 
