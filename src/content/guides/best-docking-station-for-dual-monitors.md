@@ -10,6 +10,12 @@ cover: ../../assets/picks/dock-1.jpg
 coverAlt: "Laptop docking station connected to two monitors on a wooden desk"
 featured: false
 answer: "The Anker Nano 13-in-1 is the best docking station for most Windows laptops with two monitors. It has two HDMI ports, one DisplayPort, up to 100W charging, and a small hub that pops out for travel. For a permanent office desk, the Dell Pro Dock WD25 is stronger. Mac users should check display support first."
+video:
+  id: "BvL0dNcbw3k"
+  title: "5 Best Docking Stations for Dual Monitors (Windows and Mac)"
+  description: "Five docking stations that can run two monitors, who each one suits, and what to check on a Windows laptop or a Mac before you order."
+  date: 2026-12-28
+  duration: "PT2M5S"
 takeaways:
   - "Your laptop's USB-C port must support video output. A charging-only port will not run any monitor through these docks."
   - "Many docks run two screens on Windows but show the same picture on both screens with a Mac."

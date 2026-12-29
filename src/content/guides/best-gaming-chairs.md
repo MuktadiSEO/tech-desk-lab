@@ -138,6 +138,8 @@ A pull-out footrest is good for films and controller games. It does very little 
 
 If you spend most of the day in calls and spreadsheets, compare these with an ergonomic office chair before you decide. Our [ergonomic chair buying guide](/guides/ergonomic-chair-buying-guide) covers the adjustments that matter, and our [office chairs under $200](/guides/best-office-chair-under-200) list has cheaper options with adjustable lumbar support. Larger frames have their own list too: [big and tall office chairs](/guides/best-big-and-tall-office-chair).
 
+Want to put your feet up between tasks? Compare [office chairs with a footrest](/guides/best-office-chair-with-footrest).
+
 ## Set it up in five minutes
 
 1. Raise or lower the seat until your feet are flat and your thighs are level.

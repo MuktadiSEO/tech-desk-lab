@@ -80,6 +80,8 @@ A **hub** is a small adapter that plugs into one USB-C port and adds a few ports
 
 Running two screens? Compare [docking stations for dual monitors](/guides/best-docking-station-for-dual-monitors).
 
+Using a Mac? See our [USB-C hubs for MacBook Pro](/guides/best-usb-c-hub-for-macbook-pro).
+
 ## Check your laptop first
 
 Not every USB-C port can do everything. Look in your laptop's specifications for:
