@@ -123,6 +123,8 @@ Only need a few inches? A [monitor riser](/guides/best-monitor-riser) is the sim
 
 Use soft, indirect light and avoid a bright window behind or directly in front of the screen. Take short breaks to stand, stretch and look into the distance. The 20-20-20 rule is a simple reminder.
 
+Short on desk space? A [monitor light bar](/guides/best-monitor-light-bar) lights the desk without shining on the screen.
+
 ## Change position often
 
 No single posture is perfect for hours. Alternate between sitting, standing and moving. Small changes every half hour are better than one big correction.

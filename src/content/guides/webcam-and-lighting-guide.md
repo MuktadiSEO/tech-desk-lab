@@ -93,6 +93,8 @@ If your built-in camera looks grainy even in good light, an external webcam can 
 - Check that it works with your operating system and meeting apps without special drivers.
 - A physical privacy shutter is a nice-to-have.
 
+Ready to compare models? See our [webcams for Zoom meetings](/guides/best-webcam-for-zoom).
+
 ## Sound often matters more than picture
 
 People forgive an average picture but not hard-to-understand sound. A headset with a boom microphone puts the microphone close to your mouth and reduces echo and room noise. Test your audio in the app you actually use for meetings.

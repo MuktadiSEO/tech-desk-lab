@@ -10,6 +10,12 @@ cover: ../../assets/picks/pad-1.jpg
 coverAlt: "Slim walking pad on the floor beneath a raised standing desk"
 featured: false
 answer: "The MERACH W50 is the best walking pad for most standing desks. It has a wide 16.5 by 41.3 inch belt, a motorized incline up to 12% and a listed 400 lb limit. For a lower budget, the UREVO Smart Walking Pad is slim and simple. If you also want to jog, choose a model with a handlebar, such as the TOPUTURE."
+video:
+  id: "np6pjUJ02OQ"
+  title: "5 Best Walking Pads for a Standing Desk: Check Your Desk Height First"
+  description: "Five walking pads for a standing desk compared, plus a quick desk-height check to do before you buy."
+  date: 2026-12-29
+  duration: "PT1M49S"
 takeaways:
   - "For desk work you only need 1 to 2 mph. Belt size, noise and height off the floor matter more than top speed."
   - "Add the pad's height to your standing elbow height. Your desk must rise that much higher."
