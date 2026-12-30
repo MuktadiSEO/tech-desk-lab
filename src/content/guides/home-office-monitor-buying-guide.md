@@ -10,6 +10,12 @@ cover: ../../assets/images/guide-monitors.jpg
 coverAlt: "Monitor showing code on an oak desk with a mechanical keyboard"
 featured: true
 answer: "For most home offices, a 27-inch IPS monitor with 1440p resolution is the best balance of sharp text, space and price. Choose 24 inches with 1080p for a small desk or budget, and 4K if you work with fine text or images. A height-adjustable stand matters more than refresh rate for work."
+video:
+  id: "6QIO8WGiALE"
+  title: "Which Monitor Fits Your Desk? 5 Home Office Monitors Compared"
+  description: "Five home office monitors compared in 32 seconds: one for most desks, small desks, sharp text, less money and travel."
+  date: 2026-12-30
+  duration: "PT32S"
 takeaways:
   - "For most desks, a 27-inch 1440p screen is the best balance of sharpness and workspace."
   - "Check ports before price. USB-C only helps if it carries video and enough charging power for your laptop."
