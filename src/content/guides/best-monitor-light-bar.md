@@ -10,6 +10,12 @@ cover: ../../assets/picks/lightbar-1.jpg
 coverAlt: "Light bar on top of a monitor lighting a desk and keyboard"
 featured: false
 answer: "The BenQ ScreenBar Pro is the best monitor light bar for most people who can spend more. It fits flat and curved screens from about 0.2 to 2.5 inches thick and turns on when you sit down. For much less, the Quntis Computer Monitor Lamp does the main job well. Measure your screen's top edge before you order either."
+video:
+  id: "jdKlfJR5IcU"
+  title: "Monitor Light Bar? Check These 3 Things First (5 Compared)"
+  description: "Three checks before you buy a monitor light bar: the thickness of the top edge, a curved screen and where the webcam goes."
+  date: 2026-12-31
+  duration: "PT24S"
 takeaways:
   - "Fit comes first. Measure the thickness of the top edge and check whether the screen is curved."
   - "The light should fall on the desk, not the screen. Look for asymmetric light."
