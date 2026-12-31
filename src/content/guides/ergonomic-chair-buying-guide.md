@@ -98,6 +98,8 @@ Headrests are optional. They are useful if you recline while you read or think, 
 
 A footrest is useful for breaks, not for typing. See our [chairs with a footrest](/guides/best-office-chair-with-footrest).
 
+If your back hurts at your desk, start with our guide to [office chairs for back pain](/guides/best-office-chair-for-back-pain).
+
 ## Mesh, foam or leather
 
 Mesh feels cooler and is lighter. Padded foam can feel softer and warmer. Leather and imitation leather look smart but can be hot and may wear faster. There is no single winner. Pick what feels good over a full day, and check how the material is attached and whether it can be replaced.

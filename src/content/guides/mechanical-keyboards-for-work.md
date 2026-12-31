@@ -107,6 +107,8 @@ PBT keycaps usually resist shine and wear better than ABS. A solid case and a st
 
 Position the keyboard so your shoulders stay relaxed and your wrists stay close to straight. A higher keyboard is not automatically better, and tall wrist rests can force your wrists upward if used while typing. Adjust the desk or chair height rather than reaching up, and take regular breaks. For persistent pain, see a qualified health professional.
 
+Want a different shape? Compare [ergonomic keyboards](/guides/best-ergonomic-keyboard) from a gentle curve to a full split.
+
 ## The bottom line
 
 Pick the smallest layout you can comfortably work with, choose switches that suit your noise limits, and make sure the connection and operating-system support fit your setup.

@@ -105,6 +105,8 @@ Work in this order. Each step affects the next.
 
 Set the chair so your feet rest flat and your thighs are roughly parallel to the floor. Then bring the desk or armrests to a height where your shoulders can relax and your forearms are roughly level. If the desk is too high and cannot be changed, raise the chair and use a footrest. If you can adjust the desk, a [sit-stand desk](/guides/standing-desk-buying-guide) helps.
 
+Does your back still ache? See what to look for in an [office chair for back pain](/guides/best-office-chair-for-back-pain).
+
 ## Keyboard and mouse
 
 Keep both close enough that your elbows stay near your sides. Reaching forward or sideways puts strain on shoulders and wrists. A smaller keyboard leaves more room for the mouse. Our [keyboard guide](/guides/mechanical-keyboards-for-work) explains layouts.
