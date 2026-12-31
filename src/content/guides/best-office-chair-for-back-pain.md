@@ -10,6 +10,12 @@ cover: ../../assets/picks/chair-1.jpg
 coverAlt: "Black mesh office chair with a headrest and lumbar support in a home office"
 featured: false
 answer: "No chair can cure back pain, but one that fits can make sitting more comfortable. The SIHOO M57 is the best starting point for most people because its lumbar support moves up and down as well as in and out. Before you spend that much, try a lumbar cushion on your current chair. See a doctor if pain lasts or travels down a leg."
+video:
+  id: "rGsMjpT09Mk"
+  title: "Best Office Chair for Back Pain? 3 Checks and 5 Picks Compared"
+  description: "Lumbar support, seat height and seat depth explained, then five picks and who each one suits."
+  date: 2027-01-01
+  duration: "PT70S"
 takeaways:
   - "Adjustable lumbar support matters most. It should sit in the curve of your lower back, around belt height."
   - "Seat height and depth come next. If your feet dangle or the seat presses behind your knees, you will slouch."
