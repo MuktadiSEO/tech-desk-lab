@@ -30,6 +30,7 @@ L={
 'desk-cable-management':[('home-office-setup','Tame the cables',"Want the whole job done in an hour? Follow our six steps for [desk cable management](/guides/desk-cable-management)."),('standing-desk-buying-guide','Use it well',"Cables need slack when the desk moves. See how to [hide the cables on a standing desk](/guides/desk-cable-management).")],
 'how-to-adjust-an-office-chair':[('ergonomic-chair-buying-guide','Adjustments that actually help',"Already have a chair? Set it up in order with our steps to [adjust an office chair](/guides/how-to-adjust-an-office-chair)."),('ergonomic-desk-setup-guide','Chair and desk',"Not sure what each lever does? See [how to adjust an office chair](/guides/how-to-adjust-an-office-chair).")],
 'how-to-clean-a-mechanical-keyboard':[('mechanical-keyboards-for-work','Build quality details',"Crumbs under the keys? See how to [clean a mechanical keyboard](/guides/how-to-clean-a-mechanical-keyboard) without damaging it.")],
+'hdmi-vs-displayport-vs-usb-c':[('home-office-monitor-buying-guide','Ports and connections',"Not sure which cable to use? See [HDMI, DisplayPort and USB-C compared](/guides/hdmi-vs-displayport-vs-usb-c)."),('usb-c-hub-and-dock-guide','Check your laptop first',"Choosing between ports? Our guide to [HDMI vs DisplayPort vs USB-C](/guides/hdmi-vs-displayport-vs-usb-c) shows what each version can do.")],
 }
 def add(root,slug):
     for f,h,s in L.get(slug,[]):
