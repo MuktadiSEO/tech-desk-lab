@@ -5,7 +5,7 @@ description: "How to choose a sit-stand desk: height range, motors, top size, st
 category: chairs-and-desks
 kind: Buying guide
 published: 2026-12-08
-updated: 2026-12-23
+updated: 2027-01-02
 cover: ../../assets/images/workspace.jpg
 coverAlt: "Sunlit home office with an oak desk, monitor, laptop stand and ergonomic chair"
 featured: false
@@ -69,6 +69,12 @@ faqs:
     a: "At least 70 cm (28 in) for a laptop and one monitor, and 75 to 80 cm (30 to 31 in) is more comfortable because it lets the screen sit further back."
   - q: "Are standing desks hard to assemble?"
     a: "Frames and tops are heavy, so plan for two people and check that the desk comes with clear instructions and all fixings."
+  - q: "Is a dual-motor standing desk worth it?"
+    a: "For a wide top, two monitors or several height changes a day, yes. It lifts more evenly and is usually quieter. For a laptop and one screen, a good single-motor desk is enough."
+  - q: "Do standing desks wobble?"
+    a: "All of them move a little at full height. Wide feet, a crossbar and a deeper top help. Push the desk against a wall with a small gap, and use a monitor arm only if the desk feels steady without it."
+  - q: "Can I put my own top on a standing desk frame?"
+    a: "Yes, if the frame is sold for it. Check the smallest and largest top it accepts, and use wood at least about an inch thick so the screws hold."
 related:
   - ergonomic-chair-buying-guide
   - ergonomic-desk-setup-guide
@@ -76,15 +82,28 @@ related:
 ---
 
 
-Need storage too? See our [standing desks with drawers](/guides/best-standing-desk-with-drawers).
-
 ## Start with your height range
 
 Measure your elbow height from the floor when you sit with your feet flat, and again when you stand with your arms relaxed. Your desk surface should reach about that height in each position, so your elbows rest near a right angle while you type. Then compare those two numbers with the desk's listed minimum and maximum height. Do not rely on the headline "range" alone: check the **lowest** height too, because some desks do not go low enough for shorter users.
 
+As a rough guide, typing height is about 38 percent of your body height when you sit and 63 percent when you stand:
+
+| Your height | Sitting | Standing | Look for a desk that goes |
+| --- | --- | --- | --- |
+| 5'0" (152 cm) | 23 in | 38 in | As low as you can find. Plan for a footrest |
+| 5'4" (163 cm) | 24.5 in | 40.5 in | Down to about 24 or 25 in |
+| 5'8" (173 cm) | 26 in | 43 in | 26 in or lower, up to 44 in |
+| 6'0" (183 cm) | 27.5 in | 45.5 in | Up to at least 46 in |
+| 6'4" (193 cm) | 29 in | 48 in | Up to at least 49 in |
+
+Many electric desks start at 28 or 29 inches. That is too high for typing if you are under about 6 feet, unless you raise the chair and support your feet.
+
+
 ## Desk top size and depth
 
 Width depends on your equipment: about 120 cm suits a laptop and one screen, while 140 to 160 cm gives room for two screens. Depth matters for your eyes. Aim for at least 70 cm, and 75 to 80 cm if you can, so your screen sits at a comfortable distance. Check the desk's thickness and material too. A thicker top feels more solid, while thin tops can bounce.
+
+Need storage too? See our [standing desks with drawers](/guides/best-standing-desk-with-drawers).
 
 Have an empty corner? Compare [L-shaped standing desks](/guides/best-l-shaped-standing-desk).
 
@@ -97,6 +116,21 @@ Have an empty corner? Compare [L-shaped standing desks](/guides/best-l-shaped-st
 ## Stability and weight capacity
 
 Add up the weight of your monitors, computer and accessories, and compare it with the desk's weight capacity. Then look at stability at standing height. Two-stage legs are often a little more stable, while three-stage legs usually give a wider height range. Frames with a cross-brace tend to wobble less. Check customer feedback for comments about wobble at full height.
+
+### Add up your load
+
+These are typical weights. Check the specification page of your own gear.
+
+| Item | Typical weight |
+| --- | --- |
+| 27-inch monitor with stand | 12 to 18 lb (5 to 8 kg) |
+| 34-inch ultrawide with stand | 18 to 25 lb (8 to 11 kg) |
+| Laptop, dock, keyboard and mouse | 6 to 10 lb (3 to 5 kg) |
+| Desktop computer | 20 to 35 lb (9 to 16 kg) |
+| Arms and elbows leaning on the edge | Allow 30 lb (14 kg) |
+
+Most people end up under 100 pounds, so nearly any electric desk can lift it. What differs is how steady it stays. Keep heavy things over the legs, not at the front edge.
+
 
 ## Features worth paying for
 
@@ -111,6 +145,15 @@ Happy with the desk you have? A [standing desk converter](/guides/best-standing-
 ## Warranty and returns
 
 Check warranty length for the frame, motors and electronics separately, and ask how replacement parts are handled. A clear return policy matters because desks are large and heavy to send back.
+
+## When the desk arrives
+
+1. Check every box for damage before you start, and take photos if you find any.
+2. Build it upside down on a blanket, with two people.
+3. Turn it over together. Do not lift it by the top alone.
+4. Level the feet, then run it all the way up and down once with nothing on it. Many desks need this reset first.
+5. Tighten all the screws again after a week.
+
 
 ## Use it well
 

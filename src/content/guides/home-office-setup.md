@@ -5,7 +5,7 @@ description: "A step-by-step approach to a comfortable home office: where to put
 category: setup-guides
 kind: Setup guide
 published: 2026-10-12
-updated: 2026-12-09
+updated: 2027-01-02
 cover: ../../assets/images/guide-setup.jpg
 coverAlt: "White standing desk with a monitor arm in a bright home office"
 featured: false
@@ -78,6 +78,10 @@ faqs:
     a: "For a laptop and one monitor, a surface about 120 cm (47 in) wide and 70 cm (28 in) deep is a practical minimum. A deeper desk gives you a better viewing distance."
   - q: "Do I need a separate room?"
     a: "No. A quiet corner with a stable desk, a fitting chair and decent light is enough. A room helps with noise and separation from home life."
+  - q: "How do I set up a home office in a small bedroom?"
+    a: "Use a desk about 40 inches (100 cm) wide, put the screen on an arm and store the rest in one box. Place the desk so you do not face the bed, and pack work away at the end of the day."
+  - q: "What is the cheapest way to make a home office more comfortable?"
+    a: "Raise your laptop on books, plug in any spare keyboard and mouse, and put a cushion behind your lower back. Then move the desk so the window is at your side. That costs little or nothing."
 related:
   - ergonomic-desk-setup-guide
   - standing-desk-buying-guide
@@ -98,6 +102,26 @@ Spend on what your body touches most, in roughly this order:
 4. **Lighting:** to cut glare and eye strain.
 5. **Extras:** a laptop stand, dock, webcam or desk accessories.
 
+### What you need, by how often you work at home
+
+| You work at home | Start with | Can wait |
+| --- | --- | --- |
+| One day a week | Laptop stand, keyboard and mouse, a cushion for your chair | New desk, second screen |
+| Two or three days | A proper chair, one monitor, a desk lamp | Dock, webcam, standing desk |
+| Every day | Chair, monitor at the right height, good light, wired internet or strong Wi-Fi | Anything you have not missed for a month |
+
+## Fit it into the room you have
+
+| Your space | What works |
+| --- | --- |
+| Corner of a living room | A compact desk, a screen on an arm and a box to hide the keyboard after work |
+| Bedroom | Desk beside the window, not facing the bed. Turn the screen off at the plug in the evening |
+| Spare room | Put the desk side-on to the window and leave about 3 feet (90 cm) behind it for the chair |
+| Kitchen table | Laptop stand, folding keyboard and one bag or box that holds everything |
+
+Tape the outline of the desk on the floor before you order. Sit on a chair inside it, push back and stand up. If you hit something, choose a smaller desk.
+
+
 ## Place your screen thoughtfully
 
 Put your main screen directly in front of you, about an arm's length away, with the top of the screen near eye level. If you use a laptop, a stand works best together with an external keyboard and mouse. Our [laptop stand guide](/guides/laptop-stand-buying-guide) explains why.
@@ -109,6 +133,17 @@ Place your screen at an angle to windows so daylight does not glare on it. Add a
 ## Tame the cables
 
 Route cables so they do not pull on devices or cross walking areas. Under-desk trays, velcro ties and a power strip fixed to the desk or wall make the biggest difference for the least money. A single dock can cut a laptop's cable count to one.
+
+## Set it up in one afternoon
+
+1. Place the desk near the sockets and side-on to the window.
+2. Set the chair height first, then pull in and check that your elbows are level with the desk.
+3. Put the screen an arm's length away with its top near eye level.
+4. Place the keyboard straight in front of you and the mouse right beside it.
+5. Turn on the lamp and look for reflections on the screen.
+6. Make a test call and look at the picture behind you.
+7. Tie up the cables last, when nothing will move any more.
+
 
 ## Make it easy to maintain
 
