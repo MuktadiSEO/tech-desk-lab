@@ -5,7 +5,7 @@ description: "Fit beats buzzwords. Learn which chair adjustments matter, how to 
 category: chairs-and-desks
 kind: Buying guide
 published: 2026-10-12
-updated: 2026-12-09
+updated: 2027-01-02
 cover: ../../assets/images/guide-chairs.jpg
 coverAlt: "Black mesh ergonomic office chair at a light wooden desk"
 featured: true
@@ -69,6 +69,12 @@ faqs:
     a: "Neither is universally better. Mesh often feels cooler and can be firm and supportive; padded seats can feel softer. Choose the one you find comfortable and check how well it is made."
   - q: "How long should a chair warranty be?"
     a: "It varies widely. Look for clear terms covering the frame, gas lift and mechanisms separately, and for how replacement parts are handled."
+  - q: "How much should I spend on an office chair?"
+    a: "Spend by hours. For an hour or two a day, a basic chair that fits is fine. For full-time work, put most of your setup budget here, and look at refurbished commercial chairs, which often give more adjustment for the money."
+  - q: "How long does an office chair last?"
+    a: "A basic chair used all day often sags or loosens within a few years. Commercial-grade chairs are built for much longer. Signs that it is time: the seat sinks by itself, the foam is flat, or the back no longer holds."
+  - q: "Are gaming chairs good for office work?"
+    a: "Some are, but many use a bucket seat and a loose pillow instead of real lumbar adjustment. Judge them by the same four measurements as any other chair."
 related:
   - ergonomic-desk-setup-guide
   - standing-desk-buying-guide
@@ -85,6 +91,20 @@ related:
 
 Shopping for a specific fit? See our picks for [shorter people](/guides/best-office-chair-for-short-person), [big and tall users](/guides/best-big-and-tall-office-chair) and [budgets under $200](/guides/best-office-chair-under-200).
 
+### Measure yourself in two minutes
+
+Sit on a hard chair with your shoes on and use a tape measure.
+
+| Measure | From | To | Use it to check |
+| --- | --- | --- | --- |
+| Lower leg | Floor | Back of the knee | Seat height range |
+| Upper leg | Back of the hips | Back of the knee | Seat depth. Subtract 2 inches (5 cm) |
+| Hips | Widest point | Widest point | Seat width. Add 1 to 2 inches (3 to 5 cm) |
+| Elbow | Seat | Bottom of a bent elbow | Armrest height |
+
+Write the four numbers on your phone and compare them with the size drawing on the product page. If a listing has no size drawing, treat that as a warning sign.
+
+
 ## Adjustments that actually help
 
 You do not need every lever, but these make a real difference:
@@ -100,6 +120,18 @@ A footrest is useful for breaks, not for typing. See our [chairs with a footrest
 
 If your back hurts at your desk, start with our guide to [office chairs for back pain](/guides/best-office-chair-for-back-pain).
 
+### What to pay for, and what to skip
+
+| Feature | Worth it? |
+| --- | --- |
+| Seat height and lumbar adjustment | Always |
+| Seat depth slider | Yes, if you are under 5'4" or over 6'0", or you share the chair |
+| Armrests that move up, down and inward | Yes, if you type for hours |
+| Tilt tension knob | Yes. Without it the back feels too loose or too stiff |
+| Headrest | Only if you often lean back |
+| Massage, heat or lights | No. Put the money into the mechanism |
+
+
 ## Mesh, foam or leather
 
 Mesh feels cooler and is lighter. Padded foam can feel softer and warmer. Leather and imitation leather look smart but can be hot and may wear faster. There is no single winner. Pick what feels good over a full day, and check how the material is attached and whether it can be replaced.
@@ -113,6 +145,17 @@ A five-point base is standard for stability. Casters matter more than people exp
 Look for a clear warranty on the frame, gas lift and mechanisms, and for how replacement parts are supplied. Commercial-grade chairs are often tested to standards such as BIFMA or EN 1335, which is a useful signal of build quality, though it does not tell you whether it will fit you.
 
 Because comfort is personal, a generous return window is worth more than most features. If you can try the chair in a shop first, do.
+
+### Test it before the return period ends
+
+1. Work a full day in it, not just ten minutes.
+2. Slide right back. Can you still fit two or three fingers behind your knee?
+3. Pull in to the desk. Do the armrests hit the edge?
+4. Lean back. The chair should move with you and not throw you backward.
+5. Check it again after a week. If your legs go numb or you keep sitting forward, send it back.
+
+Keep the box and the bag of screws until you are sure.
+
 
 ## Build movement into your day
 
