@@ -3,3 +3,4 @@
 - Dates moved in the sheet: headset + keyboard/mouse combo 10 Jan, desk mat + chair under 300 11 Jan, budget webcam + budget monitor 12 Jan, budget office chair 13 Jan. Research them on 9 Jan, one search at a time.
 - 3 Jan 10:07 run = best-desk-for-small-spaces + home-office-accessories (NOT the headset guide).
 - 4-9 Jan runs: no new product data. Write guides that use products already verified in the repo, or informational guides (Helium 10 list: h10.pkl), no duplicate searches. One good guide a day is fine.
+- 1 Jan 22:30: added and test-built how-to-connect-two-monitors-to-a-laptop (publish 4 Jan) and standing-desk-height (publish 5 Jan). In the sheet, rows 37-38. 6-9 Jan still empty: ideas = "what size monitor for a desk" (size by depth), "how to clean a mechanical keyboard", "how to adjust an office chair", "vertical mouse vs trackball". Check first that no existing guide covers the search.
