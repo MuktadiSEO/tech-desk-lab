@@ -118,6 +118,8 @@ USB-C can simplify a laptop setup because one cable can carry video, data and po
 
 If you use more than one computer, look for a built-in USB hub or a KVM-style switch so your keyboard and mouse follow the screen.
 
+On a Mac? See the best [monitors for MacBook Pro](/guides/best-monitor-for-macbook-pro).
+
 ## Stand, adjustment and mounting
 
 You will look at this screen for hours, so adjustment matters. Look for height adjustment, tilt and a stable base. If the stand is basic, check for a VESA mounting pattern (commonly 100 × 100 mm), which lets you add a monitor arm. An arm frees desk space and makes it easy to set the screen at the right height and distance.

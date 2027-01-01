@@ -134,3 +134,5 @@ Our [ergonomic desk setup guide](/guides/ergonomic-desk-setup-guide) covers the 
 ## When to spend more
 
 Consider a higher budget, or a chair from our [big and tall office chairs](/guides/best-big-and-tall-office-chair) list, if you are larger or taller than average. The same goes if you have ongoing back pain, or if you work at your desk for most of the day, every day. A chair is no substitute for medical advice, so talk to a doctor or physiotherapist about persistent pain.
+
+Sitting all day? Compare [office chairs for long hours](/guides/best-office-chair-for-long-hours).

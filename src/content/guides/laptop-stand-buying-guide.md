@@ -102,6 +102,8 @@ Plan for an external keyboard and mouse, and think about cables. A dock or hub c
 
 If you work away from your desk, a [portable monitor](/guides/best-portable-monitor-for-laptop) adds a second screen that fits in a laptop bag.
 
+MacBook users can also compare [monitors for MacBook Pro](/guides/best-monitor-for-macbook-pro).
+
 ## The bottom line
 
 Pick a stable stand that fits your laptop, set the screen height first, then add a keyboard and mouse that let your arms stay relaxed.
