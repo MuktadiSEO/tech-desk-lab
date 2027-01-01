@@ -24,6 +24,7 @@ L={
 'best-ergonomic-mouse':[('ergonomic-desk-setup-guide','Keyboard and mouse',"Not sure which shape you need? Compare vertical, trackball and curved models in our [ergonomic mouse guide](/guides/best-ergonomic-mouse)."),('best-vertical-mouse','When a vertical mouse is not the answer',"Short of desk space? A trackball may suit you better. See our [ergonomic mouse picks by shape](/guides/best-ergonomic-mouse).")],
 'best-keyboard-for-typing':[('mechanical-keyboards-for-work','Switch feel and sound',"Type all day and want something quiet? See our [keyboards for typing](/guides/best-keyboard-for-typing), including slim scissor boards.")],
 'best-desk-for-small-spaces':[('home-office-setup','Decide what to buy first',"Working in a bedroom or studio? Start with a [desk for small spaces](/guides/best-desk-for-small-spaces)."),('standing-desk-buying-guide','Desk top size and depth',"Short on room? Compare [compact desks for small spaces](/guides/best-desk-for-small-spaces).")],
+'home-office-accessories':[('home-office-setup','Tame the cables',"Desk and chair sorted? See which [home office accessories](/guides/home-office-accessories) are worth adding, and which to skip."),('ergonomic-desk-setup-guide','The checklist',"Something on the list still off? Match it to a fix in our guide to [home office accessories](/guides/home-office-accessories).")],
 }
 def add(root,slug):
     for f,h,s in L.get(slug,[]):
