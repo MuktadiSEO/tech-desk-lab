@@ -5,7 +5,7 @@ description: "A practical checklist for chair height, desk height, monitor dista
 category: setup-guides
 kind: Setup guide
 published: 2026-12-08
-updated: 2026-12-09
+updated: 2027-01-02
 cover: ../../assets/images/keyboard.jpg
 coverAlt: "Compact mechanical keyboard on a wooden home office desk"
 featured: true
@@ -69,6 +69,10 @@ faqs:
     a: "The top of the screen should be at or slightly below eye level, so you look straight ahead or a little downward. Tilt the screen back slightly if you need to."
   - q: "What is the 20-20-20 rule?"
     a: "Every 20 minutes, look at something about 20 feet (6 metres) away for at least 20 seconds. It is a simple way to rest your eyes during screen work."
+  - q: "What is the correct desk height for my height?"
+    a: "As a rough guide, sitting desk height is about 38 percent of your body height. That is about 26 inches for someone 5'8 tall. The better test is that your elbows are level with the keyboard and your shoulders stay relaxed."
+  - q: "How do I set up two monitors ergonomically?"
+    a: "If you use one most, put it straight ahead and angle the second beside it. If you use both equally, let them meet in the middle in a shallow V. Keep the tops level and both about an arm's length away."
 related:
   - ergonomic-chair-buying-guide
   - standing-desk-buying-guide
@@ -101,6 +105,21 @@ Work in this order. Each step affects the next.
 | Screen height | Top of the screen at or just below eye level |
 | Screen position | Directly in front of you, not off to one side |
 
+## Your numbers by height
+
+These are starting points for an average build, with shoes on. Adjust until it feels right.
+
+| Your height | Seat height | Keyboard height, sitting | Keyboard height, standing |
+| --- | --- | --- | --- |
+| 5'0" (152 cm) | 15 to 16 in | 23 in | 38 in |
+| 5'4" (163 cm) | 16 to 17 in | 24.5 in | 40.5 in |
+| 5'8" (173 cm) | 17 to 18 in | 26 in | 43 in |
+| 6'0" (183 cm) | 18 to 19 in | 27.5 in | 45.5 in |
+| 6'4" (193 cm) | 19 to 20 in | 29 in | 48 in |
+
+A normal fixed desk is about 29 inches high, which suits someone around 6'4". Most people need a higher seat with a footrest, a keyboard tray or an adjustable desk.
+
+
 ## Chair and desk
 
 Set the chair so your feet rest flat and your thighs are roughly parallel to the floor. Then bring the desk or armrests to a height where your shoulders can relax and your forearms are roughly level. If the desk is too high and cannot be changed, raise the chair and use a footrest. If you can adjust the desk, a [sit-stand desk](/guides/standing-desk-buying-guide) helps.
@@ -120,6 +139,28 @@ Place the screen directly in front of you. If you wear bifocals or varifocals, y
 A [monitor arm](/guides/best-monitor-arm) makes this easier when the stand only tilts.
 
 Only need a few inches? A [monitor riser](/guides/best-monitor-riser) is the simplest fix.
+
+## What your body is telling you
+
+| What you notice | Check this first |
+| --- | --- |
+| Neck is stiff by lunch | Screen too low or off to one side |
+| Shoulders creep up | Desk or armrests too high |
+| Wrists bend up | Keyboard feet are up, or the desk is too high |
+| Lower back aches | You sit forward, away from the backrest |
+| Pressure behind the knees | Seat too deep or too high |
+| Eyes feel tired | Glare, small text or a screen that is too close |
+
+Fix one thing, work with it for two days, then move to the next. If pain stays or you feel numbness or tingling, see a health professional.
+
+## The five-minute check
+
+1. Sit back and close your eyes. Let your arms hang.
+2. Bend your elbows and put your hands where they want to go. That is your keyboard height.
+3. Open your eyes. You should be looking at the top third of the screen.
+4. Stretch one arm out. Your fingertips should almost touch the screen.
+5. Ask someone to take a photo from the side. Slumping is easier to see than to feel.
+
 
 ## Light and breaks
 

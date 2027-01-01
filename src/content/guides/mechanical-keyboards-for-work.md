@@ -5,7 +5,7 @@ description: "How to pick a mechanical keyboard for office work: layout sizes, s
 category: keyboards-and-mice
 kind: Buying guide
 published: 2026-10-12
-updated: 2026-12-09
+updated: 2027-01-02
 cover: ../../assets/images/guide-keyboards.jpg
 coverAlt: "Compact mechanical keyboard and wireless mouse on a felt desk mat"
 featured: true
@@ -69,6 +69,10 @@ faqs:
     a: "Not for work. Hot-swap sockets let you change switches without soldering, which is a nice hobby feature but not essential."
   - q: "Will a mechanical keyboard improve my typing speed?"
     a: "Not by itself. Comfort and consistent feel can make long sessions more pleasant, but speed comes mainly from practice."
+  - q: "Is a mechanical keyboard worth it for office work?"
+    a: "If you type for several hours a day and like a clear key feel, yes. They also last long and are easier to repair. If you type little or need near silence, a good low-profile membrane keyboard is fine."
+  - q: "Which switch is quietest?"
+    a: "Switches sold as silent, in linear or tactile form, have small dampers that soften the top and bottom of each press. They are the safest choice for a shared room."
 related:
   - ergonomic-desk-setup-guide
   - home-office-setup
@@ -85,6 +89,17 @@ The layout decides how much desk space you use and how far your mouse hand has t
 
 If you use shortcuts or navigation keys heavily, test how a smaller layout feels before committing.
 
+| Layout | Typical width | Number pad | Arrow keys | Good for |
+| --- | --- | --- | --- | --- |
+| Full-size | About 17 to 18 in | Yes | Yes | Accounts, spreadsheets, data entry |
+| Tenkeyless | About 14 in | No | Yes | Most office work |
+| 75% | About 12 to 13 in | No | Yes | Small desks, without giving up arrows |
+| 65% | About 12 in | No | Usually | Writing and travel between desks |
+| 60% | About 11.5 in | No | On a second layer | People happy to learn shortcuts |
+
+Not sure you need the number pad? Put a sheet of paper over it for two days. If you never lift the paper, go smaller. You can also add a separate USB number pad later and place it on the left.
+
+
 ## Switch feel and sound
 
 Switches decide how a keyboard feels and sounds. There are three broad types:
@@ -95,6 +110,19 @@ Switches decide how a keyboard feels and sounds. There are three broad types:
 
 Switches are also rated by actuation force, usually somewhere between about 35 and 70 grams-force. Lighter keys need less effort but are easier to press by accident. Sound also depends on the keycaps, case and any internal foam, not only the switch.
 
+### Pick a switch by where you work
+
+| Where you work | Switch to look for |
+| --- | --- |
+| Shared office or open plan | Silent linear or silent tactile |
+| At home, with calls most of the day | Quiet linear or light tactile, in a case with foam |
+| At home, door closed | Whatever you enjoy, clicky included |
+| You hit keys by accident | Tactile, or a heavier spring of about 55 g and up |
+| Your fingers tire | Lighter linear, about 35 to 45 g |
+
+Color names such as red, brown and blue usually mean linear, tactile and clicky, but each maker has its own scale. Read the switch type and the force, not only the color.
+
+
 ## Check everyday compatibility
 
 Confirm that the keyboard works with your operating system, including the right modifier keys for Mac or Windows. Check connection options: wired USB avoids charging, while Bluetooth or a 2.4 GHz receiver reduces cable clutter. If you switch between devices, multi-device pairing is worth having. Programmable or remappable keys are handy but not essential.
@@ -102,6 +130,17 @@ Confirm that the keyboard works with your operating system, including the right 
 ## Build quality details
 
 PBT keycaps usually resist shine and wear better than ABS. A solid case and a stable spacebar make typing feel more consistent. Low-profile mechanical keyboards have shorter keys and can feel more like a laptop keyboard.
+
+## The first week with a new keyboard
+
+1. Set the Mac or Windows mode first. It is often a small switch on the side or a key combination.
+2. Keep the feet folded flat, and raise the back only if your wrists stay straight.
+3. Expect more typos for a few days, mainly on a smaller layout.
+4. Ask someone on a call if they hear the keys. Move the microphone closer to your mouth if they do.
+5. Keep the box until the return period ends.
+
+After a few months, give it a proper clean. Shake out the crumbs, brush between the keys and wipe the caps with a barely damp cloth.
+
 
 ## Keep your wrists relaxed
 
