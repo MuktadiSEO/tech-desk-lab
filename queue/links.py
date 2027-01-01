@@ -29,6 +29,7 @@ L={
 'standing-desk-height':[('standing-desk-buying-guide','Start with your height range',"Want a quick number first? Use our [standing desk height chart](/guides/standing-desk-height)."),('ergonomic-desk-setup-guide','Chair and desk',"See the [desk height chart](/guides/standing-desk-height) for sitting and standing numbers by body height.")],
 'desk-cable-management':[('home-office-setup','Tame the cables',"Want the whole job done in an hour? Follow our six steps for [desk cable management](/guides/desk-cable-management)."),('standing-desk-buying-guide','Use it well',"Cables need slack when the desk moves. See how to [hide the cables on a standing desk](/guides/desk-cable-management).")],
 'how-to-adjust-an-office-chair':[('ergonomic-chair-buying-guide','Adjustments that actually help',"Already have a chair? Set it up in order with our steps to [adjust an office chair](/guides/how-to-adjust-an-office-chair)."),('ergonomic-desk-setup-guide','Chair and desk',"Not sure what each lever does? See [how to adjust an office chair](/guides/how-to-adjust-an-office-chair).")],
+'how-to-clean-a-mechanical-keyboard':[('mechanical-keyboards-for-work','Build quality details',"Crumbs under the keys? See how to [clean a mechanical keyboard](/guides/how-to-clean-a-mechanical-keyboard) without damaging it.")],
 }
 def add(root,slug):
     for f,h,s in L.get(slug,[]):
