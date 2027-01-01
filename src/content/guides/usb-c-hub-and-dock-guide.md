@@ -5,7 +5,7 @@ description: "Learn the difference between a USB-C hub and a dock, which ports m
 category: accessories
 kind: Buying guide
 published: 2026-12-08
-updated: 2026-12-09
+updated: 2027-01-02
 cover: ../../assets/images/guide-usbc-hub.jpg
 coverAlt: "Aluminum laptop stand with an external keyboard and a folding travel stand"
 featured: false
@@ -69,6 +69,12 @@ faqs:
     a: "No. The port needs to support video output (DisplayPort Alt Mode, Thunderbolt or USB4) and, for charging, power delivery. Check your laptop's specifications."
   - q: "Why does my screen look blurry or flicker?"
     a: "Common causes are a cable or port that does not support the resolution and refresh rate, or too many devices sharing the hub's bandwidth. Try a different cable, or connect the display to a dedicated video port."
+  - q: "Is a Thunderbolt dock worth the extra money?"
+    a: "Yes if you run two high-resolution screens or fast external drives, and your laptop has Thunderbolt or USB4. For one screen, a mouse and a keyboard, a plain USB-C dock does the same job for less."
+  - q: "Why does my 4K screen run at only 30 Hz through a hub?"
+    a: "The hub or cable supports 4K only at 30 Hz. Look for 4K at 60 Hz in the listing, and check that your laptop's port supports it too. At 30 Hz the mouse pointer feels slow."
+  - q: "Can I leave my laptop plugged into a dock all the time?"
+    a: "Yes, that is what docks are for. Many laptops have a battery setting that stops charging at about 80 percent, which is worth turning on if yours stays at a desk."
 related:
   - ultrawide-vs-dual-monitors
   - laptop-stand-buying-guide
@@ -82,6 +88,18 @@ Running two screens? Compare [docking stations for dual monitors](/guides/best-d
 
 Using a Mac? See our [USB-C hubs for MacBook Pro](/guides/best-usb-c-hub-for-macbook-pro).
 
+### Choose in one minute
+
+| You need | Buy |
+| --- | --- |
+| One or two old USB devices | A small USB-C to USB-A adapter |
+| A screen, a card reader and a mouse, sometimes | A USB-C hub |
+| One monitor, wired internet and charging, every day | A powered USB-C dock |
+| Two or more monitors, every day | A Thunderbolt or USB4 dock, if your laptop has that port |
+| Two monitors on a laptop that supports only one | A DisplayLink dock or adapter |
+| Nothing but charging and one screen | Maybe nothing. A monitor with USB-C can do both |
+
+
 ## Check your laptop first
 
 Not every USB-C port can do everything. Look in your laptop's specifications for:
@@ -89,6 +107,17 @@ Not every USB-C port can do everything. Look in your laptop's specifications for
 - **Video output:** DisplayPort Alt Mode, Thunderbolt 3/4 or USB4 on that port.
 - **Power delivery:** whether the port charges the laptop, and how many watts it needs.
 - **Display limits:** how many external displays the laptop supports and at what resolution and refresh rate. Some laptops limit this, so check your exact model.
+
+### What the symbol by the port means
+
+| Mark beside the USB-C port | What it usually tells you |
+| --- | --- |
+| A lightning bolt | Thunderbolt: fast data, video and charging |
+| A "D" shaped or "DP" mark | Video output works |
+| A battery or plug | The port can charge the laptop |
+| "SS" with 5, 10 or 20 | Data speed in Gbps. It says nothing about video |
+| No mark at all | Check the manual. Some makers never print symbols |
+
 
 ## Ports that matter
 
@@ -99,6 +128,20 @@ Not every USB-C port can do everything. Look in your laptop's specifications for
 - **SD card slot:** useful if you work with photos.
 
 Skip ports you will never use. They add cost and heat.
+
+### How much charging power do you need?
+
+Look at the small print on your own charger. The number before the W is what your laptop was designed for.
+
+| Your charger says | Choose a dock that gives the laptop |
+| --- | --- |
+| 45W | 45W or more |
+| 65W | 65W or more |
+| 90 to 100W | 90W or more |
+| Above 100W | 100W if you accept slow charging under heavy work, or keep your own charger plugged in |
+
+A higher number does no harm. The laptop takes only what it needs. On small hubs the number on the box is often what goes in, and the laptop gets a little less.
+
 
 ## Bandwidth and heat
 

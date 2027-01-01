@@ -5,7 +5,7 @@ description: "What to look for in a laptop stand: stability, adjustable height, 
 category: accessories
 kind: Buying guide
 published: 2026-10-12
-updated: 2026-12-09
+updated: 2027-01-02
 cover: ../../assets/images/guide-laptop-stands.jpg
 coverAlt: "Aluminum laptop stand with an external keyboard and a folding travel stand"
 featured: false
@@ -69,6 +69,12 @@ faqs:
     a: "An open, ventilated stand can improve airflow around the laptop, but the effect varies by design. Do not block the vents, and do not expect a stand to fix a laptop that overheats for other reasons."
   - q: "Will my laptop fit?"
     a: "Check the stand's supported screen sizes and weight rating against your laptop's specifications."
+  - q: "How high should a laptop stand be?"
+    a: "High enough to bring the top of the screen close to eye level while you sit upright. Measure it with a stack of books first. Then compare that number with the highest setting in the listing."
+  - q: "Can I type on the laptop while it is on the stand?"
+    a: "For a quick reply, yes. For longer work your wrists bend and your shoulders rise, so use a separate keyboard and mouse."
+  - q: "Is a laptop stand or an external monitor better?"
+    a: "For full working days, a monitor at the right height gives you larger text and more room. A stand costs far less and is easy to move. Many people use both, with the laptop as a second screen."
 related:
   - ergonomic-desk-setup-guide
   - usb-c-hub-and-dock-guide
@@ -77,6 +83,23 @@ related:
 ## Why use a laptop stand?
 
 A laptop screen sits low, which tends to pull your head and neck forward. A stand raises the screen toward eye level. The catch is that it raises the keyboard as well, so a stand only works properly when you also use an external keyboard and mouse.
+
+## Find your height with books
+
+Do this before you buy, so you know whether a fixed stand is enough.
+
+1. Sit as you normally work and look straight ahead.
+2. Stack books under the laptop until the top of the screen is close to eye level.
+3. Measure the stack.
+4. Put a separate keyboard in front and type for ten minutes.
+
+| Your stack | What suits you |
+| --- | --- |
+| Up to about 6 in (15 cm) | A fixed riser or a folding stand |
+| 6 to 10 in (15 to 25 cm) | An adjustable stand. Compare its highest setting with your number |
+| More than 10 in (25 cm) | A telescopic stand, or a separate monitor |
+| You like it lower | That is fine, above all with bifocal or progressive lenses |
+
 
 ## Stability comes first
 
@@ -87,6 +110,11 @@ Check the stand's supported laptop size and weight rating. Look for a wide base,
 An adjustable stand lets you set the screen where you need it, which suits shared desks and different chairs. A fixed-height stand is simpler but only works if the height happens to suit you. Aim for the top of the screen to sit near eye level, at about an arm's length.
 
 Raising a separate screen instead? See our [monitor risers](/guides/best-monitor-riser).
+
+### The bounce test
+
+Open the laptop on the stand and type a full sentence on your separate keyboard. Then tap the corner of the screen once. A good stand settles at once. If the screen keeps shaking, lower the stand, tighten the hinges or send it back.
+
 
 ## Ventilation and materials
 
