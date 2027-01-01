@@ -5,7 +5,7 @@ description: "Resolution, screen size, panel type and ports explained in plain l
 category: monitors
 kind: Buying guide
 published: 2026-10-12
-updated: 2026-12-09
+updated: 2027-01-02
 cover: ../../assets/images/guide-monitors.jpg
 coverAlt: "Monitor showing code on an oak desk with a mechanical keyboard"
 featured: true
@@ -75,6 +75,8 @@ faqs:
     a: "No. 60 Hz is fine for office tasks. Higher refresh rates make scrolling and cursor movement look smoother, which some people like, but it is a comfort extra rather than a requirement."
   - q: "How do I know if my laptop's USB-C port can drive a monitor?"
     a: "Check your laptop's specifications for DisplayPort Alt Mode, Thunderbolt or USB4 on that port. A USB-C port that only charges or transfers data will not output video."
+  - q: "Is a 32-inch monitor too big for a desk?"
+    a: "Not on a desk 30 inches deep or more. On a 24-inch-deep desk it usually ends up too close, and you turn your head to read the corners. An arm that pushes the screen back helps."
 related:
   - ultrawide-vs-dual-monitors
   - ergonomic-desk-setup-guide
@@ -86,6 +88,23 @@ related:
 Measure the depth of your desk and the distance from your eyes to the screen. A comfortable viewing distance is about an arm's length, roughly 50 to 70 cm (20 to 28 inches). A larger screen only helps if you can sit far enough back to see it without turning your head.
 
 If your desk is shallow, a 24-inch or 27-inch screen on an arm that pushes it back is often more comfortable than a bigger one pushed close to your face.
+
+## What size monitor fits your desk?
+
+Use your desk depth as a quick guide:
+
+| Desk depth | Distance you usually get | Sizes that suit it |
+| --- | --- | --- |
+| Under 24 in (60 cm) | Under 20 in | 24-inch, or 27-inch on an arm |
+| 24 in (60 cm) | About 20 to 24 in | 24 or 27-inch |
+| 30 in (76 cm) | About 26 to 30 in | 27 or 32-inch |
+| 30 in with a monitor arm | 30 in or more | 32-inch, or a 34-inch ultrawide |
+
+These are our own estimates for a normal stand and a relaxed sitting position. Check yours with a tape measure from your eyes to the place where the screen will stand.
+
+Width matters too. A 24-inch screen is about 21 inches wide, a 27-inch about 24, a 32-inch about 28 and a 34-inch ultrawide about 32. For two screens side by side, add both widths and a little extra for the angle.
+
+Not sure? Cut a piece of cardboard to the width of the screen and stand it on the desk for a day.
 
 ## Size and resolution: the sharpness trade-off
 
