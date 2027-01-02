@@ -132,6 +132,8 @@ Keep both close enough that your elbows stay near your sides. Reaching forward o
 
 If twisting your forearm bothers you, a [vertical mouse](/guides/best-vertical-mouse) keeps your hand in a handshake position.
 
+Not sure which shape you need? Compare vertical, trackball and curved models in our [ergonomic mouse guide](/guides/best-ergonomic-mouse).
+
 ## Screen position
 
 Place the screen directly in front of you. If you wear bifocals or varifocals, you may need to lower it slightly. Position the screen at right angles to windows to reduce glare. For laptops, use an external keyboard and mouse with a [stand](/guides/laptop-stand-buying-guide).

@@ -99,3 +99,5 @@ A mouse that is too big makes you stretch for the buttons. One that is too small
 If your desk is too high, your shoulder lifts whichever mouse you use. Fix the height first. Your elbows should be at about 90 degrees with your shoulders relaxed. Our [ergonomic desk setup guide](/guides/ergonomic-desk-setup-guide) shows how to check.
 
 A keyboard with a number pad also pushes the mouse further out. A compact board brings it closer. See our [mechanical keyboards for work](/guides/mechanical-keyboards-for-work).
+
+Short of desk space? A trackball may suit you better. See our [ergonomic mouse picks by shape](/guides/best-ergonomic-mouse).

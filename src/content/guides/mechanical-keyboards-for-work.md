@@ -122,6 +122,7 @@ Switches are also rated by actuation force, usually somewhere between about 35 a
 
 Color names such as red, brown and blue usually mean linear, tactile and clicky, but each maker has its own scale. Read the switch type and the force, not only the color.
 
+Type all day and want something quiet? See our [keyboards for typing](/guides/best-keyboard-for-typing), including slim scissor boards.
 
 ## Check everyday compatibility
 
