@@ -10,6 +10,12 @@ cover: ../../assets/picks/portable-1.jpg
 coverAlt: "Portable monitor standing beside a laptop on a wooden table"
 featured: false
 answer: "The KYY K3 is the best portable monitor for most laptops. It is a 15.6-inch 1080p screen that weighs 1.7 pounds, reaches about 300 nits and connects by USB-C or mini HDMI. If you travel every week, the ViewSonic VA1653 is lighter at 1.5 pounds and comes with a sleeve."
+video:
+  id: "1H9eYEBenqs"
+  title: "Best Portable Monitor for Laptop? 3 Checks and 4 Picks"
+  description: "Check the USB-C port, the brightness and the stand first, then see which of four portable monitors suits you."
+  date: 2027-01-02
+  duration: "PT1M15S"
 takeaways:
   - "One cable is enough only if your laptop's USB-C port sends video as well as power. Otherwise you need HDMI plus USB power."
   - "Most portable monitors reach 250 to 300 nits. That is fine indoors and hard to read in sunlight."
