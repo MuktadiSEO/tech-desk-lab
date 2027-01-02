@@ -1,15 +1,15 @@
 ---
-title: "Best Office Chairs Under $200 for Working From Home"
-seoTitle: "Best Office Chairs Under $200: 5 Picks for Home Offices"
+title: "Best Budget Office Chairs Under $200 for Working From Home"
+seoTitle: "Best Budget Office Chairs Under $200: 5 Picks"
 description: "Five well-reviewed office chairs that were listed under $200, with what each does well, where it cuts corners, and how to pick the right one for your body."
 category: chairs-and-desks
 kind: Buying guide
 published: 2026-12-10
-updated: 2026-12-22
+updated: 2027-01-03
 cover: ../../assets/picks/chair-1.jpg
 coverAlt: "Black mesh office chair with a headrest in a bright home office"
 featured: false
-answer: "The SIHOO M18 is our first pick under $200 because both its lumbar support and headrest adjust, which most chairs at this price do not offer. For light use, the COMHOMA mesh chair costs less. Whichever you choose, check the seat height range against your leg length first."
+answer: "The SIHOO M18 is our first pick for a budget office chair under $200 because both its lumbar support and headrest adjust, which most chairs at this price do not offer. For light use, the COMHOMA mesh chair costs less. Whichever you choose, check the seat height range against your leg length first."
 takeaways:
   - "Under $200, put adjustable lumbar support and seat height ahead of extras like footrests or leather-look upholstery."
   - "Mesh backs stay cooler; padded seats feel softer at first but can flatten with daily use."
@@ -63,6 +63,8 @@ picks:
     photo: "chair-5"
     art: "chair"
 faqs:
+  - q: "What is the best budget office chair for most people?"
+    a: "Look for a mesh back, lumbar support that moves and a seat low enough for your feet to rest flat. The SIHOO M18 covers all three for most average heights. If you only sit for a few hours a day, a simpler chair such as the COMHOMA mesh chair costs less."
   - q: "Can a chair under $200 be good for long hours?"
     a: "It can be comfortable, but expect compromises. Chairs at this price usually have fewer adjustments and thinner padding than premium models. Look for adjustable lumbar support and armrests, and plan to stand up and move every 30 to 60 minutes whatever chair you use."
   - q: "Is mesh or padded better on a budget?"
